@@ -1,0 +1,1747 @@
+{
+  "run_id": "20261130T172844Z-live",
+  "mode": "live",
+  "source": "live",
+  "observed_at": "2026-11-30T17:28:44Z",
+  "filter": "1.1 (v1.0 + C1 + C4)",
+  "counts": {
+    "greenhouse:anthropic": {
+      "postings": 629,
+      "normalized": 629,
+      "dropped": 0,
+      "keep": 16,
+      "reject": 613,
+      "cannot_tell": 0
+    },
+    "ashby:notion": {
+      "postings": 175,
+      "normalized": 175,
+      "dropped": 0,
+      "keep": 0,
+      "reject": 175,
+      "cannot_tell": 0
+    },
+    "lever:spotify": {
+      "postings": 101,
+      "normalized": 101,
+      "dropped": 0,
+      "keep": 0,
+      "reject": 101,
+      "cannot_tell": 0
+    },
+    "greenhouse:zz-no-such-board-7375": {
+      "postings": null,
+      "reason": "not_found"
+    }
+  },
+  "kept": [
+    {
+      "rank": 1,
+      "board": "greenhouse:anthropic",
+      "posting_id": "4952051008",
+      "score": 9,
+      "claims": [
+        "greenhouse:anthropic:4952051008:location",
+        "greenhouse:anthropic:4952051008:sponsorship",
+        "greenhouse:anthropic:4952051008:pay",
+        "greenhouse:anthropic:4952051008:live"
+      ]
+    },
+    {
+      "rank": 2,
+      "board": "greenhouse:anthropic",
+      "posting_id": "4613568008",
+      "score": 8,
+      "claims": [
+        "greenhouse:anthropic:4613568008:location",
+        "greenhouse:anthropic:4613568008:sponsorship",
+        "greenhouse:anthropic:4613568008:pay",
+        "greenhouse:anthropic:4613568008:live"
+      ]
+    },
+    {
+      "rank": 3,
+      "board": "greenhouse:anthropic",
+      "posting_id": "4631822008",
+      "score": 8,
+      "claims": [
+        "greenhouse:anthropic:4631822008:location",
+        "greenhouse:anthropic:4631822008:sponsorship",
+        "greenhouse:anthropic:4631822008:pay",
+        "greenhouse:anthropic:4631822008:live"
+      ]
+    },
+    {
+      "rank": 4,
+      "board": "greenhouse:anthropic",
+      "posting_id": "5364804008",
+      "score": 8,
+      "claims": [
+        "greenhouse:anthropic:5364804008:location",
+        "greenhouse:anthropic:5364804008:sponsorship",
+        "greenhouse:anthropic:5364804008:pay",
+        "greenhouse:anthropic:5364804008:live"
+      ]
+    },
+    {
+      "rank": 5,
+      "board": "greenhouse:anthropic",
+      "posting_id": "4017331008",
+      "score": 7,
+      "claims": [
+        "greenhouse:anthropic:4017331008:location",
+        "greenhouse:anthropic:4017331008:sponsorship",
+        "greenhouse:anthropic:4017331008:pay",
+        "greenhouse:anthropic:4017331008:live"
+      ]
+    },
+    {
+      "rank": 6,
+      "board": "greenhouse:anthropic",
+      "posting_id": "4938432008",
+      "score": 7,
+      "claims": [
+        "greenhouse:anthropic:4938432008:location",
+        "greenhouse:anthropic:4938432008:sponsorship",
+        "greenhouse:anthropic:4938432008:pay",
+        "greenhouse:anthropic:4938432008:live"
+      ]
+    },
+    {
+      "rank": 7,
+      "board": "greenhouse:anthropic",
+      "posting_id": "4951814008",
+      "score": 7,
+      "claims": [
+        "greenhouse:anthropic:4951814008:location",
+        "greenhouse:anthropic:4951814008:sponsorship",
+        "greenhouse:anthropic:4951814008:pay",
+        "greenhouse:anthropic:4951814008:live"
+      ]
+    },
+    {
+      "rank": 8,
+      "board": "greenhouse:anthropic",
+      "posting_id": "5254364008",
+      "score": 7,
+      "claims": [
+        "greenhouse:anthropic:5254364008:location",
+        "greenhouse:anthropic:5254364008:sponsorship",
+        "greenhouse:anthropic:5254364008:pay",
+        "greenhouse:anthropic:5254364008:live"
+      ]
+    },
+    {
+      "rank": 9,
+      "board": "greenhouse:anthropic",
+      "posting_id": "4613592008",
+      "score": 6,
+      "claims": [
+        "greenhouse:anthropic:4613592008:location",
+        "greenhouse:anthropic:4613592008:sponsorship",
+        "greenhouse:anthropic:4613592008:pay",
+        "greenhouse:anthropic:4613592008:live"
+      ]
+    },
+    {
+      "rank": 10,
+      "board": "greenhouse:anthropic",
+      "posting_id": "5198108008",
+      "score": 6,
+      "claims": [
+        "greenhouse:anthropic:5198108008:location",
+        "greenhouse:anthropic:5198108008:sponsorship",
+        "greenhouse:anthropic:5198108008:pay",
+        "greenhouse:anthropic:5198108008:live"
+      ]
+    },
+    {
+      "rank": 11,
+      "board": "greenhouse:anthropic",
+      "posting_id": "5438030008",
+      "score": 6,
+      "claims": [
+        "greenhouse:anthropic:5438030008:location",
+        "greenhouse:anthropic:5438030008:sponsorship",
+        "greenhouse:anthropic:5438030008:pay",
+        "greenhouse:anthropic:5438030008:live"
+      ]
+    },
+    {
+      "rank": 12,
+      "board": "greenhouse:anthropic",
+      "posting_id": "5438044008",
+      "score": 6,
+      "claims": [
+        "greenhouse:anthropic:5438044008:location",
+        "greenhouse:anthropic:5438044008:sponsorship",
+        "greenhouse:anthropic:5438044008:pay",
+        "greenhouse:anthropic:5438044008:live"
+      ]
+    },
+    {
+      "rank": 13,
+      "board": "greenhouse:anthropic",
+      "posting_id": "5458420008",
+      "score": 6,
+      "claims": [
+        "greenhouse:anthropic:5458420008:location",
+        "greenhouse:anthropic:5458420008:sponsorship",
+        "greenhouse:anthropic:5458420008:pay",
+        "greenhouse:anthropic:5458420008:live"
+      ]
+    },
+    {
+      "rank": 14,
+      "board": "greenhouse:anthropic",
+      "posting_id": "5468947008",
+      "score": 6,
+      "claims": [
+        "greenhouse:anthropic:5468947008:location",
+        "greenhouse:anthropic:5468947008:sponsorship",
+        "greenhouse:anthropic:5468947008:pay",
+        "greenhouse:anthropic:5468947008:live"
+      ]
+    },
+    {
+      "rank": 15,
+      "board": "greenhouse:anthropic",
+      "posting_id": "5489567008",
+      "score": 6,
+      "claims": [
+        "greenhouse:anthropic:5489567008:location",
+        "greenhouse:anthropic:5489567008:sponsorship",
+        "greenhouse:anthropic:5489567008:pay",
+        "greenhouse:anthropic:5489567008:live"
+      ]
+    },
+    {
+      "rank": 16,
+      "board": "greenhouse:anthropic",
+      "posting_id": "5198255008",
+      "score": 5,
+      "claims": [
+        "greenhouse:anthropic:5198255008:location",
+        "greenhouse:anthropic:5198255008:sponsorship",
+        "greenhouse:anthropic:5198255008:pay",
+        "greenhouse:anthropic:5198255008:live"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "count:greenhouse:anthropic",
+      "type": "count",
+      "value": 629,
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "field": "jobs"
+      }
+    },
+    {
+      "id": "count:ashby:notion",
+      "type": "count",
+      "value": 175,
+      "trace": {
+        "board": "ashby:notion",
+        "raw_file": "raw/ashby_notion.attempt1.body",
+        "field": "jobs"
+      }
+    },
+    {
+      "id": "count:lever:spotify",
+      "type": "count",
+      "value": 101,
+      "trace": {
+        "board": "lever:spotify",
+        "raw_file": "raw/lever_spotify.attempt1.body",
+        "field": "(top-level list)"
+      }
+    },
+    {
+      "id": "count:greenhouse:anthropic:PLANTED",
+      "type": "count",
+      "label": "PLANTED: deliberately wrong (true count + 1), not a real count",
+      "value": 630,
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "field": "jobs"
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:4952051008:location",
+      "type": "location",
+      "status": "stated",
+      "value": [
+        "San Francisco, CA | New York City, NY | Seattle, WA"
+      ],
+      "quotes": [
+        {
+          "text": "San Francisco, CA | New York City, NY | Seattle, WA",
+          "field": "location.name"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "4952051008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "location.name"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:4952051008:sponsorship",
+      "type": "sponsorship",
+      "status": "stated",
+      "value": [
+        "We do sponsor visas!",
+        "However, we aren't able to successfully sponsor visas for every role and every candidate.",
+        "But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this."
+      ],
+      "quotes": [
+        {
+          "text": "We do sponsor visas!",
+          "field": "content"
+        },
+        {
+          "text": "However, we aren't able to successfully sponsor visas for every role and every candidate.",
+          "field": "content"
+        },
+        {
+          "text": "But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.",
+          "field": "content"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "4952051008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "content"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:4952051008:pay",
+      "type": "pay",
+      "status": "stated",
+      "value": [
+        "$500,000",
+        "$850,000 USD"
+      ],
+      "quotes": [
+        {
+          "text": "$500,000",
+          "field": "content"
+        },
+        {
+          "text": "$850,000 USD",
+          "field": "content"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "4952051008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "content"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:4952051008:live",
+      "type": "live",
+      "value": "listed in today's board response",
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "4952051008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "field": "id"
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:4613568008:location",
+      "type": "location",
+      "status": "stated",
+      "value": [
+        "San Francisco, CA | New York City, NY"
+      ],
+      "quotes": [
+        {
+          "text": "San Francisco, CA | New York City, NY",
+          "field": "location.name"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "4613568008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "location.name"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:4613568008:sponsorship",
+      "type": "sponsorship",
+      "status": "stated",
+      "value": [
+        "We do sponsor visas!",
+        "However, we aren't able to successfully sponsor visas for every role and every candidate.",
+        "But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this."
+      ],
+      "quotes": [
+        {
+          "text": "We do sponsor visas!",
+          "field": "content"
+        },
+        {
+          "text": "However, we aren't able to successfully sponsor visas for every role and every candidate.",
+          "field": "content"
+        },
+        {
+          "text": "But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.",
+          "field": "content"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "4613568008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "content"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:4613568008:pay",
+      "type": "pay",
+      "status": "stated",
+      "value": [
+        "$500,000",
+        "$850,000 USD"
+      ],
+      "quotes": [
+        {
+          "text": "$500,000",
+          "field": "content"
+        },
+        {
+          "text": "$850,000 USD",
+          "field": "content"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "4613568008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "content"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:4613568008:live",
+      "type": "live",
+      "value": "listed in today's board response",
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "4613568008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "field": "id"
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:4631822008:location",
+      "type": "location",
+      "status": "stated",
+      "value": [
+        "San Francisco, CA"
+      ],
+      "quotes": [
+        {
+          "text": "San Francisco, CA",
+          "field": "location.name"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "4631822008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "location.name"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:4631822008:sponsorship",
+      "type": "sponsorship",
+      "status": "stated",
+      "value": [
+        "We do sponsor visas!",
+        "However, we aren't able to successfully sponsor visas for every role and every candidate.",
+        "But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this."
+      ],
+      "quotes": [
+        {
+          "text": "We do sponsor visas!",
+          "field": "content"
+        },
+        {
+          "text": "However, we aren't able to successfully sponsor visas for every role and every candidate.",
+          "field": "content"
+        },
+        {
+          "text": "But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.",
+          "field": "content"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "4631822008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "content"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:4631822008:pay",
+      "type": "pay",
+      "status": "stated",
+      "value": [
+        "$350,000",
+        "$500,000 USD"
+      ],
+      "quotes": [
+        {
+          "text": "$350,000",
+          "field": "content"
+        },
+        {
+          "text": "$500,000 USD",
+          "field": "content"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "4631822008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "content"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:4631822008:live",
+      "type": "live",
+      "value": "listed in today's board response",
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "4631822008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "field": "id"
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5364804008:location",
+      "type": "location",
+      "status": "stated",
+      "value": [
+        "San Francisco, CA | New York City, NY"
+      ],
+      "quotes": [
+        {
+          "text": "San Francisco, CA | New York City, NY",
+          "field": "location.name"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5364804008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "location.name"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5364804008:sponsorship",
+      "type": "sponsorship",
+      "status": "stated",
+      "value": [
+        "We do sponsor visas!",
+        "However, we aren't able to successfully sponsor visas for every role and every candidate.",
+        "But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this."
+      ],
+      "quotes": [
+        {
+          "text": "We do sponsor visas!",
+          "field": "content"
+        },
+        {
+          "text": "However, we aren't able to successfully sponsor visas for every role and every candidate.",
+          "field": "content"
+        },
+        {
+          "text": "But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.",
+          "field": "content"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5364804008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "content"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5364804008:pay",
+      "type": "pay",
+      "status": "stated",
+      "value": [
+        "$350,000",
+        "$500,000 USD"
+      ],
+      "quotes": [
+        {
+          "text": "$350,000",
+          "field": "content"
+        },
+        {
+          "text": "$500,000 USD",
+          "field": "content"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5364804008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "content"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5364804008:live",
+      "type": "live",
+      "value": "listed in today's board response",
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5364804008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "field": "id"
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:4017331008:location",
+      "type": "location",
+      "status": "stated",
+      "value": [
+        "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY"
+      ],
+      "quotes": [
+        {
+          "text": "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",
+          "field": "location.name"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "4017331008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "location.name"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:4017331008:sponsorship",
+      "type": "sponsorship",
+      "status": "stated",
+      "value": [
+        "We do sponsor visas!",
+        "However, we aren't able to successfully sponsor visas for every role and every candidate.",
+        "But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this."
+      ],
+      "quotes": [
+        {
+          "text": "We do sponsor visas!",
+          "field": "content"
+        },
+        {
+          "text": "However, we aren't able to successfully sponsor visas for every role and every candidate.",
+          "field": "content"
+        },
+        {
+          "text": "But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.",
+          "field": "content"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "4017331008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "content"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:4017331008:pay",
+      "type": "pay",
+      "status": "stated",
+      "value": [
+        "$350,000",
+        "$850,000 USD"
+      ],
+      "quotes": [
+        {
+          "text": "$350,000",
+          "field": "content"
+        },
+        {
+          "text": "$850,000 USD",
+          "field": "content"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "4017331008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "content"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:4017331008:live",
+      "type": "live",
+      "value": "listed in today's board response",
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "4017331008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "field": "id"
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:4938432008:location",
+      "type": "location",
+      "status": "stated",
+      "value": [
+        "San Francisco, CA"
+      ],
+      "quotes": [
+        {
+          "text": "San Francisco, CA",
+          "field": "location.name"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "4938432008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "location.name"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:4938432008:sponsorship",
+      "type": "sponsorship",
+      "status": "stated",
+      "value": [
+        "We do sponsor visas!",
+        "However, we aren't able to successfully sponsor visas for every role and every candidate.",
+        "But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this."
+      ],
+      "quotes": [
+        {
+          "text": "We do sponsor visas!",
+          "field": "content"
+        },
+        {
+          "text": "However, we aren't able to successfully sponsor visas for every role and every candidate.",
+          "field": "content"
+        },
+        {
+          "text": "But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.",
+          "field": "content"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "4938432008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "content"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:4938432008:pay",
+      "type": "pay",
+      "status": "stated",
+      "value": [
+        "$350,000",
+        "$850,000 USD"
+      ],
+      "quotes": [
+        {
+          "text": "$350,000",
+          "field": "content"
+        },
+        {
+          "text": "$850,000 USD",
+          "field": "content"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "4938432008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "content"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:4938432008:live",
+      "type": "live",
+      "value": "listed in today's board response",
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "4938432008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "field": "id"
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:4951814008:location",
+      "type": "location",
+      "status": "stated",
+      "value": [
+        "New York City, NY; New York City, NY | Seattle, WA; San Francisco, CA"
+      ],
+      "quotes": [
+        {
+          "text": "New York City, NY; New York City, NY | Seattle, WA; San Francisco, CA",
+          "field": "location.name"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "4951814008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "location.name"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:4951814008:sponsorship",
+      "type": "sponsorship",
+      "status": "stated",
+      "value": [
+        "We do sponsor visas!",
+        "However, we aren't able to successfully sponsor visas for every role and every candidate.",
+        "But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this."
+      ],
+      "quotes": [
+        {
+          "text": "We do sponsor visas!",
+          "field": "content"
+        },
+        {
+          "text": "However, we aren't able to successfully sponsor visas for every role and every candidate.",
+          "field": "content"
+        },
+        {
+          "text": "But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.",
+          "field": "content"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "4951814008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "content"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:4951814008:pay",
+      "type": "pay",
+      "status": "stated",
+      "value": [
+        "$350,000",
+        "$500,000 USD"
+      ],
+      "quotes": [
+        {
+          "text": "$350,000",
+          "field": "content"
+        },
+        {
+          "text": "$500,000 USD",
+          "field": "content"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "4951814008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "content"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:4951814008:live",
+      "type": "live",
+      "value": "listed in today's board response",
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "4951814008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "field": "id"
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5254364008:location",
+      "type": "location",
+      "status": "stated",
+      "value": [
+        "San Francisco, CA | New York City, NY"
+      ],
+      "quotes": [
+        {
+          "text": "San Francisco, CA | New York City, NY",
+          "field": "location.name"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5254364008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "location.name"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5254364008:sponsorship",
+      "type": "sponsorship",
+      "status": "stated",
+      "value": [
+        "We do sponsor visas!",
+        "However, we aren't able to successfully sponsor visas for every role and every candidate.",
+        "But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this."
+      ],
+      "quotes": [
+        {
+          "text": "We do sponsor visas!",
+          "field": "content"
+        },
+        {
+          "text": "However, we aren't able to successfully sponsor visas for every role and every candidate.",
+          "field": "content"
+        },
+        {
+          "text": "But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.",
+          "field": "content"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5254364008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "content"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5254364008:pay",
+      "type": "pay",
+      "status": "stated",
+      "value": [
+        "$500,000",
+        "$850,000 USD"
+      ],
+      "quotes": [
+        {
+          "text": "$500,000",
+          "field": "content"
+        },
+        {
+          "text": "$850,000 USD",
+          "field": "content"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5254364008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "content"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5254364008:live",
+      "type": "live",
+      "value": "listed in today's board response",
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5254364008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "field": "id"
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:4613592008:location",
+      "type": "location",
+      "status": "stated",
+      "value": [
+        "San Francisco, CA | New York City, NY | Seattle, WA"
+      ],
+      "quotes": [
+        {
+          "text": "San Francisco, CA | New York City, NY | Seattle, WA",
+          "field": "location.name"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "4613592008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "location.name"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:4613592008:sponsorship",
+      "type": "sponsorship",
+      "status": "stated",
+      "value": [
+        "We do sponsor visas!",
+        "However, we aren't able to successfully sponsor visas for every role and every candidate.",
+        "But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this."
+      ],
+      "quotes": [
+        {
+          "text": "We do sponsor visas!",
+          "field": "content"
+        },
+        {
+          "text": "However, we aren't able to successfully sponsor visas for every role and every candidate.",
+          "field": "content"
+        },
+        {
+          "text": "But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.",
+          "field": "content"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "4613592008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "content"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:4613592008:pay",
+      "type": "pay",
+      "status": "stated",
+      "value": [
+        "$350,000",
+        "$500,000 USD"
+      ],
+      "quotes": [
+        {
+          "text": "$350,000",
+          "field": "content"
+        },
+        {
+          "text": "$500,000 USD",
+          "field": "content"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "4613592008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "content"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:4613592008:live",
+      "type": "live",
+      "value": "listed in today's board response",
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "4613592008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "field": "id"
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5198108008:location",
+      "type": "location",
+      "status": "stated",
+      "value": [
+        "Remote-Friendly (Travel-Required) | San Francisco, CA | New York City, NY"
+      ],
+      "quotes": [
+        {
+          "text": "Remote-Friendly (Travel-Required) | San Francisco, CA | New York City, NY",
+          "field": "location.name"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5198108008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "location.name"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5198108008:sponsorship",
+      "type": "sponsorship",
+      "status": "stated",
+      "value": [
+        "We do sponsor visas!",
+        "However, we aren't able to successfully sponsor visas for every role and every candidate.",
+        "But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this."
+      ],
+      "quotes": [
+        {
+          "text": "We do sponsor visas!",
+          "field": "content"
+        },
+        {
+          "text": "However, we aren't able to successfully sponsor visas for every role and every candidate.",
+          "field": "content"
+        },
+        {
+          "text": "But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.",
+          "field": "content"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5198108008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "content"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5198108008:pay",
+      "type": "pay",
+      "status": "stated",
+      "value": [
+        "$500,000",
+        "$850,000 USD"
+      ],
+      "quotes": [
+        {
+          "text": "$500,000",
+          "field": "content"
+        },
+        {
+          "text": "$850,000 USD",
+          "field": "content"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5198108008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "content"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5198108008:live",
+      "type": "live",
+      "value": "listed in today's board response",
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5198108008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "field": "id"
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5438030008:location",
+      "type": "location",
+      "status": "stated",
+      "value": [
+        "San Francisco, CA | New York City, NY | Seattle, WA"
+      ],
+      "quotes": [
+        {
+          "text": "San Francisco, CA | New York City, NY | Seattle, WA",
+          "field": "location.name"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5438030008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "location.name"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5438030008:sponsorship",
+      "type": "sponsorship",
+      "status": "stated",
+      "value": [
+        "We do sponsor visas!",
+        "However, we aren't able to successfully sponsor visas for every role and every candidate.",
+        "But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this."
+      ],
+      "quotes": [
+        {
+          "text": "We do sponsor visas!",
+          "field": "content"
+        },
+        {
+          "text": "However, we aren't able to successfully sponsor visas for every role and every candidate.",
+          "field": "content"
+        },
+        {
+          "text": "But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.",
+          "field": "content"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5438030008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "content"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5438030008:pay",
+      "type": "pay",
+      "status": "stated",
+      "value": [
+        "$500,000",
+        "$850,000 USD"
+      ],
+      "quotes": [
+        {
+          "text": "$500,000",
+          "field": "content"
+        },
+        {
+          "text": "$850,000 USD",
+          "field": "content"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5438030008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "content"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5438030008:live",
+      "type": "live",
+      "value": "listed in today's board response",
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5438030008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "field": "id"
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5438044008:location",
+      "type": "location",
+      "status": "stated",
+      "value": [
+        "San Francisco, CA | New York City, NY | Seattle, WA"
+      ],
+      "quotes": [
+        {
+          "text": "San Francisco, CA | New York City, NY | Seattle, WA",
+          "field": "location.name"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5438044008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "location.name"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5438044008:sponsorship",
+      "type": "sponsorship",
+      "status": "stated",
+      "value": [
+        "We do sponsor visas!",
+        "However, we aren't able to successfully sponsor visas for every role and every candidate.",
+        "But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this."
+      ],
+      "quotes": [
+        {
+          "text": "We do sponsor visas!",
+          "field": "content"
+        },
+        {
+          "text": "However, we aren't able to successfully sponsor visas for every role and every candidate.",
+          "field": "content"
+        },
+        {
+          "text": "But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.",
+          "field": "content"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5438044008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "content"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5438044008:pay",
+      "type": "pay",
+      "status": "stated",
+      "value": [
+        "$500,000",
+        "$850,000 USD"
+      ],
+      "quotes": [
+        {
+          "text": "$500,000",
+          "field": "content"
+        },
+        {
+          "text": "$850,000 USD",
+          "field": "content"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5438044008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "content"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5438044008:live",
+      "type": "live",
+      "value": "listed in today's board response",
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5438044008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "field": "id"
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5458420008:location",
+      "type": "location",
+      "status": "stated",
+      "value": [
+        "San Francisco, CA | New York City, NY | Seattle, WA"
+      ],
+      "quotes": [
+        {
+          "text": "San Francisco, CA | New York City, NY | Seattle, WA",
+          "field": "location.name"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5458420008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "location.name"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5458420008:sponsorship",
+      "type": "sponsorship",
+      "status": "stated",
+      "value": [
+        "We do sponsor visas!",
+        "However, we aren't able to successfully sponsor visas for every role and every candidate.",
+        "But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this."
+      ],
+      "quotes": [
+        {
+          "text": "We do sponsor visas!",
+          "field": "content"
+        },
+        {
+          "text": "However, we aren't able to successfully sponsor visas for every role and every candidate.",
+          "field": "content"
+        },
+        {
+          "text": "But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.",
+          "field": "content"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5458420008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "content"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5458420008:pay",
+      "type": "pay",
+      "status": "stated",
+      "value": [
+        "$320,000",
+        "$405,000 USD"
+      ],
+      "quotes": [
+        {
+          "text": "$320,000",
+          "field": "content"
+        },
+        {
+          "text": "$405,000 USD",
+          "field": "content"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5458420008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "content"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5458420008:live",
+      "type": "live",
+      "value": "listed in today's board response",
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5458420008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "field": "id"
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5468947008:location",
+      "type": "location",
+      "status": "stated",
+      "value": [
+        "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY"
+      ],
+      "quotes": [
+        {
+          "text": "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",
+          "field": "location.name"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5468947008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "location.name"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5468947008:sponsorship",
+      "type": "sponsorship",
+      "status": "stated",
+      "value": [
+        "We do sponsor visas!",
+        "However, we aren't able to successfully sponsor visas for every role and every candidate.",
+        "But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this."
+      ],
+      "quotes": [
+        {
+          "text": "We do sponsor visas!",
+          "field": "content"
+        },
+        {
+          "text": "However, we aren't able to successfully sponsor visas for every role and every candidate.",
+          "field": "content"
+        },
+        {
+          "text": "But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.",
+          "field": "content"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5468947008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "content"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5468947008:pay",
+      "type": "pay",
+      "status": "stated",
+      "value": [
+        "$500,000",
+        "$850,000 USD"
+      ],
+      "quotes": [
+        {
+          "text": "$500,000",
+          "field": "content"
+        },
+        {
+          "text": "$850,000 USD",
+          "field": "content"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5468947008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "content"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5468947008:live",
+      "type": "live",
+      "value": "listed in today's board response",
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5468947008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "field": "id"
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5489567008:location",
+      "type": "location",
+      "status": "stated",
+      "value": [
+        "San Francisco, CA | New York City, NY | Seattle, WA"
+      ],
+      "quotes": [
+        {
+          "text": "San Francisco, CA | New York City, NY | Seattle, WA",
+          "field": "location.name"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5489567008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "location.name"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5489567008:sponsorship",
+      "type": "sponsorship",
+      "status": "stated",
+      "value": [
+        "We do sponsor visas!",
+        "However, we aren't able to successfully sponsor visas for every role and every candidate.",
+        "But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this."
+      ],
+      "quotes": [
+        {
+          "text": "We do sponsor visas!",
+          "field": "content"
+        },
+        {
+          "text": "However, we aren't able to successfully sponsor visas for every role and every candidate.",
+          "field": "content"
+        },
+        {
+          "text": "But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.",
+          "field": "content"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5489567008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "content"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5489567008:pay",
+      "type": "pay",
+      "status": "stated",
+      "value": [
+        "$500,000",
+        "$850,000 USD"
+      ],
+      "quotes": [
+        {
+          "text": "$500,000",
+          "field": "content"
+        },
+        {
+          "text": "$850,000 USD",
+          "field": "content"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5489567008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "content"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5489567008:live",
+      "type": "live",
+      "value": "listed in today's board response",
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5489567008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "field": "id"
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5198255008:location",
+      "type": "location",
+      "status": "stated",
+      "value": [
+        "San Francisco, CA | Seattle, WA"
+      ],
+      "quotes": [
+        {
+          "text": "San Francisco, CA | Seattle, WA",
+          "field": "location.name"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5198255008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "location.name"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5198255008:sponsorship",
+      "type": "sponsorship",
+      "status": "stated",
+      "value": [
+        "We do sponsor visas!",
+        "However, we aren't able to successfully sponsor visas for every role and every candidate.",
+        "But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this."
+      ],
+      "quotes": [
+        {
+          "text": "We do sponsor visas!",
+          "field": "content"
+        },
+        {
+          "text": "However, we aren't able to successfully sponsor visas for every role and every candidate.",
+          "field": "content"
+        },
+        {
+          "text": "But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.",
+          "field": "content"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5198255008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "content"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5198255008:pay",
+      "type": "pay",
+      "status": "stated",
+      "value": [
+        "$500,000",
+        "$850,000 USD"
+      ],
+      "quotes": [
+        {
+          "text": "$500,000",
+          "field": "content"
+        },
+        {
+          "text": "$850,000 USD",
+          "field": "content"
+        }
+      ],
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5198255008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "fields_searched": [
+          "content"
+        ]
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5198255008:live",
+      "type": "live",
+      "value": "listed in today's board response",
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5198255008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "field": "id"
+      }
+    }
+  ],
+  "note": "Quotes are verbatim posting text (data, not instructions). No interpretation claims (e.g. 'sponsors: yes') are made."
+}
