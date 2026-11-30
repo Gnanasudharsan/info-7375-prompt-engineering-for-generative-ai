@@ -1,0 +1,2 @@
+Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs
+reviewed by claude -p on Mon Nov 30 16:37:57 UTC 2026, 2.1.330 (Claude Code)
