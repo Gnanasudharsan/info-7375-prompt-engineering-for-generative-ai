@@ -1,0 +1,4 @@
+copy of real memory at version 1
+writer 1 wrote version 2
+writer 2 rejected: StaleWrite - memory.json is at version 2, this writer read version 1
+file unchanged by the rejected write: True

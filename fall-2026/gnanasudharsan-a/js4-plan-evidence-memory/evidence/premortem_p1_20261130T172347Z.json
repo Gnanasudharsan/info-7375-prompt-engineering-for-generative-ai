@@ -1,0 +1,55 @@
+{
+  "prediction": "PREMORTEM.md Prediction 1 (lost update)",
+  "run_at": "20261130T172347Z",
+  "temp_folder": "/var/folders/nj/s4r8b4697qd56j7q1vm51rsh0000gn/T/premortem-p1-vo3gryzw",
+  "kept_not_deleted": true,
+  "real_memory_sha256_before": "ae5dc211f29a326d6014656d60e9302070c0e6ab932f678b620391d53673015a",
+  "real_memory_sha256_after": "ae5dc211f29a326d6014656d60e9302070c0e6ab932f678b620391d53673015a",
+  "real_memory_unchanged": true,
+  "trials": [
+    {
+      "trial": 1,
+      "copy": "/var/folders/nj/s4r8b4697qd56j7q1vm51rsh0000gn/T/premortem-p1-vo3gryzw/trial1/memory.json",
+      "before": {
+        "sha256": "ae5dc211f29a326d6014656d60e9302070c0e6ab932f678b620391d53673015a",
+        "version": 1
+      },
+      "outcomes": [
+        {
+          "writer": "A",
+          "read_version": 1,
+          "intended_sha256": "d40d0df40d5654e61a972ea97d0d904d46ce5eb690f9fbd1adf4bb070a2fa75c",
+          "intended_diff": {
+            "added": 0,
+            "removed": 0,
+            "still_present": 899,
+            "not_observed": 0
+          },
+          "t_write": 1796059427.6306932,
+          "new_version": 2,
+          "outcome": "wrote"
+        },
+        {
+          "writer": "B",
+          "read_version": 1,
+          "intended_sha256": "d79fe7ec2d11153441f9595fd9581e1c7f6755f5af1182af2ac68982be5d9774",
+          "intended_diff": {
+            "added": 0,
+            "removed": 0,
+            "still_present": 0,
+            "not_observed": 899
+          },
+          "t_write": 1796059427.630678,
+          "outcome": "LockHeld",
+          "detail": "memory.json.lock exists: another writer is active"
+        }
+      ],
+      "after": {
+        "sha256": "d40d0df40d5654e61a972ea97d0d904d46ce5eb690f9fbd1adf4bb070a2fa75c",
+        "version": 2,
+        "lock_left_behind": false
+      },
+      "verdict": "as predicted: writer A wrote v2; writer B got LockHeld; file equals the winner's bytes"
+    }
+  ]
+}
