@@ -13,3 +13,4 @@ Generator of every claim: scripts/run_js4.py S4 (summary.json), from the board r
 **Checks that ran (≥3):** liveness and removal (per-posting API), recount (independent code), verbatim quote, memory diff. **Planted error:** `--plant-error` set the anthropic count to the true count + 1 and labeled it PLANTED; recount.py FAILED it (630 vs 629), and it was not stored as a fact.
 
 **Limits I am stating:** liveness and removal are Greenhouse-only (Ashby/Lever postings stay unchecked); a 200 page that says "no longer accepting applications" would pass as live; the quote check cannot catch a misreading.
+- Of the 65 postings memory v2 marks removed, only 5 were confirmed gone by the per-posting API (the cap); the other 60 rest on absence from today's board list alone.

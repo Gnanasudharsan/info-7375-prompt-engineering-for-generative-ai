@@ -1,0 +1,8 @@
+# SOURCES.md — JS4
+- **Me (Gnanasudharsan Ashokumar):** the decisions in PLAN.md (steps, budgets, refusal paths), which review criticisms to accept or reject and the evidence for the rejection, the predictions, PREMORTEM.md's predictions, running every run, the independence judgment, the sign-off. Persona Ananya Rao is fictional.
+- **Claude (chat, claude.ai), 2026-11-30:** proposed the PLAN.md draft and the decisions table, drafted the tests in tests/test_js4_memory_notes_checks.py (committed before any JS4 code), PREMORTEM.md, the predictions file, the verification snippets in evidence/, and drafts of EVIDENCE_MATRIX.md, MEMORY.md, WORKERS.md and this README. It also gave me a wrong "today" date (2026-11-24), corrected from my machine's clock.
+- **Claude as first plan reviewer** (`claude -p`, fresh session in /tmp, 2026-11-30): review/claude_review_2026-11-30T1638Z.md. CE1 changed the plan.
+- **Claude Code 2.1.33x, default permission mode (every action approved):** built jobwatch/memory.py, notes.py, checks.py, scripts/recount.py, run_js4.py, trigger_premortem.py (session 36efe714; evidence/claude_code_js4_build_choices_2026-11-30.txt); then the js4 budget block, the planted source and --plant-injection; then the S5 fix with its regression test tests/test_js4_runner_live_s5.py.
+- **Claude (claude-opus-5-5 behind `claude -p`)** as worker B, the JS1 judge prompt (runs/20261130T172844Z-live/worker_b_attempts.json).
+- **Carried over:** my JS1–JS3 code (jobwatch/, tests/, prompts/, persona/) from js3-filter-tool-score at de8619df; my saved 2026-11-19 board responses (saved/).
+- **Data:** public Greenhouse (anthropic), Ashby (notion), Lever (spotify) board APIs; no login, GET only, allow-listed hosts.
