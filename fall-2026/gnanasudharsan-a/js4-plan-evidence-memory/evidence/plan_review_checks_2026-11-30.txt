@@ -1,0 +1,3 @@
+Greenhouse saved 2026-11-19: meta.total = 638 | jobs in body = 638
+['policy.check_url runs before every request. Redirects are never followed: a', 'redirect to another host raises PolicyViolation (stops the run); a same-host', 'redirect is returned as its 3xx Response for the loop to record. No cookie']
+['ALLOWED_HOSTS = frozenset({"boards-api.greenhouse.io", "api.ashbyhq.com", "api.lever.co"})', 'ALLOWED_METHODS = frozenset({"GET"})']
