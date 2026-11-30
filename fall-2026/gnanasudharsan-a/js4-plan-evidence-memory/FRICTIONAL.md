@@ -15,3 +15,8 @@ This is PLAN.md §2 executability condition (b) failing for real, before any run
 1) Claude Code hard-coded PLAN §5's budgets (gate_config still had JS2's 10 requests). 2) I raised the top-level values, which broke JS2's test_L19 and would
 have changed the JS2 loop's budgets. 3) JS2 values back at the top level, JS4's under "js4", the runner reads only that block, and test_L19 narrowed to
 "JS2 budgets exactly as GATE §3 + only the js4 key extra". Logged as reopened decisions in PLAN.md §7.
+
+## 2026-11-30 17:25 UTC — First live run crashed in S5 (runner bug); memory untouched
+runs/20261130T172529Z-live: S1-S4 ok (5 requests: 4 boards + 1 liveness), then S5 raised TypeError ("record() got multiple values for argument 'result'"),
+exit 1. S6/S7 did not run; state/memory.json stayed at version 1 (sha256 ae5dc211... unchanged). The day-1 replay never reached this code path
+(no network liveness), so the tests and the replay did not catch it. Kept as evidence; fixed with a regression test, then re-ran live.

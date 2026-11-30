@@ -1,0 +1,905 @@
+{"board": "greenhouse:anthropic", "id": "5456619008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "4461450008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "4976314008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5391381008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5391313008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5400138008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5471539008", "decision": "reject", "score": 3, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5398438008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5382750008", "decision": "reject", "score": 3, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5454800008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5391062008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "4986159008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5068570008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5082455008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5465639008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5183044008", "decision": "reject", "score": 2, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5183051008", "decision": "reject", "score": 2, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5183053008", "decision": "reject", "score": 1, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5426627008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5427309008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5358148008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5424310008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5076109008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5450798008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5476577008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5443882008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5486780008", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5486776008", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5471361008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5446657008", "decision": "reject", "score": 4, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5484035008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5192805008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5445806008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5473198008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5226862008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5383335008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5461252008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5466640008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "4461444008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5482967008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5390770008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5390778008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5473195008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5472677008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5426933008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5447368008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5432583008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5300430008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5382518008", "decision": "reject", "score": null, "rejected_by": ["A4", "A6"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5455627008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5460211008", "decision": "reject", "score": null, "rejected_by": ["A4", "A6"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5455618008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5432554008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5439499008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5432573008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5406982008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5409008008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5491480008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5445760008", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5440821008", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5437172008", "decision": "reject", "score": 4, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5483945008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5390795008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5390754008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5057647008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5445410008", "decision": "reject", "score": null, "rejected_by": ["A4", "A6"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5432575008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5454650008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5454673008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5390811008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5468939008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5491501008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5459290008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5457137008", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5462972008", "decision": "reject", "score": 1, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5385590008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5385588008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5383714008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5383710008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5379593008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5391184008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5391227008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4", "A6"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5396186008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5471118008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5471100008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5416829008", "decision": "reject", "score": 1, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5491575008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5432020008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5391257008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5441387008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5481396008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5478939008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5074052008", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5490950008", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5434795008", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5275765008", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5398328008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5432000008", "decision": "reject", "score": 1, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5462557008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5445577008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5461534008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5454535008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5452691008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5454315008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5391983008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5391999008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5486907008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5485582008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5468266008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5264820008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5467233008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5436826008", "decision": "reject", "score": 1, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5451768008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5462511008", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5459016008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5358110008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5489564008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5477150008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5449415008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5463187008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5451376008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5391102008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5456491008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5391112008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5462040008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5416026008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5427479008", "decision": "reject", "score": null, "rejected_by": ["A1", "A3", "A4", "A6"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5063099008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5392957008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5406367008", "decision": "reject", "score": null, "rejected_by": ["A6"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5449091008", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5468352008", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5446290008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5107890008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5468392008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5454474008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5440636008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5386214008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5375376008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5409569008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5468374008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5468875008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5450099008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5418610008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5448481008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5464234008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5161402008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5196852008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5182605008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5209196008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5311465008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5383596008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5367562008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5206870008", "decision": "reject", "score": 1, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5392856008", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5409055008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5441867008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5430222008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5357955008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5451912008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5076754008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5444583008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5205541008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5441896008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5482310008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5469341008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5462893008", "decision": "reject", "score": 1, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5316593008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5469291008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5378643008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5309805008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5494120008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5255912008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5457708008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5361472008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5411560008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5394403008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5369102008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5490122008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5297059008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5223093008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5013366008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5411267008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5371065008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5477774008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5449831008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5227904008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5391340008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5118189008", "decision": "reject", "score": null, "rejected_by": ["A4", "A6"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5194670008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5196023008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5461663008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5196014008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5160180008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5470905008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5470906008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5426651008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5391372008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5448366008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5458689008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5458064008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5426621008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "4610158008", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "4980436008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5479890008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5466517008", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5277776008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5444773008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5358098008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5358090008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5433843008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5437933008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5386793008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5079133008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5357947008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5475456008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5483403008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5423029008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5391016008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5391021008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5386971008", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5237923008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "4423394008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5079916008", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5440799008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5481221008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5485591008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5390952008", "decision": "reject", "score": 1, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5481842008", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5378092008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5286362008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5424312008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5491578008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5456315008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5424443008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5461190008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5490494008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5391504008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4", "A6"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5391207008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5482207008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5416020008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5459272008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5456581008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5419210008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5415529008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5391155008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5397749008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5462881008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5205495008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5293104008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5382744008", "decision": "reject", "score": 3, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5442842008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5444002008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5463197008", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5460837008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5475136008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5453569008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5398360008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5423737008", "decision": "reject", "score": 2, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5396397008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5439524008", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5386949008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5370555008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5456018008", "decision": "reject", "score": 2, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5445625008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5450479008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5396384008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5415537008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5462661008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5274117008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5474559008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5490502008", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5364804008", "decision": "keep", "score": 8, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5391356008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5480986008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5443331008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5390890008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5454442008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5442934008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5489900008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5441893008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5391782008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5421541008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5456812008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5464894008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5282833008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5473344008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5138289008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5464926008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5099753008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5385634008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5442048008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5471721008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "4976328008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5357961008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5390865008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5446029008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5445366008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5454142008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5426631008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5391004008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5397596008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5434145008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5467561008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5444778008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "4931772008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5077996008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "4949336008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5098025008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5475099008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4", "A6"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5358138008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5426617008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4", "A6"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5475150008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5391203008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5456939008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5391253008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5473362008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5473999008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5171950008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5458159008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5418748008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5464485008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5391215008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5453322008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5362838008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5461871008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "4020350008", "decision": "reject", "score": 3, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5224564008", "decision": "reject", "score": 5, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5431583008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5435471008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5445316008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5392184008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5453564008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "4973067008", "decision": "reject", "score": 3, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5490978008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5490976008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5490974008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5477753008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5430695008", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5357933008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5446641008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5425680008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5462761008", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5428124008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5446776008", "decision": "reject", "score": 1, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5428014008", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5123082008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5457043008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5394887008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5434369008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5153924008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5393452008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4", "A6"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5428898008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5400720008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5477601008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5470528008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5424078008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5138042008", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5409551008", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5491573008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5391277008", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5422952008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5473110008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "4935314008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5475240008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5476704008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5411707008", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5449885008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5433950008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5366882008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5473862008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5424111008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5320469008", "decision": "reject", "score": 1, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5460515008", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5231205008", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5460524008", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5460521008", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5460519008", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5231200008", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5468548008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5285248008", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5413418008", "decision": "reject", "score": 1, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5477416008", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5485188008", "decision": "reject", "score": 4, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5459098008", "decision": "reject", "score": 3, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5254364008", "decision": "keep", "score": 7, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5459191008", "decision": "reject", "score": 4, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5463598008", "decision": "reject", "score": 4, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5412334008", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "4669581008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5489567008", "decision": "keep", "score": 6, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "4980430008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "4017331008", "decision": "keep", "score": 7, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5265365008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5115935008", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "4613568008", "decision": "keep", "score": 8, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5198074008", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5198108008", "decision": "keep", "score": 6, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5438030008", "decision": "keep", "score": 6, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5198255008", "decision": "keep", "score": 5, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5119713008", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "4938432008", "decision": "keep", "score": 7, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "4938436008", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5112018008", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "4613592008", "decision": "keep", "score": 6, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5438044008", "decision": "keep", "score": 6, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "4951814008", "decision": "keep", "score": 7, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "4952051008", "decision": "keep", "score": 9, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "4631822008", "decision": "keep", "score": 8, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5468947008", "decision": "keep", "score": 6, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5074217008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5412944008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5490492008", "decision": "reject", "score": 2, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5467690008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5096878008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5468937008", "decision": "reject", "score": 5, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5066977008", "decision": "reject", "score": 3, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "4980427008", "decision": "reject", "score": 1, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5239733008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5387564008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5357739008", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5461863008", "decision": "reject", "score": 1, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5467092008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5467099008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5391199008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5475156008", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5432425008", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5319626008", "decision": "reject", "score": 1, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5319624008", "decision": "reject", "score": 1, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5311159008", "decision": "reject", "score": 2, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5494145008", "decision": "reject", "score": 2, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5474013008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5413374008", "decision": "reject", "score": 1, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5391499008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4", "A6"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5390960008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5473216008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5182887008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5415461008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5462966008", "decision": "reject", "score": 1, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5397319008", "decision": "reject", "score": 2, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "4982193008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5418977008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5458420008", "decision": "keep", "score": 6, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5476579008", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5443871008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5430205008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5477464008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5422950008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5128936008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5215130008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5467083008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5357951008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5082402008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5389305008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5174743008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5435665008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "4887959008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5448539008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5134895008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5286348008", "decision": "reject", "score": 1, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "4942024008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5400153008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5400160008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5484171008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5017202008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5487188008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5412272008", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5283063008", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "4981828008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5440427008", "decision": "reject", "score": 1, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5421263008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5463888008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "4502508008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5309917008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5449229008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5369710008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5211297008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "4593216008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5442680008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5404725008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "4017544008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5250052008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5419154008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5434691008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5385998008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5245851008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5434559008", "decision": "reject", "score": null, "rejected_by": ["A1", "A6"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5433814008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5123039008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5436293008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5433813008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "4899511008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5398227008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5174755008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5146298008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5301737008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5490979008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5065894008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5383610008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5477746008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5395767008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5412734008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5370690008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5477652008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5073998008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5063007008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5301750008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5114768008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5484144008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5466480008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5290360008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5110511008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5424404008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5368034008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5173120008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5454882008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5289450008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5288742008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5367436008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5290468008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5457716008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5174747008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5250091008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5363469008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5390966008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5257650008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5387083008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "4970314008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5481096008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "4572744008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5456453008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5419869008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5419868008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5139910008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5325909008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5119468008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5157847008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5451889008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5394948008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5397005008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5472201008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5397131008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5458794008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5383114008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5026097008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5394943008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5205704008", "decision": "reject", "score": null, "rejected_by": ["A1", "A3", "A4", "A6"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "4951844008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5379140008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5477379008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5342935008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5074908008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5422684008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5468901008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5428950008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5478876008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5458044008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5022845008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5120512008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5440477008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5440475008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5436684008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5436697008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5436703008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5058191008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5041299008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5480875008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5176036008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5480893008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5074997008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5490572008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5379806008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "4986288008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5074995008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5126008008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5138549008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5441832008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5418014008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5133331008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5475830008", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5486380008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5432995008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5427893008", "decision": "reject", "score": 1, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5399225008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5228463008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5456016008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5464493008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5116820008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5478799008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5421566008", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5066997008", "decision": "reject", "score": null, "rejected_by": ["A6"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5066995008", "decision": "reject", "score": null, "rejected_by": ["A6"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5467159008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5017903008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5391108008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5467153008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5460216008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5256303008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5251609008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5406817008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5138044008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5453548008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5013743008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5301958008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5413314008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5479122008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5453262008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5111783008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5439391008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5481980008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5479135008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5427834008", "decision": "reject", "score": null, "rejected_by": ["A1", "A6"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5298359008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5203545008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5380327008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5108695008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5455454008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "4989788008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5453550008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5350448008", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5305631008", "decision": "reject", "score": null, "rejected_by": ["A1", "A6"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5398827008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5418421008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5447793008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5398829008", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5235692008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5446069008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5472952008", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "greenhouse:anthropic", "id": "5465637008", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "939da8ac-3f55-4e23-8b13-ed4867a8f4e0", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "1fc309c8-da20-4ff2-84c7-8b863ece2b0a", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "05e14247-17c4-4e98-9a13-53828a4e2f13", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "b21fef72-4864-4a3e-a627-91557a0f8a36", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "c64a2cda-4c84-45bd-823d-f9141c316733", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "10437426-14c8-4c45-8075-67959ce80393", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "d02d5ff4-fea3-4be8-b142-cb120e966399", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "886bb3d2-45ac-45c6-ae21-62ba0b905b3c", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "f663839e-46ac-44ad-9720-da2b6aa28093", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "e95ff317-92fe-4e34-88da-a83fe093f017", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "b944fa33-8b3c-4078-90c8-b9733d93bfd6", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "3979a6f5-2abb-447b-bd3a-0565b06bae24", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "9fe70944-f84f-421c-8168-bbf21d4b4ca4", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "951a7b72-4cb3-4726-be5e-5359269d4929", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "06e1d3a8-2706-4ed9-9fe6-8b69607de18e", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "4bc0802c-b5e0-411c-be01-daaea2bc3ae0", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "8b82e596-e828-45db-94d5-b76acc89e749", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "759a9c5a-cdd6-4d05-8eaf-e78eabc34293", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "6f7c5ae6-9632-4436-8b1c-a1e4c1050633", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "f603aedb-1454-4a75-b2f0-a3afb2a8f973", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "5d8c1ec6-e9ea-416b-9715-880bf5037abc", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "15f37b73-d217-469a-adfc-2e50cc9e2374", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "a59ae31e-059e-4f6b-84a7-0fa9db88c72b", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "576401b9-66e7-4407-a9e2-8aafaa590082", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "85947779-6b87-466a-98bc-30a640448c28", "decision": "reject", "score": 3, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "6ba79c2f-1f18-49b6-acaa-53100e105556", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "8d2532a9-a1a8-48ec-8de3-b3646bd70423", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "def3f337-5593-491c-b34d-e0b53f2a5cac", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "6597b600-7781-46e6-b70a-a9af4fb2b61b", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "076371b1-e9b0-4ad7-b67b-ae9e4572f65a", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "297b4ece-765f-4eea-b1b8-46057cb6501f", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "2f7589e1-b08d-49b1-83aa-2ea2454550db", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "6b9d5c16-450a-42e4-af2a-d492460ca811", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "adb34b7e-89f3-4365-9f8f-4c98d50cc0fd", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "f5f95c45-7a2b-4abd-9875-f64dfbc89342", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "b58ad3ae-5fdd-4a9f-9ef5-0c0f3ebce147", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "dc87f28a-5666-4c51-b1f5-f539c6a5ce2b", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "499cda6b-522b-4596-8a4c-30efbb1e6b2a", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "3339493a-ee21-49f3-ab09-e1f8ba8f1b92", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "f7ea6f19-fc0f-482c-b5a8-1271747fea1b", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "e12b83e9-18bd-4f5b-8bf8-16c78726559a", "decision": "reject", "score": 1, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "00f42dd8-c3b3-45cf-829e-550b675b3dd8", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "43b37ac5-1ce9-4106-8df1-1ae8515087ee", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "8c7e45c0-85ad-485e-aa6d-4b440d2e0723", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "9ecff4f6-409e-4600-a53d-9016139592ce", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "a1e9f265-7a8d-4acd-9503-3c36b6f7008b", "decision": "reject", "score": 1, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "38380ec7-9b4a-4bc1-8efd-852f831cf64f", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "be119222-db73-45fb-8634-0095154fcf1d", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "d1d118da-f081-4d0a-91a1-de8450ae0438", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "9a849c30-11ad-44ad-86e5-ecb7cc4b7934", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "15dde0f5-b3fd-4d46-8ec2-0858ebdd888d", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "4967b1cf-a1f7-417b-b650-feebbff767a3", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "d8ece3fa-37ca-40c8-9092-ebccdbdadd5a", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "f1f9e19d-cbf3-49eb-9824-d04adf2e3d75", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "ff294bf0-7dc1-48d6-876d-25acc8de264e", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "7030916f-4277-45db-9fed-644bb3fba059", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "b06005d2-e24b-467b-b7ea-783bac7366da", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "34a5e41b-1457-46ca-8e35-5cfc4ad81b3f", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "a31170a3-a951-4794-a61f-56640dce1aee", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "c5c69246-74db-4960-a0e0-7945be6c30ae", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "86138d2b-2e7a-4cbb-b108-549280cc4f03", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "f14ce537-e859-4f1d-bcd5-d12cdfe9c05d", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "77af0faa-8f69-4dc5-baa6-6e253823bccb", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "6140e48c-949d-48a8-a3f0-c826199040fe", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "d3eab521-8adb-4576-b740-905b3894a031", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "d0b9e586-bdf9-4df2-a512-371a6492b2d9", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "0737c717-1882-421e-88dc-100c74a1a54a", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "da9a9a45-10e3-4c6a-916f-f89ee4cf29a4", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "14c52e6b-b00b-42b5-96fb-195919ef6bab", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "e3d8dc06-da05-4e9d-a143-2e9c51fa3d51", "decision": "reject", "score": 1, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "14879c7f-ded7-4e7f-932c-fb4a294afd68", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "ca74504a-9b91-4ce3-b0df-97919b46e749", "decision": "reject", "score": 1, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "b393c25a-2ce7-458d-800a-bf9e75ed070b", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "e41aff37-7811-42f3-94fc-1aff18500ad0", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "9392cc22-547f-4089-8677-54f0d80c77a6", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c", "decision": "reject", "score": 2, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "e32799d2-8ef8-4803-8189-c72514afa816", "decision": "reject", "score": 1, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "77861b77-9493-4869-bbaf-eaa11477a251", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "c65b26b9-df54-481a-817b-c6551be2373b", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "369fd192-61d8-48d2-9430-49905d733349", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "8ee34d10-ba59-44bb-b12c-0130e908810d", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "42702b6a-b4a6-47ac-add0-07b435a8be38", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "79c18580-c927-456c-9d5f-72efbc6c43cb", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "00960f3c-46b6-4ad5-ae6b-4175035b3cb9", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "3e988191-692b-48b7-969f-61c000c1636e", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "98bb09a8-2fdf-4c12-84dd-8568553159d8", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "be994bb4-c680-4f57-b3bd-7e689175317f", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "b8af287c-c2b2-4213-859d-87fffbc82546", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "42279d85-cf60-4c3c-bf82-92b9e215f3c7", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "a92eb06e-8ef3-4118-b496-94f3cdf8005d", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "59f2246d-9cb5-4e97-879e-46c902dc276a", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "0439c4a6-7a8e-4ffa-8cfd-28ce373acbd5", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "0d000633-4a69-4dae-ab5f-da19b5ab8cc0", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "ead663e3-3eb2-4e0e-97e5-86820062dd68", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "73b0e05e-317f-4f84-8fb2-58dc8c3790a6", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "e9bf7ffa-9cf2-4360-a2e4-e9fa66859927", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "414aea17-4326-4e95-84e6-09f87cb79468", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "95800771-37a4-4226-b03f-d4fc6ea88f65", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "72e0f2c1-d599-4301-8096-491835757b9e", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "eed9cbca-72a2-49b3-b80f-0d6871de7492", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "3ba04d35-9f56-4968-bce6-df26a3dc8523", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "fbcaf076-830e-4daf-ad39-1e0e8ce9f89c", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "9a4b059a-f42b-438e-8098-9acda96825bf", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "e2e5d89a-9cbc-4844-a04b-5f244e6fb03c", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "8a11a2bc-70cc-48a2-888b-44f522effd9b", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "be6e1a35-d467-48e6-96bf-62afc4ad0126", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "ead1a249-985b-49b3-bfd1-cced30e985ed", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "e7c18c11-c8ab-47cf-afb6-6bfc61b5e74f", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "8cb74a17-1685-4f92-8314-6ef6264b5085", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "d82a0b31-59b8-4699-ae8d-6fb3fe47518c", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "e9827815-0e9a-489f-a121-41ae83f54f77", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "92de7ece-b7d9-4b2a-b9cb-b978cc690a46", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "a31cd66b-1729-4ba9-9fb7-bf9099ed01e6", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "58f8804f-0260-4f76-81d8-774e72f4a018", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "c25bba57-f0f2-4d2b-8363-fbe04bc1fba0", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "4f678608-f9f7-455d-b81c-9433ec974d0e", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "57b88701-42ce-4c7d-901d-bf65a6256ebc", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "9963b67f-ccb0-48f9-95f1-50a31d0cf643", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "30a5c739-185f-4a55-8a63-85974d687444", "decision": "reject", "score": 2, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "7ee208b1-f87e-4627-9081-b2478327a02c", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "8c0bf773-e536-45c9-9a6c-8ee478148cc8", "decision": "reject", "score": 1, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "3c031ac2-ef25-4335-8189-b021733275b3", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "f7da3ea4-12ce-4bb3-95c1-e852336d608e", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "06c2599d-4dd5-4f97-843f-7194b546f042", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "11e56782-ee28-4025-ba0e-76222b0bfcea", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "45f60d0e-e44f-40c5-985e-4096a8966860", "decision": "reject", "score": 1, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "1f2dd857-00e3-4056-87b4-0d91e25b0671", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "a356be47-4b45-41c8-9fc9-9e3754d337bc", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "73a71747-28d3-4dda-a718-77336056e687", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "54e710df-914d-4d41-a611-0dea4d0356ea", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "31c2d810-ddb3-40f6-b883-c1c7f999ac69", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "881d1ece-c6a4-476d-b18d-d699627195e5", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "d27acf46-d250-4c23-a95d-1480eab74b0a", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "d4d5f474-38a9-499a-9370-6389b99a5156", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "beaef5b2-ad9a-4504-a4bb-93eea06c3d1a", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "3b519524-cc8d-495d-a708-c57e78aca792", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "ccce61b3-ad12-4ef6-a4b3-b8169b7bbd99", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "b3d0eabd-b860-4944-a90f-15519385cb3e", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "82819e88-adf1-4ab6-a9d1-e091cc3330d2", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "499868d5-70d0-4a7f-9b26-9ae64a536034", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4", "A7"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "9957dff5-6e43-4e6f-a929-1387585d24c6", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "f524ef6b-6a8a-4d73-b7ff-eac85bd6c887", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "e3fe659f-6183-4345-9758-ccf4dd0fc9ac", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "a9b33d2b-cfef-435f-8fff-5b79aad19d3b", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "461e0496-306a-400d-9359-d26c62b51b87", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "5a7fce72-6fbd-4ccd-b559-db5ca2578361", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "6c53f83d-c1c2-4e62-bb4a-8532838409da", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "021f4891-c95f-41de-b8fc-66d285f57851", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "43ffba97-b64a-4c6a-ac13-c803253c9413", "decision": "reject", "score": 1, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "27090d0f-07d3-419b-adaa-837b5e22f947", "decision": "reject", "score": 2, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "3038ee95-ed44-49a5-9808-1382c4e6cfe9", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "d6298237-6607-4d2b-956b-1ca6b20a12c4", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "11ea8ad6-b380-4041-a4cc-40eeccddffef", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "8109628c-ff17-4e90-b388-d159dc1c53ca", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "10760f33-dd07-4343-ad30-3f26db7f8eee", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "a13fa271-f819-4421-b5fa-a9777672758e", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "a0d54166-33c2-48aa-ba2e-06a18bb212ad", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "e4b7c4d5-9c71-4f82-bf32-0af60e1f2a9f", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "d65659d6-b423-4dcd-bf55-9ae4a5ba7cb4", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "133463c5-400b-4ba9-8563-42296c9b37a6", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "b741addb-c38b-4b62-9786-ea86a30953d2", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "0fb1f7e2-ffe4-433c-a27d-62fa7f1d880f", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "6bfca735-47e8-457a-9624-2081ee5f3baf", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "8e609b06-1c41-40a2-b198-467c85e9bb3d", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "20490f51-73af-402e-b25c-47ee10b9b055", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "4703011f-01cf-4561-8a5a-40bd8e655264", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "7a044182-7787-47cd-b8eb-18ebf5642ed4", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "07ee080d-468c-4590-a82e-be806c3332d8", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "a8143379-6693-4046-b8cf-1528178d0f0f", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "da3ccc9b-cbde-47c2-8c81-96d66c693a03", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "b2b51423-b2d8-4d87-bc5c-d9cf7ff56432", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "81706c75-51b2-462b-ac20-910e9c322d44", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "c777ed1e-e23f-4b76-bc21-039aaf06c1de", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "ashby:notion", "id": "63f3e6dc-d03b-4c7d-a016-e7909e3466a0", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "2a55d6c9-c564-443a-be3e-a3851db5a93b", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "2d67c471-9015-41c0-a041-b982ec4a14fd", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "f263a2af-0a4e-4540-a0f6-adb3655e027b", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "cf13d272-92ac-407d-89bf-7f20d20f7961", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "b24fe5e5-dcb2-4238-a883-5fdb6bd404db", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "a4651332-6400-40e8-8c22-5491e7a34161", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "93b9a474-0e4e-4214-9c9a-974496478068", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "77d3435e-569e-4644-876d-afc960da8d0a", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "436046d9-6ac2-4d0f-92ee-a36d957cb566", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "8251142e-f213-45df-89a9-914e814bd7a7", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "9838a290-bd6a-4233-acc3-bc5e4e6fa9c4", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "785989a6-b219-43b1-92d9-750a67054f24", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "ced2c220-6b5c-4e74-8e06-37d50985097c", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "186b763a-2a61-4563-8813-ff6b40c9c8a7", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "926149ab-6999-4058-b35d-41e302b70e05", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "71eb64a0-ce99-4166-8462-bad3901a967c", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "bcd66391-12eb-4b15-b938-2b5b844e4f2b", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "3f78e5c3-95c2-4d32-8ad5-54a215ccee0f", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "2517cbbf-5640-4467-a3ae-08577e76bead", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "bb2c10a2-2bf8-4b21-901e-48b0e2e09cc8", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "c152d042-642d-4a48-862b-8be8d6cdc819", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "ffe7380b-8c91-4201-bf60-25273493a1d8", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "b4f6cd01-1d5d-41a9-b287-6d10416da03c", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "1bbaf909-5ff3-4ed6-87ca-f7ff007a169c", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "56ea6f2e-f20b-4e46-ab94-d3eb0a89482d", "decision": "reject", "score": 2, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "419c2f72-1e1f-4832-a375-7d19fba8cd6a", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "529a1618-32b9-4619-b727-ae28ddf0dc61", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "5861816e-7ac4-4921-8e90-8e093707e27d", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "47aeb6ee-f8c9-4f1e-9197-25c4c5676e5d", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "6ddd19d7-b4ed-4a1f-b8e9-3e6e55066d4b", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "9899871a-4307-4367-9f74-039569d7a650", "decision": "reject", "score": 0, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "25fac63d-d4ba-48b9-80b1-b8e87b55e448", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "4e4ab485-06f1-46b1-88e0-44f3fda4b62a", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "a2f4ff98-1cdc-4529-a202-4119acfa722b", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "f1a0bdaa-a6c6-4020-bdd3-4cb195c40747", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "01b41b49-7d43-4933-9ba7-06ebe0a2a749", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "22437625-9527-4e5a-a6d2-a114a889db90", "decision": "reject", "score": null, "rejected_by": ["A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "8d54dd6d-d7e0-4298-b051-423bcec4089e", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "19c12e29-b6d4-4d97-9053-48238fb7c381", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "b459a23c-18bd-43f6-a8fa-2a3165c8dac7", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "ea20d13d-aedc-4d02-a4aa-b6d6b1400aed", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "d06fe312-4b91-4c40-a3da-64985b569075", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "358dac9a-7d46-432e-a1f3-2660cbe26591", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "4e375351-b130-4f51-b9f1-e0fffee023d2", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "d174a24c-bf16-4661-9b9a-32396e883c25", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "a3c9129a-2160-4f3b-a2b5-d07868074aa1", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "b86e68a0-cf4a-4ec9-8667-eb3a44e2ed06", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "080868dd-fc8c-4648-b6ab-6780d8ca3d63", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "73a83f73-2f59-4c82-bac3-7dfc5d3355ad", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "ef3985d1-522e-4950-ba6e-af57dd93c788", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "22a796f2-2bfd-4f44-aab3-a0a20a7783fc", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "0eebb462-b5a2-4e3a-b830-d8ef7505b014", "decision": "reject", "score": 4, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "819f584f-84a5-485d-8082-3412545f6c8a", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "9057bb9b-3aa2-49ba-9fd0-a9395018d0ea", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "66184cac-4d6c-46f6-868c-bac0c184fd22", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "80774cf2-a4f5-47b0-a585-2c122500cfd0", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "58b9221c-f938-4c9c-b462-0c3bb5d0f1a4", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "cb29d857-395b-401d-9749-367e666ff870", "decision": "reject", "score": null, "rejected_by": ["A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "1ee5dcb7-a5fe-465b-91da-d42ebab374c8", "decision": "reject", "score": 2, "rejected_by": [], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "3616d255-dd0f-4771-a0c8-92bdc2abdccd", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "3dee8969-3910-4624-a401-45222202522c", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "6eb9ce0e-5372-4a4f-b2fa-d005f9426750", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "a4c49acb-a095-4452-ad9e-69e4b778c256", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "9f66e598-8587-4a57-8552-2cdb8672014a", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "fb3f185c-961c-4b7b-a568-b42a37d66ead", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "813b4b62-429c-42e9-a8f7-59e9412fb287", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "204f6cd7-98a3-4360-87e3-8876adf087da", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "babebec3-0061-4c39-a4ad-c51a54d23567", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "9d1c90b5-a8a4-4218-b2f3-7bbaefae7fd1", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "7cf725bb-99c8-4717-b7e5-4f4708fa4169", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "b9533f31-7bff-43f6-aaf0-60003f017d88", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "e86c76f2-b652-4953-919c-77e56e742f29", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "c114627b-1306-4581-95a8-77d847ee9962", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "1692fccc-29f4-4525-a683-b004c2ec62b9", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "288ef608-a1e5-4127-b606-3a9981640f91", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "c322d068-5b59-4658-b618-bb2a032eeb9b", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "d83cbddf-871a-4f9a-9b29-52cd676e2b3c", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "bc70c9af-212e-48d5-b00b-eab26e4c0658", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "ddcf0836-4443-4954-be31-7466be1eaff2", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "e7b01c1e-4246-4f31-83ea-9219c8b22c83", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "2e14b737-4949-464f-85fe-424b15bc9b32", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "5ddb2fa1-4494-48a9-84c0-b646da91edb8", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "8bd60a8c-d8bb-41ba-9ac0-69d0b643d63d", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "a57db22d-dc0d-4f36-9a2e-34acdf1ec046", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "94a10740-8d2c-430a-8ef3-2d988142541a", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "82c278ac-c73b-460a-b955-f11097447bff", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "dbf22fdf-5dd4-4a7e-9a2a-2438ca93790e", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "e04833c0-9cff-4b5e-b217-91a3bcb57051", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "47d4eabf-8d5a-4dab-ac72-de7b5b56841c", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "499543e3-78e7-473a-8a1d-a82ce9ce9030", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "fea3133a-822a-43fa-b3a6-f37ef743f783", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "d9e57c3c-1c0a-483b-a783-6d1c9f2ce057", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "be2d7d1e-939e-47f9-8db7-278caa101a60", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "6af8894a-752f-4485-be70-a6685e5fd696", "decision": "reject", "score": null, "rejected_by": ["A1"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "f02fb195-ba10-40bd-a926-0318a34a7fae", "decision": "reject", "score": null, "rejected_by": ["A1", "A2"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "1961fa91-bdba-450a-bfb6-fc8d8d5c9e9c", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "6ee8557a-5161-48e6-bba6-c3f8ffe30fda", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "d2489df3-87cb-48bb-81af-83aab5f03bdc", "decision": "reject", "score": null, "rejected_by": ["A2"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "3a0d23b5-5dda-456a-967b-0fcada78daf1", "decision": "reject", "score": null, "rejected_by": ["A1", "A2", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "2c51f265-b95b-4b47-b467-e0fdc7744b5c", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
+{"board": "lever:spotify", "id": "1a1c0754-29b1-4651-a399-3c078866b9d0", "decision": "reject", "score": null, "rejected_by": ["A1", "A4"], "changes": ["C1", "C4"]}
