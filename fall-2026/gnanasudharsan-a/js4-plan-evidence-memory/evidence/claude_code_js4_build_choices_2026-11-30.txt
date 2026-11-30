@@ -1,0 +1,70 @@
+# Claude Code JS4 build reply, session 36efe714-c123-4f7a-9973-2688af1713a4.jsonl, timestamp 2026-11-30T17:13:42.721Z
+
+I built all six files. The full suite passes: `python -m pytest -q` gives **212 passed in 1.04s** (192 JS3 + 20 JS4). I did not run `--replay`, `--live`, `claude` or the trigger, and made no commits. Apart from the new files, I wrote nothing inside the project.
+
+**What I ran besides pytest (offline, read-only):**
+- `scripts/recount.py` on `saved/20261119T162945Z/` counted anthropic 638, notion 169 and spotify 92. The 404 board came back null, not 0.
+- I fed the saved bodies to the S4 quote generator and the S5 checker in memory, without starting a run. v1.1 keeps 15 postings, all Anthropic. All 15 sponsorship quotes and all 15 pay quotes PASS the verbatim check.
+- That PASS rate is partly guaranteed by design: the generator takes its quotes from the same unescaped field text the checker searches. The check catches tampering and generator bugs. It does not test whether a quote means what the claim says.
+
+**Choices PLAN.md does not decide:**
+
+*Budgets and exit codes*
+1. **Budget conflict.** You said to use PLAN §5 (40 requests), but `gate_config.json` says `max_requests: 10`. I hard-coded §5's 40 / 300 s / 120 s / 10 calls in `run_js4.py`. `gate_config.json` only supplies `request_timeout` (30 s) and the S1 sha-vs-HEAD check. With 10 requests, the day-2 liveness checks could not fit.
+2. **The deliberate 404 board makes the run `incomplete`** (exit 2), as in JS2. So day 1 cannot exit 0.
+3. **Exit codes:**
+   - 3 (refused): S1 invalid, gate_config differs from HEAD, a SHA256SUMS mismatch, a policy violation, or a StaleWrite/LockHeld at S6.
+   - 2 (incomplete): a failed board, a FAILED claim (including PLANTED), budget exhaustion, or a gate failure.
+   - 1: an unexpected crash. You didn't list this code.
+4. **Not counted as incomplete:** a skipped or unavailable worker B, and claims left unchecked because they are below the top 20.
+5. **Budget runs out during S5:** S6 is skipped and memory is not written, following §2's "S6 must not run".
+
+*Memory and checks*
+
+6. **Statuses on day 1:** replay takes HTTP statuses from the saved `report.json`, which SHA256SUMS does not cover. A board counts as ok only if it is "ok" there and its body also parses.
+7. **A 200 response with zero postings counts as a failed board** (`suspect_empty`) if memory still holds postings for that board. CE1 then keeps them `not_observed`.
+8. **Removal checks:** if a removal is contradicted (the per-posting API returns 200 or anything other than 404/410), that posting is held as `not_observed`, not `removed`. I added a `hold_removed` key in `run_meta` for this.
+9. **Field labels:**
+   - Each posting keeps `source`/`observed_at` from its last real sighting.
+   - Separate `status_source`/`status_observed_at` fields record when its status was set.
+   - Postings already removed stay as they are. A removed posting that reappears counts as `added`.
+10. **What memory stores:**
+    - Every posting from a successful board: title, location, filter decision and score.
+    - Facts come only from PASS location, sponsorship, pay and live claims.
+    - Board counts are checked but not stored as facts.
+11. **Diff location:** the diff file goes to `state/diff_v<v>_v<v+1>.json`, written after memory and never overwritten.
+
+*Claims*
+
+12. **How quotes are taken:**
+    - Quotes are sentences inside a single HTML text node, after unescaping up to 3 times. Greenhouse escapes its markup twice.
+    - A claim is the first run of consecutive matching sentences, with up to 5 quotes. Headings ending in ":" are skipped, and a lone range dash is allowed inside the run.
+    - So Anthropic pay comes out as `["$190,000", "$230,000 USD"]`.
+    - I make no interpretation claims, such as "sponsors: yes".
+13. **"Absent" claims are checked differently from the generator:** a broader pattern runs over tag-stripped text. I added `checks.check_absent` for this, a fourth function you didn't list.
+14. **Quote checks run on every kept posting.** Only liveness is limited to the top 20. On day 1, live claims are marked `not_network_checked` and are not facts.
+15. **Liveness only covers Greenhouse postings.** Ashby and Lever kept postings are marked `unchecked`. Removal checks are Greenhouse-only too.
+16. **Retries:** liveness checks get the same single retry as boards: one retry after 5 s, for a timeout, connection error or 5xx.
+17. **PLANTED:** the planted count is the true count + 1 on the first ok board.
+18. **Ranking:** postings are ranked by score, with ties broken by board id, then posting id.
+
+*Workers and files*
+
+19. **Worker B:**
+    - It replicates the judge with exactly one attempt, without changing `claude_judge.py`, whose `MAX_ATTEMPTS` is 2.
+    - It skips non-Greenhouse postings, because the validator needs an integer id.
+    - It stops after the first CLI failure, and each call's timeout is whatever remains of the 120 s.
+    - Raw CLI output goes to `runs/<id>/worker_b_attempts.json`.
+20. **Workers run one after the other, A then B.** Each stops at its first StaleWrite/LockHeld and never retries.
+21. **Notes schema:**
+    - Verdict sets are per worker. A: `keep`/`reject`/`cannot_tell`. B: `RELEVANT`/`NOT_RELEVANT`/`judgment_unavailable`.
+    - Optional fields are `run_id`, `observed_at`, `score`, `rank`.
+    - Source is `replayed`/`live` only, so PREMORTEM Prediction 2's planted posting would need a schema decision first.
+22. **What `report.md` leaves out:** all posting text, including titles and quotes. Those stay in `summary.json` and `checks.json`.
+23. **Write permissions:** `policy.py` allows writes only to `runs/` and `state/`, and I didn't extend it. `run_js4.py` checks `notes/` and reads of `saved/` itself.
+24. **Run naming:** run ids look like `<UTC now>-replay` or `-live`. On replay, `observed_at` is the saved time, 2026-11-19T16:29:45Z.
+25. **Trigger script:**
+    - It needs `state/memory.json` to exist, so run `--replay` first.
+    - It uses two spawned processes and a barrier. Writer A re-observes everything; writer B fails every board.
+    - Either refusal, StaleWrite or LockHeld, counts as "as predicted".
+    - The temp folder is kept, not deleted.

@@ -277,4 +277,7 @@ def test_L18_trace_and_report_are_written(root):
 
 def test_L19_gate_config_matches_gate_section_3():
     cfg = json.loads((Path(__file__).parents[1] / "gate_config.json").read_text())
-    assert cfg == BUDGETS
+    # JS4: gate_config.json also holds the JS4 budgets under one extra key, "js4" (PLAN.md §5/§7).
+    # Every JS2 budget must still be exactly as GATE §3 says, and no other key may be added.
+    assert set(cfg) - set(BUDGETS) <= {"js4"}
+    assert {k: cfg[k] for k in BUDGETS} == BUDGETS

@@ -68,3 +68,5 @@ Accepted: CE1–CE5, the S8 gating contradiction, partial write vs. incomplete, 
 (Logged here with date, what changed and why, if a later finding reopens an earlier decision. Not edited to look as if I knew.)
 - 2026-11-30 (during the build): gate_config.json still held JS2's budgets (max_requests 10) while §5 says 40; Claude Code had hard-coded §5's values in the runner.
   §5 says budgets change only in gate_config.json by me, so I updated gate_config.json to §5's values and had the runner read them. Nothing ran before this.
+- 2026-11-30 (same build): JS2's tests/test_loop.py::test_L19 required gate_config.json to equal JS2's budgets as a whole, so any added key failed it.
+  I narrowed it: every JS2 budget must still be exactly GATE §3's, and the only extra key allowed is "js4". JS2's budgets and loop are unchanged.
