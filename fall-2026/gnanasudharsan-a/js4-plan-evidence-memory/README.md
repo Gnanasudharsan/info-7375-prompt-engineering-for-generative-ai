@@ -19,7 +19,7 @@ The runs (already done; outputs committed; re-running them writes a new memory v
 `python scripts/run_js4.py --live --plant-error --plant-injection` (day 2: GET to 3 allow-listed hosts, up to 10 `claude -p` calls).
 
 ## What ran (2026-11-30)
-- Day 1 (**replayed** from my saved real 2026-11-19 responses): runs/20261130T172341Z-replay, memory v0→v1, 899 facts.
+- Day 1 (**seeded**: replayed from my saved real 2026-11-19 responses): runs/20261130T172341Z-replay, memory v0→v1, 899 facts.
 - First live run crashed in S5 (runner bug), memory unchanged: runs/20261130T172529Z-live (kept as evidence).
 - Day 2 (**live**): runs/20261130T172844Z-live, memory v1→v2 (71 added, 65 removed, 834 still present); the **PLANTED** count and the **PLANTED** injection posting are labeled in the run.
 
