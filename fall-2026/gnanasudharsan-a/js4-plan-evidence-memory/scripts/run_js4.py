@@ -620,12 +620,14 @@ def greenhouse_posting_url(board: dict, posting_id: str):
 def _liveness(run, transport, board, pid):
     url = greenhouse_posting_url(board, pid)
     if url is None:
-        return None, {"result": "unchecked", "reason": "no per-posting Greenhouse API for this board"}
+        return None, {"reason": "no per-posting Greenhouse API for this board"}
     status, _, attempts, error, files = _request(
         run, transport, url, f"raw/live/{_safe_name(board['id'])}_{pid}")
     live = checks.check_live(status)
+    # Evidence must not carry a "result" key: record() takes the result positionally.
     return live, {"url": url, "attempts": attempts, "error": error, "raw_files": files,
-                  "checked_at": utc_now().strftime(ISO), **live}
+                  "checked_at": utc_now().strftime(ISO), "status": live["status"],
+                  "liveness": live["result"]}
 
 
 def s5_check(run: Run, transport, boards: list, results: dict, summary: dict, recounted: dict,
