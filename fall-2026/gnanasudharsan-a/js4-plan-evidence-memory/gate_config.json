@@ -1,1 +1,9 @@
-{"max_boards": 5, "max_requests": 10, "max_seconds": 120, "request_timeout": 30, "max_judge_calls": 10}
+{
+  "max_boards": 5,
+  "max_requests": 40,
+  "max_seconds": 300,
+  "request_timeout": 30,
+  "max_judge_calls": 10,
+  "worker_b_seconds": 120,
+  "max_claude_calls": 10
+}
