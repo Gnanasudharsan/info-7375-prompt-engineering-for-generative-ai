@@ -41,7 +41,7 @@ The runs (already done; outputs committed; re-running them writes a new memory v
 
 **Not claiming:** that the postings' details are true beyond what the source says; that any employer would sponsor this fictional candidate; that worker A and worker B are independent opinions; that memory describes the world after each fact's `observed_at`.
 
-**Signed:** (I sign after reading and correcting every line above.)
+**Signed:** Gnanasudharsan Ashokumar, 2026-11-30. I read and corrected every line above.
 
 ## Driver's seat
 | Claude should | I should | why it stays mine |
