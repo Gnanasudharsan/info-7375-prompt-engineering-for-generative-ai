@@ -1,0 +1,10 @@
+fresh clone of ad0ac4dbd5d294a46f4075889499675a3569a966, Mon Nov 30 20:02:40 UTC 2026
+214 passed in 1.17s
+      "reason": "no \"jobs\" list"
+    }
+  },
+  "tool": "scripts/recount.py (does not import jobwatch)"
+}
+trial 1: A=wrote; B=LockHeld -> as predicted: writer A wrote v3; writer B got LockHeld; file equals the winner's bytes
+real state/memory.json unchanged: True
+evidence=/private/tmp/js4fresh/fall-2026/gnanasudharsan-a/js4-plan-evidence-memory/evidence/premortem_p1_20261130T200242Z.json
