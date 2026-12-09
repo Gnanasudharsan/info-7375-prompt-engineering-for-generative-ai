@@ -50,4 +50,4 @@ Live run runs/20261209T034220Z-live (memory v2 → v3) → proposal of 17 postin
 
 **Not claiming:** that the shortlist contains the right jobs for the candidate (claim C12, removed); that any employer would sponsor her; that a 98% skip rate means the filter is correct; that the audit found everything; that this agent is ready for my real search. My decision is NARROW (DECISION.md).
 
-**Signed:** (I sign after reading and correcting every line above.)
+**Signed:** Gnanasudharsan Ashokumar, 2026-12-08. I sign for the Checked items above; the escalation and evaluation gates were not cleared.
