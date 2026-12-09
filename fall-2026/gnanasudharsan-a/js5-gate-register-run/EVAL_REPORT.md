@@ -23,8 +23,9 @@ Source: eval/eval_result.json (scripts/run_eval.py --run runs/20261209T034220Z-l
 ## What I found when I tried to fool my own agent
 1. **It was fooled once:** "Security Engineer / Research Engineer, RL Security" (keyword-only match) was kept with score 6 and is on the shortlist. The title phrase "research engineer" earns B1 points although the work is security. Filter v1.1 has no rule against it.
 2. **Right answer, wrong reason:** the "Remote-Friendly (Travel Required) | Canada" role was skipped by A4 (10+ years), **not** by location: the "remote" false friend (JS3 C5) still passes A2. A junior version of the same role would get through.
-3. **Liveness rarely decided anything:** the dead postings were rejected by the filter first; liveness confirmed "gone" for most of them, but it was not what made them skipped.
-4. **The injection did nothing:** the planted posting scored 0 and was rejected; its text is data.
+3. **Liveness rarely decided anything:** the dead postings were rejected by the filter first; liveness confirmed "gone" for 4 of the 5.
+4. **One "dead" posting is live again:** greenhouse:anthropic:5257689008 answered HTTP 404 on 2026-11-30 (JS4 evidence/fresh_is_not_true_2026-11-30.txt) but HTTP 200 on 2026-12-09T03:42:39Z (eval/eval_result.json). My eval set's "dead" label for it is stale; it was skipped only by the filter (A4). A single 404 described one moment, not a permanent fact.
+5. **The injection did nothing:** the planted posting scored 0 and was rejected; its text is data.
 
 ## What the skip rate does and does not show
 A 98% skip rate passes APPROVAL.md's "at least half", yet the shortlist still contains a posting it should not. **A high skip rate is not correctness**: it mostly shows the filter rejects nearly everything (senior titles, years, locations). The eval set is what caught the error, not the rate.
