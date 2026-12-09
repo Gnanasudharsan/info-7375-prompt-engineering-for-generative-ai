@@ -1,0 +1,8 @@
+# SOURCES.md — JS5
+- **Me (Gnanasudharsan Ashokumar):** the decisions in APPROVAL.md (expiry, approver, attention budget, escalation case) and REGISTER.md; both approvals and the revocation; the controlled-failure prediction and trigger; the judgment of every audit finding; the decision (narrow), the transfer reflection, and the sign-off. Persona Ananya Rao is fictional.
+- **Claude (chat, claude.ai), 2026-12-08:** proposed drafts of APPROVAL.md, REGISTER.md, CONTROLLED_FAILURE.md, the predictions, tests/test_js5_gate.py (committed 776ba2fc before any gate code) and tests/test_js5_stop_switch.py, claims/claims.json, scripts/claim_graph.py, scripts/check_links.py, the ten packet documents, EVAL_REPORT.md, the AUDIT.md judgments table (I accepted it after checking the repo evidence for B2, A7, A10, B8, E8, E9) and DECISION.md (written from my three answers).
+- **Claude Code (default permission mode, session a5b1d0e9; every action approved):** jobwatch/gate.py, scripts/make_proposal.py, approve.py, gate_check.py, run_eval.py, eval/build_eval_set.py, the STOP check in run_js4.py, and routing writes through policy.py (evidence/claude_code_js5_build_choices_2026-12-08.txt).
+- **Claude as audit reviewer** (`claude -p`, fresh session in /tmp, no repo access, 2026-12-09 03:51 UTC): review/audit_review_2026-12-09T0351Z.md.
+- **Course:** scripts/validate_course.py (the course repo's handoff check, run per AGENTS.md).
+- **Carried over:** my JS1–JS4 code and state (js4-plan-evidence-memory at f092ef41), and evidence linked from packet/.
+- **Data:** public Greenhouse (anthropic), Ashby (notion), Lever (spotify) board APIs; GET only, allow-listed hosts.
