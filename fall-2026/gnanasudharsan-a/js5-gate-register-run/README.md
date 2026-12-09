@@ -1,5 +1,6 @@
 # Job-Search Agent 5 — The Gate, the Register, and the Supervised Run
 INFO 7375, Gnanasudharsan Ashokumar. Persona: Ananya Rao (fictional). **Built on JS1–JS4** (started from js4-plan-evidence-memory at f092ef41). Language: Python.
+**Note:** packet links into ../../js4-plan-evidence-memory/ resolve in the GitHub repo (same commit), not inside this zip, which holds only the JS5 folder.
 **Read in this order:** APPROVAL.md → REGISTER.md → EVAL_REPORT.md → CONTROLLED_FAILURE.md → CLAIM_GRAPH.md → packet/ (01–10) → AUDIT.md → DECISION.md → FRICTIONAL.md → SOURCES.md.
 
 ## Toolchain
