@@ -11,7 +11,7 @@ P6. The link checker only checks that a phrase appears in the target, not that t
 
 ## Review
 Reviewer: **Claude as reviewer** (`claude -p`, fresh session in /tmp, **no repo access**, given only the text of APPROVAL, REGISTER, CONTROLLED_FAILURE, EVAL_REPORT, CLAIM_GRAPH and packet/), 2026-12-09 03:51 UTC: review/audit_review_2026-12-09T0351Z.md.
-It returned 38 findings (A1–A10, B1–B9, C1–C8, D1–D6, E1–E9). **My predictions it confirmed:** P1 (A5, B8), P2 (A3, D2), P3 (C7), P4 (C1), P5 (C2), P6 (B1). **It found what I did not predict:** A1, A2, A4, B4, B6, B7, E3, E9, and others below.
+It returned 42 findings (A1–A10, B1–B9, C1–C8, D1–D6, E1–E9). **My predictions it confirmed:** P1 (A5, B8), P2 (A3, D2), P3 (C7), P4 (C1), P5 (C2), P6 (B1). **It found what I did not predict:** A1, A2, A4, B4, B6, B7, E3, E9, and others below.
 
 ## My judgment of each finding
 | finding | my judgment | why (evidence) |

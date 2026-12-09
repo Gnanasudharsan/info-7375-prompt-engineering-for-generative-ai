@@ -1,0 +1,2 @@
+# search run 2026-12-08: grep -rniE "smtplib|sendmail|requests\.post|urlopen\(.*data=|selenium|playwright|mailto" --include='*.py' jobwatch scripts eval
+# result: 0 matching lines (no send, apply, form-post or browser-automation code)
