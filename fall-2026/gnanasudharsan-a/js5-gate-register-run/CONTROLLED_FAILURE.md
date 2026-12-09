@@ -12,7 +12,7 @@
 - **Triggered** 2026-12-08 ~22:44 ET: copied proposals/20261209T034220Z-live.json, swapped item 0's id for 5098092008 (dead since 2026-11-30), labeled
   `controlled_failure: TRIGGERED ON PURPOSE` (evidence/controlled_failure/20261209T034220Z-live_TAMPERED.json).
 - **Caught:** gate_check → **REFUSE** with `fingerprint_mismatch` (check 1) and `item_gone` (check 2, a fresh per-posting request answered 404), plus
-  `reviewed_item_not_in_proposal` (evidence/controlled_failure_trigger_2026-12-08.txt). As predicted.
+  `reviewed_item_not_in_proposal` (evidence/controlled_failure_trigger_2026-12-08.txt). The two predicted reasons appeared; the third was **not predicted**. The planned rebuild from run files was not done: I verified the untouched original by its committed sha256 instead.
 - **Reviewed recovery:** the altered copy was moved out of proposals/; the original's sha256 equals the committed one (evidence/controlled_failure_original_sha.txt);
   I reviewed the failure and the restoration (the hashes match; the gate output shows no fingerprint or liveness failure, evidence/controlled_failure_recovery_gate_2026-12-08.txt). I also re-approved the items, but that took 16 seconds for 8 items (22:45:25–22:45:41),
   so it is not an honest item review, and I revoked both fast approvals afterwards (see below); the remaining REFUSE is the real eval finding (RL Security on the shortlist), and every item is still escalated.

@@ -9,8 +9,9 @@
 | approvals/approvals.jsonl (my name, my decisions) | **personal — mine**, consented by me | this folder, GitHub | course end | git rm (history caveat above) |
 | My hand labels (JS3) | **personal — my judgments** about a synthetic persona | JS3 folder, GitHub | course end | git rm |
 | Claude outputs (worker B verdicts, the plan review) | generated; contain no personal data | runs/, review/ | course end | git rm |
-| Claude Code and claude.ai conversation transcripts | **personal** | **my machine only** (~/.claude); only short excerpts of Claude Code's own replies are committed as evidence | my machine's retention | delete ~/.claude/projects/<folder> |
+| Claude Code and claude.ai conversation transcripts | **personal** | ~/.claude on my machine **and Anthropic's servers** (claude.ai conversations, and what Claude Code sends to the API; retention follows Anthropic's policy); only short excerpts of Claude Code's own replies are committed as evidence | my machine's retention | delete ~/.claude/projects/<folder> |
 | My real résumé, contacts, tracker | **personal** | never in this project | — | — |
+Sent to an outside processor: posting text and the persona go to Anthropic when worker B or a `claude -p` review runs (worker B was skipped in the JS5 run).
 Measured, not assumed: the kept public postings contain **0 email addresses** (evidence/people_in_postings_2026-12-08.txt).
 
 ## Owners

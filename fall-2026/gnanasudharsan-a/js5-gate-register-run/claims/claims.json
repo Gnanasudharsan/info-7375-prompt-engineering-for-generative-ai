@@ -55,13 +55,13 @@
  },
  {
   "id": "C10",
-  "text": "The agent can only make GET requests to three allow-listed hosts.",
+  "text": "The agent's own HTTP code can only make GET requests to three allow-listed hosts (worker B's claude -p calls are outside this; it was skipped in the JS5 run).",
   "record": "jobwatch/policy.py",
   "check": "'ALLOWED_METHODS = frozenset({\"GET\"})' in d and 'boards-api.greenhouse.io' in d"
  },
  {
   "id": "C11",
-  "text": "4 of the 5 postings JS4 found gone were still gone on 2026-12-09.",
+  "text": "4 of the 5 postings JS4 found gone were still gone on 2026-12-09 UTC.",
   "record": "eval/eval_result.json",
   "check": "sum(1 for i in d['items'] if i['kind']=='dead' and i.get('liveness')=='gone') == 4"
  },

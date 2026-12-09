@@ -42,3 +42,8 @@ An approval counts **only if all** of these are true when the gate checks it:
 
 ## 6. Attention budget
 One honest review covers **at most 8 items** (reading each posting's claims and quotes takes me about 3–5 minutes). If the queue is longer, the top 8 by score are reviewed; the rest are **DEFER**red to the next review, never auto-approved.
+
+## Amendments after the audit (2026-12-08, logged here, not edited into the sections above)
+- §2.6 in practice: scripts/gate_check.py also re-checks every item's liveness at gate time; a 404/410 is REFUSE, and any other outcome (3xx, 429, 5xx, timeout) is unknown → DEFER.
+- Answer precedence is the code's: whole-proposal REFUSE reasons first, then DEFER (STOP, unknown liveness), then per-item ESCALATE / approve / defer.
+- Known gaps not fixed (AUDIT.md): the fingerprint does not cover the eval set, gate_config or filter version (A2); an approval line is not authenticated (A1); review time is not checked (A3).
