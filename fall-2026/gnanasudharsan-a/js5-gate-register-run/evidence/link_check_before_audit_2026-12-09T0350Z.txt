@@ -1,0 +1,29 @@
+ok                               01-brief.md                the persona is fictional                                -> ../persona/ananya-rao.profile.yml
+ok                               01-brief.md                the filter in use is v1.1 = v1.0 + C1 + C4              -> ../FILTER.md
+ok                               02-data-boundary.md        every source is labeled public, synthetic or personal   -> ../REGISTER.md
+ok                               02-data-boundary.md        simulated people are not consent                        -> ../REGISTER.md
+ok                               02-data-boundary.md        kept postings contain no email addresses (measured)     -> ../evidence/people_in_postings_2026-12-08.txt
+ok                               03-action-surface-map.md   only three hosts are allowed                            -> ../jobwatch/policy.py
+ok                               03-action-surface-map.md   only GET is allowed                                     -> ../jobwatch/policy.py
+ok                               03-action-surface-map.md   the never-list                                          -> ../REGISTER.md
+ok                               03-action-surface-map.md   the pause switch is tested                              -> ../tests/test_js5_stop_switch.py
+ok                               04-plan.md                 a review counterexample changed the plan                -> ../../js4-plan-evidence-memory/PLAN.md
+ok                               04-plan.md                 the plan says acyclic is not runnable                   -> ../../js4-plan-evidence-memory/PLAN.md
+ok                               04-plan.md                 JS5's gate was written before its code                  -> ../APPROVAL.md
+ok                               05-gates.md                a yes is bound to a fingerprint                         -> ../APPROVAL.md
+ok                               05-gates.md                the gate refused this run's proposal                    -> ../gates/20261209T034220Z-live_20261209T034335Z.json
+ok                               05-gates.md                the approval was revoked and stopped counting           -> ../gates/20261209T034220Z-live_20261209T034635Z.json
+ok                               06-premortem.md            JS4 predicted a lost update before triggering it        -> ../../js4-plan-evidence-memory/PREMORTEM.md
+ok                               06-premortem.md            JS5's controlled failure was predicted before it was tr -> ../CONTROLLED_FAILURE.md
+ok                               06-premortem.md            it was then triggered and caught                        -> ../evidence/controlled_failure_trigger_2026-12-08.txt
+ok                               07-evidence.md             every report claim is traced to a record                -> ../CLAIM_GRAPH.md
+ok                               07-evidence.md             a high skip rate is not correctness                     -> ../EVAL_REPORT.md
+ok                               07-evidence.md             JS4's checks caught a planted error                     -> ../../js4-plan-evidence-memory/EVIDENCE_MATRIX.md
+ok                               07-evidence.md             JS4 rejected a stale write                              -> ../../js4-plan-evidence-memory/MEMORY.md
+ok                               08-artifact.md             the proposal has an expiry                              -> ../proposals/20261209T034220Z-live.json
+ok                               08-artifact.md             memory moved from version 2 to 3 in this run            -> ../state/diff_v2_v3.json
+BROKEN (target missing)          09-audit-note.md           findings were predicted before the review               -> ../AUDIT.md
+BROKEN (target missing)          09-audit-note.md           each finding was judged genuine or false-positive       -> ../AUDIT.md
+BROKEN (target missing)          10-transfer-reflection.md  the decision about my own use is stated with reasons    -> ../DECISION.md
+
+27 links checked, 3 broken
