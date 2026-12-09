@@ -29,3 +29,4 @@ Source: eval/eval_result.json (scripts/run_eval.py --run runs/20261209T034220Z-l
 
 ## What the skip rate does and does not show
 A 98% skip rate passes APPROVAL.md's "at least half", yet the shortlist still contains a posting it should not. **A high skip rate is not correctness**: it mostly shows the filter rejects nearly everything (senior titles, years, locations). The eval set is what caught the error, not the rate.
+   Memory v3 records it live again (observed 2026-12-09T03:42:20Z, source live): a posting that memory had marked removed reappeared, and memory took the new observation.
