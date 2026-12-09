@@ -4,3 +4,11 @@
 Copied from my JS4 final commit f092ef41 (js4-plan-evidence-memory): jobwatch/, tests/, persona/, prompts/, scripts/, boards.json, gate_config.json,
 FILTER.md (filter v1.1), and state/memory.json (JS4 memory v2, carried over and labeled as such; its facts keep their JS4 source labels).
 Not copied: JS4 runs, notes, evidence (linked from the packet instead). The JS4 folder is unchanged (submitted).
+
+## 2026-12-08 — Gate build (Claude Code, default mode) and what its dry run found
+- 228 then 229 tests pass. Claude Code ran eval/build_eval_set.py (offline) and called the gate in memory on my JS4 live run; no network, no commits.
+- Finding 1: every saved Anthropic posting carries "we aren't able to successfully sponsor visas for every role and every candidate", my APPROVAL.md §4 example of ambiguous wording, so all 16 kept items ESCALATE. I keep the pattern: weakening it to get approvals would be the wrong fix.
+- Finding 2: filter v1.1 still keeps "RL Security" (the JS3 keyword false friend), so the evaluation set puts one item on the shortlist and the gate will REFUSE.
+- My STOP-switch test (tests/test_js5_stop_switch.py) left refused-run folders in runs/; Claude Code flagged it. The test now removes only the folders it created; the two leftovers were deleted (refused at S1, no network, no data).
+- Writes by the new scripts were outside jobwatch/policy.py's allow-list; routed through check_path, with proposals/, approvals/, gates/, eval/ added.
+- scripts/validate_course.py (the course repo's handoff check, per AGENTS.md) ran clean: 13 tests OK.

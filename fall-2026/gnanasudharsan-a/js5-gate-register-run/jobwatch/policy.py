@@ -9,7 +9,9 @@ ALLOWED_HOSTS = frozenset({"boards-api.greenhouse.io", "api.ashbyhq.com", "api.l
 ALLOWED_METHODS = frozenset({"GET"})
 READ_DIRS = ("persona", "prompts", "state")
 READ_FILES = ("gate_config.json", "boards.json")
-WRITE_DIRS = ("runs", "state")
+# JS5 (APPROVAL.md): proposals/, approvals/, gates/ and eval/ are written by
+# make_proposal.py, approve.py, gate_check.py, run_eval.py and eval/build_eval_set.py.
+WRITE_DIRS = ("runs", "state", "proposals", "approvals", "gates", "eval")
 DELETE_DIRS = ("state",)
 
 

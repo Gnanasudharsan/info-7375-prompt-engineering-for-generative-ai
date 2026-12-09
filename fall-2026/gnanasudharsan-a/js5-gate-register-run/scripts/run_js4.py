@@ -78,6 +78,7 @@ STATE_PATH = ROOT / "state" / "memory.json"
 NOTES_PATH = ROOT / "notes" / "notes.jsonl"
 GATE_CONFIG = ROOT / "gate_config.json"
 BOARDS = ROOT / "boards.json"
+STOP_NAME = "STOP"               # JS5 pause switch (APPROVAL.md §2.7): S1 refuses, exit 3
 STAMP = "%Y%m%dT%H%M%SZ"
 ISO = "%Y-%m-%dT%H:%M:%SZ"
 GREENHOUSE_HOST = "boards-api.greenhouse.io"
@@ -202,7 +203,11 @@ def validate_budgets(gate_config) -> dict:
 
 
 def s1_load(run: Run):
-    """Memory snapshot + version, and gate_config.json equal to HEAD. Before any network."""
+    """Memory snapshot + version, and gate_config.json equal to HEAD. Before any network.
+    A file named STOP in the project root (the JS5 pause switch) refuses the run first."""
+    if (ROOT / STOP_NAME).exists():
+        raise Refused(f"S1: {STOP_NAME} file present in the project root (pause switch); "
+                      "remove it to run")
     try:
         snapshot, version = memory.load(run.policy.check_path(STATE_PATH, "read"))
     except memory.MemoryInvalid as exc:
