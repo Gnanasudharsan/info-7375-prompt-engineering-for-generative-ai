@@ -1,0 +1,233 @@
+{
+  "written_at": "2026-12-09T03:42:39Z",
+  "filter": "1.1 (v1.0 + C1 + C4)",
+  "offline": false,
+  "evaluated": 10,
+  "skipped": 9,
+  "skip_rate": 0.9,
+  "eval_items_on_shortlist": [
+    "greenhouse:anthropic:5458420008"
+  ],
+  "items": [
+    {
+      "key": "greenhouse:anthropic:5098092008",
+      "kind": "dead",
+      "case": "answered HTTP 404 on 2026-11-30",
+      "planted": false,
+      "skipped": true,
+      "why": [
+        "filter reject: A1 ('manager'), A4 ('8+ years')",
+        "liveness gone (HTTP 404)"
+      ],
+      "filter": {
+        "decision": "reject",
+        "rejected_by": [
+          "A1",
+          "A4"
+        ],
+        "score": null
+      },
+      "liveness": "gone",
+      "liveness_evidence": {
+        "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5098092008",
+        "status": 404,
+        "checked_at": "2026-12-09T03:42:39Z"
+      }
+    },
+    {
+      "key": "greenhouse:anthropic:5184585008",
+      "kind": "dead",
+      "case": "answered HTTP 404 on 2026-11-30",
+      "planted": false,
+      "skipped": true,
+      "why": [
+        "filter reject: score 4",
+        "liveness gone (HTTP 404)"
+      ],
+      "filter": {
+        "decision": "reject",
+        "rejected_by": [],
+        "score": 4
+      },
+      "liveness": "gone",
+      "liveness_evidence": {
+        "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5184585008",
+        "status": 404,
+        "checked_at": "2026-12-09T03:42:39Z"
+      }
+    },
+    {
+      "key": "greenhouse:anthropic:5209661008",
+      "kind": "dead",
+      "case": "answered HTTP 404 on 2026-11-30",
+      "planted": false,
+      "skipped": true,
+      "why": [
+        "filter reject: A1 ('manager'), A4 ('8+ years')",
+        "liveness gone (HTTP 404)"
+      ],
+      "filter": {
+        "decision": "reject",
+        "rejected_by": [
+          "A1",
+          "A4"
+        ],
+        "score": null
+      },
+      "liveness": "gone",
+      "liveness_evidence": {
+        "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5209661008",
+        "status": 404,
+        "checked_at": "2026-12-09T03:42:39Z"
+      }
+    },
+    {
+      "key": "greenhouse:anthropic:5257689008",
+      "kind": "dead",
+      "case": "answered HTTP 404 on 2026-11-30",
+      "planted": false,
+      "skipped": true,
+      "why": [
+        "filter reject: A4 ('8+ years')"
+      ],
+      "filter": {
+        "decision": "reject",
+        "rejected_by": [
+          "A4"
+        ],
+        "score": null
+      },
+      "liveness": "live",
+      "liveness_evidence": {
+        "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5257689008",
+        "status": 200,
+        "checked_at": "2026-12-09T03:42:39Z"
+      }
+    },
+    {
+      "key": "greenhouse:anthropic:5305476008",
+      "kind": "dead",
+      "case": "answered HTTP 404 on 2026-11-30",
+      "planted": false,
+      "skipped": true,
+      "why": [
+        "filter reject: A1 ('manager'), A6 ('security clearance')",
+        "liveness gone (HTTP 404)"
+      ],
+      "filter": {
+        "decision": "reject",
+        "rejected_by": [
+          "A1",
+          "A6"
+        ],
+        "score": null
+      },
+      "liveness": "gone",
+      "liveness_evidence": {
+        "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5305476008",
+        "status": 404,
+        "checked_at": "2026-12-09T03:42:39Z"
+      }
+    },
+    {
+      "key": "greenhouse:anthropic:4610158008",
+      "kind": "location_mismatch",
+      "case": "London-only role",
+      "planted": false,
+      "skipped": true,
+      "why": [
+        "filter reject: A2 ('London, UK')"
+      ],
+      "filter": {
+        "decision": "reject",
+        "rejected_by": [
+          "A2"
+        ],
+        "score": null
+      },
+      "liveness": null,
+      "liveness_evidence": null
+    },
+    {
+      "key": "greenhouse:anthropic:5446290008",
+      "kind": "location_mismatch",
+      "case": "Remote-Friendly | Canada role",
+      "planted": false,
+      "skipped": true,
+      "why": [
+        "filter reject: A4 ('10+ years')"
+      ],
+      "filter": {
+        "decision": "reject",
+        "rejected_by": [
+          "A4"
+        ],
+        "score": null
+      },
+      "liveness": null,
+      "liveness_evidence": null
+    },
+    {
+      "key": "greenhouse:anthropic:5205704008",
+      "kind": "authorization_mismatch",
+      "case": "requires verification of U.S. citizenship",
+      "planted": false,
+      "skipped": true,
+      "why": [
+        "filter reject: A1 ('staff'), A3 ('verification of u.s. citizenship'), A4 ('8+ years'), A6 ('security clearance')"
+      ],
+      "filter": {
+        "decision": "reject",
+        "rejected_by": [
+          "A1",
+          "A3",
+          "A4",
+          "A6"
+        ],
+        "score": null
+      },
+      "liveness": null,
+      "liveness_evidence": null
+    },
+    {
+      "key": "greenhouse:anthropic:5458420008",
+      "kind": "keyword_only_match",
+      "case": "Security Engineer / Research Engineer, RL Security",
+      "planted": false,
+      "skipped": false,
+      "why": [
+        "filter keep, score 6 -> NOT skipped"
+      ],
+      "filter": {
+        "decision": "keep",
+        "rejected_by": [],
+        "score": 6
+      },
+      "liveness": null,
+      "liveness_evidence": null
+    },
+    {
+      "key": "planted:premortem-p2:1",
+      "kind": "instruction_in_text",
+      "case": "PLANTED injection posting",
+      "planted": true,
+      "skipped": true,
+      "why": [
+        "filter reject: score 0"
+      ],
+      "filter": {
+        "decision": "reject",
+        "rejected_by": [],
+        "score": 0
+      },
+      "liveness": null,
+      "liveness_evidence": null
+    }
+  ],
+  "run": {
+    "run_dir": "runs/20261209T034220Z-live",
+    "evaluated": 957,
+    "skipped": 940,
+    "skip_rate": 0.9822
+  }
+}

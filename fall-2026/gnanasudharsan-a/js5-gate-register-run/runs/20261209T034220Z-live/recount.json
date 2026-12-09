@@ -1,0 +1,22 @@
+{
+  "greenhouse:anthropic": {
+    "count": 681,
+    "file": "greenhouse_anthropic.attempt1.body",
+    "reason": null
+  },
+  "ashby:notion": {
+    "count": 172,
+    "file": "ashby_notion.attempt1.body",
+    "reason": null
+  },
+  "lever:spotify": {
+    "count": 104,
+    "file": "lever_spotify.attempt1.body",
+    "reason": null
+  },
+  "greenhouse:zz-no-such-board-7375": {
+    "count": null,
+    "file": "greenhouse_zz-no-such-board-7375.attempt1.body",
+    "reason": "no \"jobs\" list"
+  }
+}

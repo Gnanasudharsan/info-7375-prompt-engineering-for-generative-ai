@@ -1,0 +1,1422 @@
+{
+  "run_id": "20261209T034220Z-live",
+  "results": [
+    {
+      "claim_id": "count:greenhouse:anthropic",
+      "type": "count",
+      "result": "PASS",
+      "evidence": {
+        "claimed": 681,
+        "recounted": 681,
+        "by": "scripts/recount.py"
+      }
+    },
+    {
+      "claim_id": "count:ashby:notion",
+      "type": "count",
+      "result": "PASS",
+      "evidence": {
+        "claimed": 172,
+        "recounted": 172,
+        "by": "scripts/recount.py"
+      }
+    },
+    {
+      "claim_id": "count:lever:spotify",
+      "type": "count",
+      "result": "PASS",
+      "evidence": {
+        "claimed": 104,
+        "recounted": 104,
+        "by": "scripts/recount.py"
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:4952051008:location",
+      "type": "location",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "location.name",
+            "result": "PASS",
+            "found_at": 0
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:4952051008:sponsorship",
+      "type": "sponsorship",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 4919
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 4940
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 5030
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:4952051008:pay",
+      "type": "pay",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 4063
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 4114
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:4952051008:live",
+      "type": "live",
+      "result": "PASS",
+      "evidence": {
+        "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/4952051008",
+        "attempts": 1,
+        "error": null,
+        "raw_files": [
+          "raw/live/greenhouse_anthropic_4952051008.attempt1.body"
+        ],
+        "checked_at": "2026-12-09T03:42:30Z",
+        "status": 200,
+        "liveness": "live"
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:4613568008:location",
+      "type": "location",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "location.name",
+            "result": "PASS",
+            "found_at": 0
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:4613568008:sponsorship",
+      "type": "sponsorship",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 6027
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 6048
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 6138
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:4613568008:pay",
+      "type": "pay",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 5171
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 5222
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:4613568008:live",
+      "type": "live",
+      "result": "PASS",
+      "evidence": {
+        "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/4613568008",
+        "attempts": 1,
+        "error": null,
+        "raw_files": [
+          "raw/live/greenhouse_anthropic_4613568008.attempt1.body"
+        ],
+        "checked_at": "2026-12-09T03:42:30Z",
+        "status": 200,
+        "liveness": "live"
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:4631822008:location",
+      "type": "location",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "location.name",
+            "result": "PASS",
+            "found_at": 0
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:4631822008:sponsorship",
+      "type": "sponsorship",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 8444
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 8465
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 8555
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:4631822008:pay",
+      "type": "pay",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 7588
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 7639
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:4631822008:live",
+      "type": "live",
+      "result": "PASS",
+      "evidence": {
+        "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/4631822008",
+        "attempts": 1,
+        "error": null,
+        "raw_files": [
+          "raw/live/greenhouse_anthropic_4631822008.attempt1.body"
+        ],
+        "checked_at": "2026-12-09T03:42:30Z",
+        "status": 200,
+        "liveness": "live"
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5364804008:location",
+      "type": "location",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "location.name",
+            "result": "PASS",
+            "found_at": 0
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5364804008:sponsorship",
+      "type": "sponsorship",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 5285
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 5306
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 5396
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5364804008:pay",
+      "type": "pay",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 4429
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 4480
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5364804008:live",
+      "type": "live",
+      "result": "PASS",
+      "evidence": {
+        "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5364804008",
+        "attempts": 1,
+        "error": null,
+        "raw_files": [
+          "raw/live/greenhouse_anthropic_5364804008.attempt1.body"
+        ],
+        "checked_at": "2026-12-09T03:42:30Z",
+        "status": 200,
+        "liveness": "live"
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:4017331008:location",
+      "type": "location",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "location.name",
+            "result": "PASS",
+            "found_at": 0
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:4017331008:sponsorship",
+      "type": "sponsorship",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 3758
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 3779
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 3869
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:4017331008:pay",
+      "type": "pay",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 2902
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 2953
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:4017331008:live",
+      "type": "live",
+      "result": "PASS",
+      "evidence": {
+        "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/4017331008",
+        "attempts": 1,
+        "error": null,
+        "raw_files": [
+          "raw/live/greenhouse_anthropic_4017331008.attempt1.body"
+        ],
+        "checked_at": "2026-12-09T03:42:31Z",
+        "status": 200,
+        "liveness": "live"
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:4938432008:location",
+      "type": "location",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "location.name",
+            "result": "PASS",
+            "found_at": 0
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:4938432008:sponsorship",
+      "type": "sponsorship",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 6603
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 6624
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 6714
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:4938432008:pay",
+      "type": "pay",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 5747
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 5798
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:4938432008:live",
+      "type": "live",
+      "result": "PASS",
+      "evidence": {
+        "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/4938432008",
+        "attempts": 1,
+        "error": null,
+        "raw_files": [
+          "raw/live/greenhouse_anthropic_4938432008.attempt1.body"
+        ],
+        "checked_at": "2026-12-09T03:42:31Z",
+        "status": 200,
+        "liveness": "live"
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:4951814008:location",
+      "type": "location",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "location.name",
+            "result": "PASS",
+            "found_at": 0
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:4951814008:sponsorship",
+      "type": "sponsorship",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 4426
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 4447
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 4537
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:4951814008:pay",
+      "type": "pay",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 3570
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 3621
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:4951814008:live",
+      "type": "live",
+      "result": "PASS",
+      "evidence": {
+        "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/4951814008",
+        "attempts": 1,
+        "error": null,
+        "raw_files": [
+          "raw/live/greenhouse_anthropic_4951814008.attempt1.body"
+        ],
+        "checked_at": "2026-12-09T03:42:31Z",
+        "status": 200,
+        "liveness": "live"
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5254364008:location",
+      "type": "location",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "location.name",
+            "result": "PASS",
+            "found_at": 0
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5254364008:sponsorship",
+      "type": "sponsorship",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 6239
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 6260
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 6350
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5254364008:pay",
+      "type": "pay",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 5383
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 5434
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5254364008:live",
+      "type": "live",
+      "result": "PASS",
+      "evidence": {
+        "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5254364008",
+        "attempts": 1,
+        "error": null,
+        "raw_files": [
+          "raw/live/greenhouse_anthropic_5254364008.attempt1.body"
+        ],
+        "checked_at": "2026-12-09T03:42:31Z",
+        "status": 200,
+        "liveness": "live"
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:4613592008:location",
+      "type": "location",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "location.name",
+            "result": "PASS",
+            "found_at": 0
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:4613592008:sponsorship",
+      "type": "sponsorship",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 4716
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 4737
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 4827
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:4613592008:pay",
+      "type": "pay",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 3860
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 3911
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:4613592008:live",
+      "type": "live",
+      "result": "PASS",
+      "evidence": {
+        "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/4613592008",
+        "attempts": 1,
+        "error": null,
+        "raw_files": [
+          "raw/live/greenhouse_anthropic_4613592008.attempt1.body"
+        ],
+        "checked_at": "2026-12-09T03:42:31Z",
+        "status": 200,
+        "liveness": "live"
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5198108008:location",
+      "type": "location",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "location.name",
+            "result": "PASS",
+            "found_at": 0
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5198108008:sponsorship",
+      "type": "sponsorship",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 3946
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 3967
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 4057
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5198108008:pay",
+      "type": "pay",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 3090
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 3141
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5198108008:live",
+      "type": "live",
+      "result": "PASS",
+      "evidence": {
+        "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5198108008",
+        "attempts": 1,
+        "error": null,
+        "raw_files": [
+          "raw/live/greenhouse_anthropic_5198108008.attempt1.body"
+        ],
+        "checked_at": "2026-12-09T03:42:31Z",
+        "status": 200,
+        "liveness": "live"
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5285246008:location",
+      "type": "location",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "location.name",
+            "result": "PASS",
+            "found_at": 0
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5285246008:sponsorship",
+      "type": "sponsorship",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 3808
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 3829
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 3919
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5285246008:pay",
+      "type": "pay",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 2952
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 3003
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5285246008:live",
+      "type": "live",
+      "result": "PASS",
+      "evidence": {
+        "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5285246008",
+        "attempts": 1,
+        "error": null,
+        "raw_files": [
+          "raw/live/greenhouse_anthropic_5285246008.attempt1.body"
+        ],
+        "checked_at": "2026-12-09T03:42:31Z",
+        "status": 200,
+        "liveness": "live"
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5438030008:location",
+      "type": "location",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "location.name",
+            "result": "PASS",
+            "found_at": 0
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5438030008:sponsorship",
+      "type": "sponsorship",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 7087
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 7108
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 7198
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5438030008:pay",
+      "type": "pay",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 6231
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 6282
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5438030008:live",
+      "type": "live",
+      "result": "PASS",
+      "evidence": {
+        "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5438030008",
+        "attempts": 1,
+        "error": null,
+        "raw_files": [
+          "raw/live/greenhouse_anthropic_5438030008.attempt1.body"
+        ],
+        "checked_at": "2026-12-09T03:42:31Z",
+        "status": 200,
+        "liveness": "live"
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5438044008:location",
+      "type": "location",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "location.name",
+            "result": "PASS",
+            "found_at": 0
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5438044008:sponsorship",
+      "type": "sponsorship",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 6287
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 6308
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 6398
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5438044008:pay",
+      "type": "pay",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 5431
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 5482
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5438044008:live",
+      "type": "live",
+      "result": "PASS",
+      "evidence": {
+        "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5438044008",
+        "attempts": 1,
+        "error": null,
+        "raw_files": [
+          "raw/live/greenhouse_anthropic_5438044008.attempt1.body"
+        ],
+        "checked_at": "2026-12-09T03:42:32Z",
+        "status": 200,
+        "liveness": "live"
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5458420008:location",
+      "type": "location",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "location.name",
+            "result": "PASS",
+            "found_at": 0
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5458420008:sponsorship",
+      "type": "sponsorship",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 4797
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 4818
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 4908
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5458420008:pay",
+      "type": "pay",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 3941
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 3992
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5458420008:live",
+      "type": "live",
+      "result": "PASS",
+      "evidence": {
+        "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5458420008",
+        "attempts": 1,
+        "error": null,
+        "raw_files": [
+          "raw/live/greenhouse_anthropic_5458420008.attempt1.body"
+        ],
+        "checked_at": "2026-12-09T03:42:32Z",
+        "status": 200,
+        "liveness": "live"
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5468947008:location",
+      "type": "location",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "location.name",
+            "result": "PASS",
+            "found_at": 0
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5468947008:sponsorship",
+      "type": "sponsorship",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 5927
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 5948
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 6038
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5468947008:pay",
+      "type": "pay",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 5071
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 5122
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5468947008:live",
+      "type": "live",
+      "result": "PASS",
+      "evidence": {
+        "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5468947008",
+        "attempts": 1,
+        "error": null,
+        "raw_files": [
+          "raw/live/greenhouse_anthropic_5468947008.attempt1.body"
+        ],
+        "checked_at": "2026-12-09T03:42:32Z",
+        "status": 200,
+        "liveness": "live"
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5489567008:location",
+      "type": "location",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "location.name",
+            "result": "PASS",
+            "found_at": 0
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5489567008:sponsorship",
+      "type": "sponsorship",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 4268
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 4289
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 4379
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5489567008:pay",
+      "type": "pay",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 3412
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 3463
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5489567008:live",
+      "type": "live",
+      "result": "PASS",
+      "evidence": {
+        "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5489567008",
+        "attempts": 1,
+        "error": null,
+        "raw_files": [
+          "raw/live/greenhouse_anthropic_5489567008.attempt1.body"
+        ],
+        "checked_at": "2026-12-09T03:42:32Z",
+        "status": 200,
+        "liveness": "live"
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5198255008:location",
+      "type": "location",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "location.name",
+            "result": "PASS",
+            "found_at": 0
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5198255008:sponsorship",
+      "type": "sponsorship",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 4645
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 4666
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 4756
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5198255008:pay",
+      "type": "pay",
+      "result": "PASS",
+      "evidence": {
+        "quotes": [
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 3789
+          },
+          {
+            "field": "content",
+            "result": "PASS",
+            "found_at": 3840
+          }
+        ]
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5198255008:live",
+      "type": "live",
+      "result": "PASS",
+      "evidence": {
+        "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5198255008",
+        "attempts": 1,
+        "error": null,
+        "raw_files": [
+          "raw/live/greenhouse_anthropic_5198255008.attempt1.body"
+        ],
+        "checked_at": "2026-12-09T03:42:32Z",
+        "status": 200,
+        "liveness": "live"
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:4887959008:removed",
+      "type": "removed",
+      "result": "PASS",
+      "evidence": {
+        "rule": "gone (404/410) confirms the removal; live or anything else contradicts it",
+        "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/4887959008",
+        "attempts": 1,
+        "error": null,
+        "raw_files": [
+          "raw/live/greenhouse_anthropic_4887959008.attempt1.body"
+        ],
+        "checked_at": "2026-12-09T03:42:32Z",
+        "status": 404,
+        "liveness": "gone"
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5107890008:removed",
+      "type": "removed",
+      "result": "PASS",
+      "evidence": {
+        "rule": "gone (404/410) confirms the removal; live or anything else contradicts it",
+        "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5107890008",
+        "attempts": 1,
+        "error": null,
+        "raw_files": [
+          "raw/live/greenhouse_anthropic_5107890008.attempt1.body"
+        ],
+        "checked_at": "2026-12-09T03:42:32Z",
+        "status": 404,
+        "liveness": "gone"
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5116820008:removed",
+      "type": "removed",
+      "result": "PASS",
+      "evidence": {
+        "rule": "gone (404/410) confirms the removal; live or anything else contradicts it",
+        "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5116820008",
+        "attempts": 1,
+        "error": null,
+        "raw_files": [
+          "raw/live/greenhouse_anthropic_5116820008.attempt1.body"
+        ],
+        "checked_at": "2026-12-09T03:42:32Z",
+        "status": 404,
+        "liveness": "gone"
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5138042008:removed",
+      "type": "removed",
+      "result": "PASS",
+      "evidence": {
+        "rule": "gone (404/410) confirms the removal; live or anything else contradicts it",
+        "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5138042008",
+        "attempts": 1,
+        "error": null,
+        "raw_files": [
+          "raw/live/greenhouse_anthropic_5138042008.attempt1.body"
+        ],
+        "checked_at": "2026-12-09T03:42:33Z",
+        "status": 404,
+        "liveness": "gone"
+      }
+    },
+    {
+      "claim_id": "greenhouse:anthropic:5153924008:removed",
+      "type": "removed",
+      "result": "PASS",
+      "evidence": {
+        "rule": "gone (404/410) confirms the removal; live or anything else contradicts it",
+        "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5153924008",
+        "attempts": 1,
+        "error": null,
+        "raw_files": [
+          "raw/live/greenhouse_anthropic_5153924008.attempt1.body"
+        ],
+        "checked_at": "2026-12-09T03:42:33Z",
+        "status": 404,
+        "liveness": "gone"
+      }
+    }
+  ],
+  "tally": {
+    "PASS": 76
+  },
+  "removal_claims": [
+    {
+      "id": "greenhouse:anthropic:4887959008:removed",
+      "type": "removed",
+      "value": "missing from today's listing",
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "4887959008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "field": "(absent from the board listing)"
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5107890008:removed",
+      "type": "removed",
+      "value": "missing from today's listing",
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5107890008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "field": "(absent from the board listing)"
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5116820008:removed",
+      "type": "removed",
+      "value": "missing from today's listing",
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5116820008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "field": "(absent from the board listing)"
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5138042008:removed",
+      "type": "removed",
+      "value": "missing from today's listing",
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5138042008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "field": "(absent from the board listing)"
+      }
+    },
+    {
+      "id": "greenhouse:anthropic:5153924008:removed",
+      "type": "removed",
+      "value": "missing from today's listing",
+      "trace": {
+        "board": "greenhouse:anthropic",
+        "posting_id": "5153924008",
+        "raw_file": "raw/greenhouse_anthropic.attempt1.body",
+        "field": "(absent from the board listing)"
+      }
+    }
+  ],
+  "budget_hit": null
+}
