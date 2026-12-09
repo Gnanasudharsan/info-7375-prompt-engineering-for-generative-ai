@@ -1,0 +1,20 @@
+answer=REFUSE reasons=revoked,eval_item_on_shortlist
+approved=0 deferred=0 escalated=17
+  escalated greenhouse:anthropic:4952051008 -> the candidate or an immigration advisor (not the operator)
+  escalated greenhouse:anthropic:4613568008 -> the candidate or an immigration advisor (not the operator)
+  escalated greenhouse:anthropic:4631822008 -> the candidate or an immigration advisor (not the operator)
+  escalated greenhouse:anthropic:5364804008 -> the candidate or an immigration advisor (not the operator)
+  escalated greenhouse:anthropic:4017331008 -> the candidate or an immigration advisor (not the operator)
+  escalated greenhouse:anthropic:4938432008 -> the candidate or an immigration advisor (not the operator)
+  escalated greenhouse:anthropic:4951814008 -> the candidate or an immigration advisor (not the operator)
+  escalated greenhouse:anthropic:5254364008 -> the candidate or an immigration advisor (not the operator)
+  escalated greenhouse:anthropic:4613592008 -> the candidate or an immigration advisor (not the operator)
+  escalated greenhouse:anthropic:5198108008 -> the candidate or an immigration advisor (not the operator)
+  escalated greenhouse:anthropic:5285246008 -> the candidate or an immigration advisor (not the operator)
+  escalated greenhouse:anthropic:5438030008 -> the candidate or an immigration advisor (not the operator)
+  escalated greenhouse:anthropic:5438044008 -> the candidate or an immigration advisor (not the operator)
+  escalated greenhouse:anthropic:5458420008 -> the candidate or an immigration advisor (not the operator)
+  escalated greenhouse:anthropic:5468947008 -> the candidate or an immigration advisor (not the operator)
+  escalated greenhouse:anthropic:5489567008 -> the candidate or an immigration advisor (not the operator)
+  escalated greenhouse:anthropic:5198255008 -> the candidate or an immigration advisor (not the operator)
+gate_record=/Users/gnanasudharsanashokumar/Downloads/7375/info-7375-prompt-engineering-for-generative-ai/fall-2026/gnanasudharsan-a/js5-gate-register-run/gates/20261209T034220Z-live_20261209T034635Z.json

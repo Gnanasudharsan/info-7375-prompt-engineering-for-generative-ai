@@ -1,0 +1,3 @@
+approved fingerprint: c6725531c80a0f96 | proposal now: c6725531c80a0f96
+after changing ONE posting's title: e19d55d1adb656f9
+gate on the changed proposal: REFUSE ['fingerprint_mismatch']

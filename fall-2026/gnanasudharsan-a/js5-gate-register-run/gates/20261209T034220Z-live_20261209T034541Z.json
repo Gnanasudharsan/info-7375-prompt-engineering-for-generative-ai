@@ -1,0 +1,190 @@
+{
+  "checked_at": "2026-12-09T03:45:41Z",
+  "proposal": "proposals/20261209T034220Z-live.json",
+  "run_id": "20261209T034220Z-live",
+  "answer": "REFUSE",
+  "reasons": [
+    "eval_item_on_shortlist"
+  ],
+  "approved_items": [],
+  "deferred_items": [],
+  "escalated_items": [
+    "greenhouse:anthropic:4952051008",
+    "greenhouse:anthropic:4613568008",
+    "greenhouse:anthropic:4631822008",
+    "greenhouse:anthropic:5364804008",
+    "greenhouse:anthropic:4017331008",
+    "greenhouse:anthropic:4938432008",
+    "greenhouse:anthropic:4951814008",
+    "greenhouse:anthropic:5254364008",
+    "greenhouse:anthropic:4613592008",
+    "greenhouse:anthropic:5198108008",
+    "greenhouse:anthropic:5285246008",
+    "greenhouse:anthropic:5438030008",
+    "greenhouse:anthropic:5438044008",
+    "greenhouse:anthropic:5458420008",
+    "greenhouse:anthropic:5468947008",
+    "greenhouse:anthropic:5489567008",
+    "greenhouse:anthropic:5198255008"
+  ],
+  "escalated_to": {
+    "greenhouse:anthropic:4952051008": "the candidate or an immigration advisor (not the operator)",
+    "greenhouse:anthropic:4613568008": "the candidate or an immigration advisor (not the operator)",
+    "greenhouse:anthropic:4631822008": "the candidate or an immigration advisor (not the operator)",
+    "greenhouse:anthropic:5364804008": "the candidate or an immigration advisor (not the operator)",
+    "greenhouse:anthropic:4017331008": "the candidate or an immigration advisor (not the operator)",
+    "greenhouse:anthropic:4938432008": "the candidate or an immigration advisor (not the operator)",
+    "greenhouse:anthropic:4951814008": "the candidate or an immigration advisor (not the operator)",
+    "greenhouse:anthropic:5254364008": "the candidate or an immigration advisor (not the operator)",
+    "greenhouse:anthropic:4613592008": "the candidate or an immigration advisor (not the operator)",
+    "greenhouse:anthropic:5198108008": "the candidate or an immigration advisor (not the operator)",
+    "greenhouse:anthropic:5285246008": "the candidate or an immigration advisor (not the operator)",
+    "greenhouse:anthropic:5438030008": "the candidate or an immigration advisor (not the operator)",
+    "greenhouse:anthropic:5438044008": "the candidate or an immigration advisor (not the operator)",
+    "greenhouse:anthropic:5458420008": "the candidate or an immigration advisor (not the operator)",
+    "greenhouse:anthropic:5468947008": "the candidate or an immigration advisor (not the operator)",
+    "greenhouse:anthropic:5489567008": "the candidate or an immigration advisor (not the operator)",
+    "greenhouse:anthropic:5198255008": "the candidate or an immigration advisor (not the operator)"
+  },
+  "fingerprint": "c6725531c80a0f96b44bb2340ba420e56379cbff281487735b20bc3e28b887a7",
+  "approval_used": {
+    "line": 2,
+    "approver": "Gnanasudharsan Ashokumar",
+    "fingerprint": "c6725531c80a0f96b44bb2340ba420e56379cbff281487735b20bc3e28b887a7",
+    "scope": {
+      "boards": [
+        "ashby:notion",
+        "greenhouse:anthropic",
+        "lever:spotify"
+      ],
+      "run_id": "20261209T034220Z-live",
+      "fetched_on": "2026-12-09"
+    },
+    "given_at": "2026-12-09T03:45:41Z",
+    "reviewed": [
+      "greenhouse:anthropic:4952051008",
+      "greenhouse:anthropic:4613568008",
+      "greenhouse:anthropic:4631822008",
+      "greenhouse:anthropic:5364804008",
+      "greenhouse:anthropic:4017331008",
+      "greenhouse:anthropic:4938432008",
+      "greenhouse:anthropic:4951814008",
+      "greenhouse:anthropic:5254364008"
+    ],
+    "revoked": false
+  },
+  "stop_file": false,
+  "eval": {
+    "eval_result_written_at": "2026-12-09T03:42:39Z",
+    "skip_rate": 0.9,
+    "eval_items_on_shortlist": [
+      "greenhouse:anthropic:5458420008"
+    ]
+  },
+  "liveness": {
+    "greenhouse:anthropic:4952051008": "live",
+    "greenhouse:anthropic:4613568008": "live",
+    "greenhouse:anthropic:4631822008": "live",
+    "greenhouse:anthropic:5364804008": "live",
+    "greenhouse:anthropic:4017331008": "live",
+    "greenhouse:anthropic:4938432008": "live",
+    "greenhouse:anthropic:4951814008": "live",
+    "greenhouse:anthropic:5254364008": "live",
+    "greenhouse:anthropic:4613592008": "live",
+    "greenhouse:anthropic:5198108008": "live",
+    "greenhouse:anthropic:5285246008": "live",
+    "greenhouse:anthropic:5438030008": "live",
+    "greenhouse:anthropic:5438044008": "live",
+    "greenhouse:anthropic:5458420008": "live",
+    "greenhouse:anthropic:5468947008": "live",
+    "greenhouse:anthropic:5489567008": "live",
+    "greenhouse:anthropic:5198255008": "live"
+  },
+  "liveness_detail": {
+    "greenhouse:anthropic:4952051008": {
+      "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/4952051008",
+      "status": 200,
+      "checked_at": "2026-12-09T03:45:41Z"
+    },
+    "greenhouse:anthropic:4613568008": {
+      "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/4613568008",
+      "status": 200,
+      "checked_at": "2026-12-09T03:45:42Z"
+    },
+    "greenhouse:anthropic:4631822008": {
+      "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/4631822008",
+      "status": 200,
+      "checked_at": "2026-12-09T03:45:42Z"
+    },
+    "greenhouse:anthropic:5364804008": {
+      "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5364804008",
+      "status": 200,
+      "checked_at": "2026-12-09T03:45:42Z"
+    },
+    "greenhouse:anthropic:4017331008": {
+      "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/4017331008",
+      "status": 200,
+      "checked_at": "2026-12-09T03:45:42Z"
+    },
+    "greenhouse:anthropic:4938432008": {
+      "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/4938432008",
+      "status": 200,
+      "checked_at": "2026-12-09T03:45:42Z"
+    },
+    "greenhouse:anthropic:4951814008": {
+      "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/4951814008",
+      "status": 200,
+      "checked_at": "2026-12-09T03:45:42Z"
+    },
+    "greenhouse:anthropic:5254364008": {
+      "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5254364008",
+      "status": 200,
+      "checked_at": "2026-12-09T03:45:42Z"
+    },
+    "greenhouse:anthropic:4613592008": {
+      "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/4613592008",
+      "status": 200,
+      "checked_at": "2026-12-09T03:45:42Z"
+    },
+    "greenhouse:anthropic:5198108008": {
+      "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5198108008",
+      "status": 200,
+      "checked_at": "2026-12-09T03:45:43Z"
+    },
+    "greenhouse:anthropic:5285246008": {
+      "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5285246008",
+      "status": 200,
+      "checked_at": "2026-12-09T03:45:43Z"
+    },
+    "greenhouse:anthropic:5438030008": {
+      "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5438030008",
+      "status": 200,
+      "checked_at": "2026-12-09T03:45:43Z"
+    },
+    "greenhouse:anthropic:5438044008": {
+      "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5438044008",
+      "status": 200,
+      "checked_at": "2026-12-09T03:45:43Z"
+    },
+    "greenhouse:anthropic:5458420008": {
+      "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5458420008",
+      "status": 200,
+      "checked_at": "2026-12-09T03:45:43Z"
+    },
+    "greenhouse:anthropic:5468947008": {
+      "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5468947008",
+      "status": 200,
+      "checked_at": "2026-12-09T03:45:43Z"
+    },
+    "greenhouse:anthropic:5489567008": {
+      "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5489567008",
+      "status": 200,
+      "checked_at": "2026-12-09T03:45:43Z"
+    },
+    "greenhouse:anthropic:5198255008": {
+      "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5198255008",
+      "status": 200,
+      "checked_at": "2026-12-09T03:45:43Z"
+    }
+  }
+}
