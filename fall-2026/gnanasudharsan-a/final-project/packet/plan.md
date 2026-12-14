@@ -42,7 +42,15 @@ Tests: `tests/test_contract2_core.py`, `tests/test_models.py`, `tests/test_cli.p
 - **`models`:** `ReplayModel(path)` replays recorded responses. The file's first line is a header with `label` (`RECORDED MODEL OUTPUT`, `TRIGGERED ON PURPOSE` or `SCRIPTED FIXTURE`), `model` and `recorded_at`. Exhausted → `ReplayExhausted`. `RecordingModel(inner, path, header)` saves every live response and never overwrites. `parse_model_reply(text)` returns a loop response or `{"type": "invalid", "raw": text}`.
 - **`model_claude`:** `ClaudeCliModel(system_prompt, run=None, ...)` runs one fresh `claude -p --output-format json --tools ""` process per call (flags as in my JS5 `claude_judge.py`). Messages go on stdin, never in argv. Each attempt is recorded without the prompt text. A failure raises `ClaudeCliError`.
 - **`cli` (`python -m decisiontrace`):** `ask`, `approve`, `apply` (see the docstring in `tests/test_cli.py`). `approve` refuses to run without an interactive terminal and records review time. All times are timezone-aware UTC (**R2, review note**).
-- **Still to specify:** `eval` (dev and held-out runs) and the system prompt file for `--model claude`.
+- **Still to specify:** `eval` (dev and held-out runs).
+
+### Contract 3 (2026-12-14, before the live path exists)
+Tests: `tests/test_contract3_live.py`. The system prompt lives in `prompts/system.md`, written by me.
+- `ask --model claude [--prompt FILE] [--claude-model NAME]` reads the system prompt from FILE. If the file is missing, it exits 2 and creates no run folder.
+- The ledger's first line records `LIVE MODEL OUTPUT`, the model name and `prompt_sha256`, so every run names the prompt version behind it.
+- Every live reply is recorded to `runs/<id>/model_replies.jsonl` (label `RECORDED MODEL OUTPUT`) and can be replayed offline. That's how the stranger and the TAs reproduce my runs without a Claude login.
+- Attempt records (no prompt text) go to `runs/<id>/claude_attempts.json` whatever the outcome.
+- A `claude -p` failure is recorded as `outcome: error` (exit 2), not a crash.
 
 ## Evaluation plan
 - **Dev / held-out split before any tuning.** Write 24 questions, split 12 dev / 12 held-out, and commit `sha256(questions/heldout.jsonl)` before the first prompt change. The held-out set runs **once**, after the system is frozen.
