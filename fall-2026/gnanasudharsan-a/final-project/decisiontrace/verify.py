@@ -3,7 +3,8 @@
 Plain Python checks only: schema, cited documents exist inside the corpus,
 quotes appear word for word (whitespace collapsed, case-sensitive), claim dates
 match the cited document's date, and work_status equals the ticket's own
-Status: line.
+Status: line. A stated decision must cite a ticket (status_unverifiable
+otherwise); an answer with decision=None makes no status claim.
 
 It cannot check whether a true quote supports the claim's prose. That stays
 with the human at the gate (packet/pre-mortem.md, F6).
@@ -91,11 +92,15 @@ def verify_answer(answer, root):
             fail("date_mismatch", i)
 
     d = answer["decision"]
-    if d is not None and d["ticket"] is not None:
-        actual = ticket_status(root, d["ticket"])
-        if actual is None:
-            fail("ticket_not_found")
-        elif actual != d["work_status"]:
-            fail("status_mismatch")
+    if d is not None:
+        if d["ticket"] is None:
+            # R1 (Contract 2): a stated work_status needs a ticket to check it against.
+            fail("status_unverifiable")
+        else:
+            actual = ticket_status(root, d["ticket"])
+            if actual is None:
+                fail("ticket_not_found")
+            elif actual != d["work_status"]:
+                fail("status_mismatch")
 
     return VerifyResult(not failures, failures)
