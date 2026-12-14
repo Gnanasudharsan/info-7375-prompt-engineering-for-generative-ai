@@ -16,7 +16,7 @@ DecisionTrace answers "why did we decide X, and where does it stand now?" over a
 | Human gate | `decisiontrace/gate.py`, `register.py` · [gates.md](packet/gates.md) |
 
 ## Toolchain
-Python ▶ (version) · pytest 8.4.2 · macOS ▶ (version) · Claude Code ▶ (version)
+Python 3.15.2 · pytest 8.4.2 · macOS 27.2.1 · Claude Code 2.1.340
 
 ## Commands (gate stage)
 ```bash

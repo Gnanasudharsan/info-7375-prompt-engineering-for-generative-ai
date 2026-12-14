@@ -1,6 +1,6 @@
 # Action-surface map
 
-> Drafted by Claude (claude.ai chat, 2026-12-10). Edited and owned by me on: ▶ YOUR CALL.
+> Drafted by Claude (claude.ai chat, 2026-12-10). Decisions mine, 2026-12-14.
 
 Capability (what the code can do) is kept separate from authority (who may make it happen).
 

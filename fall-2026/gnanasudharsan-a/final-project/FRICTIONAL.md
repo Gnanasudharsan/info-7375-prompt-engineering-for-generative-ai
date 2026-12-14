@@ -2,10 +2,15 @@
 
 > Write entries as things happen, with commit hashes. Never backfill invented struggle.
 
-## 2026-12-10 — the gate before the build
-- **Tried:** drafted the six pre-build documents and 74 contract tests with Claude chat, before any implementation exists. Ran `python -m pytest`: 59 failed, 15 errors, all `ModuleNotFoundError: No module named 'decisiontrace'` (expected).
-- **Checked:** ▶ (what you read and verified yourself; for example, that every quote in `tests/conftest.py` appears in the fixture docs, and that the tests encode the behavior you want)
-- **Changed from the draft:** ▶
-- **Rejected from the draft:** ▶
-- **Unresolved:** the model adapter, replay mode and CLI aren't specified or tested yet. Approval lines are still unsigned (JS5 A1).
-- **Commit:** ▶ (hash)
+## 2026-12-10 — the gate drafted
+- Claude (claude.ai chat) drafted the six pre-build documents and 74 contract tests before any implementation existed. I didn't commit them that day.
+
+## 2026-12-14 — the gate committed, twice
+- **13:18 — committed Claude's unedited draft by accident (`f965184`).** I pasted a whole command block. The `grep` check for ▶ failed silently in zsh (the unquoted `*.md` was treated as a filename pattern), so the commit went through with 23 open ▶ decisions, including the F1 prediction.
+- **Second paste:** I hit a `quote>` prompt. zsh doesn't treat `#` as a comment, so the apostrophe in "FRICTIONAL's" opened a quote. Fixed with Ctrl+C. Lesson: run commands one at a time and read each output.
+- **My decisions, given in chat:** I accepted the proposed defaults (approver `gnanasudharsan`, 24-hour expiry, review minimum, 24 questions split 12/12). I did not submit Update 1.
+- **F1 prediction:** written by me (see `packet/pre-mortem.md`) before any implementation exists.
+- **Checked:** ran `python -m pytest`: 59 failed, 15 errors, all `ModuleNotFoundError: No module named 'decisiontrace'` (expected, since no implementation exists).
+- **Not checked yet:** I haven't read every test line by line. I'll do that before I accept Claude Code's implementation.
+- **Changed / rejected from the draft:** nothing yet.
+- **Commits:** `f965184` (unedited draft) · second gate commit: (hash after push)

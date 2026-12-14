@@ -1,18 +1,18 @@
 # Pre-mortem
 
-> Drafted by Claude (claude.ai chat, 2026-12-10). Edited and owned by me on: ▶ YOUR CALL.
+> Drafted by Claude (claude.ai chat, 2026-12-10). Decisions mine, 2026-12-14.
 > Written before any implementation exists.
 
 ## F1 — The controlled failure (prediction locked before the run)
 
-> ▶ YOUR CALL: rewrite this in your own words, add the exact time, commit it, and never edit it afterwards. Results go in the audit note, not here.
+**Prediction, written by me on 2026-12-14 at 13:24 ET, before any implementation exists. Not to be edited after it's committed; results go in the audit note.**
 
-**Prediction, written 2026-12-10 ▶ HH:MM ET, before any implementation exists:**
-- **The failure:** the model answers "which database does the tracking service use?" with a `work_status` of `done` (the migration described as finished) while TRK-140 still says `Status: In Progress`. This is the failure NotebookLM showed in October.
-- **How I'll trigger it:** a recorded model response that I edit to say `done`, saved under `evidence/controlled_failure/` and labeled `TRIGGERED ON PURPOSE`. I won't wait for the live model to make this mistake by itself.
-- **The independent check that should catch it:** `status.ticket_status`, a regex on the ticket's `Status:` line that shares no code or prompt with the model. Expected: `status_mismatch`, one retry naming the failure, and then `abstained` if the retry still says `done`. No proposal and no register write.
-- **What I don't expect it to catch:** an overstatement only in the answer's *prose* ("uses DynamoDB") while `work_status` is correct. No code check reads the prose. Only I do, at G1.
-- **Recovery I plan:** review the trace, then decide whether the prompt, the schema or nothing should change (no blind re-prompting). Run the case again through G1, and compare the before and after traces side by side.
+1. Failure: DecisionTrace reports that the TRK-140 migration is completed even though it is still in progress.
+2. Trigger: Manually change the model's response from "In Progress" to "Done" instead of waiting for a live hallucination.
+3. Independent check: The `ticket_status` check compares the generated status with the original ticket status without relying on the model's judgment.
+4. Recovery: Reject the incorrect output, verify the original ticket, correct the status, rerun the validation, and manually review the result before approving it.
+
+*Limit noted in Claude's draft, which I accept: no code check reads the answer's prose. If `work_status` is correct but the prose says "uses DynamoDB", only I can catch it, at gate G1.*
 
 ## Other predicted failures
 

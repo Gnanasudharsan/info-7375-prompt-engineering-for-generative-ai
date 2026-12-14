@@ -1,6 +1,6 @@
 # Plan
 
-> Drafted by Claude (claude.ai chat, 2026-12-10). Edited and owned by me on: ▶ YOUR CALL.
+> Drafted by Claude (claude.ai chat, 2026-12-10). Decisions mine, 2026-12-14.
 > Order of work: this gate (01–06 + `tests/`) is committed **before** Claude Code writes any implementation. Commit timestamps are the evidence.
 
 ## Run flow, with the evidence on each edge
@@ -36,7 +36,7 @@ Answer schema: `{question, abstain, decision: {summary, work_status, ticket} | n
 **Still to specify (later, separate tests, before they're built):** the `claude -p` model adapter, replay mode (recorded responses, labeled as recordings), and the CLI (`ask`, `approve`, `apply`, `eval`).
 
 ## Evaluation plan
-- **Dev / held-out split before any tuning.** Write about 40 questions (▶ YOUR CALL on the exact number), split them 20 / 20, and commit `sha256(questions/heldout.jsonl)` before the first prompt change. The held-out set runs **once**, after the system is frozen.
+- **Dev / held-out split before any tuning.** Write 24 questions, split 12 dev / 12 held-out, and commit `sha256(questions/heldout.jsonl)` before the first prompt change. The held-out set runs **once**, after the system is frozen.
 - **At least 5 deliberate failure cases, in both sets**, written by me: overstated status, wrong date, superseded decision, unanswerable question, planted instruction, true quote that doesn't support the claim, stale approval.
 - **Metrics, as counts:** status accuracy, citation validity (the verifier's checks), correct abstention, gate refusal on stale or edited approvals.
-- **What the sample can't show:** 20 held-out questions over documents I specified can't support claims about real company data, other phrasings, or how often it's right in general.
+- **What the sample can't show:** 12 held-out questions over documents I specified can't support claims about real company data, other phrasings, or how often it's right in general.

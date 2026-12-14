@@ -1,7 +1,7 @@
 # Brief — DecisionTrace
 
-> Drafted by Claude (claude.ai chat, 2026-12-10) from my plan. Edited and owned by me on: ▶ YOUR CALL (date).
-> Lines marked ▶ are decisions only I can make. None of this is true until I've checked it.
+> Drafted by Claude (claude.ai chat, 2026-12-10) from my plan. Decisions mine, 2026-12-14.
+> The approver, expiry, review minimum, question count and the F1 prediction are my decisions. Claude typed the defaults I accepted.
 
 ## The need
 A team's decisions get scattered across meeting notes, tickets and emails. The hard question is not "what did we decide?" It is **"why did we decide it, and where does it stand now?"** Decisions get reversed, migrations stay half finished, and a fluent summary can describe unfinished work as done.
@@ -42,4 +42,4 @@ For the evaluation: held-out counts reported as *k of n* for status accuracy, ci
 ## What changed since October
 - **October pitch:** a question-answering tool with retrieve → answer → verify → retry.
 - **Now:** an agent with a tool permission policy, a budget, persistent state, a STOP switch, and a human gate guarding the one write the system can make.
-- **Update 1:** ▶ YOUR CALL — say what you submitted for Update 1 (or that you didn't) and what changed since.
+- **Update 1:** I did not submit Update 1. This packet grows directly from the October pitch.

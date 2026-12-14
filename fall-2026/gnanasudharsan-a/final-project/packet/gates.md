@@ -1,17 +1,17 @@
 # Gates
 
-> Drafted by Claude (claude.ai chat, 2026-12-10). Edited and owned by me on: ▶ YOUR CALL.
+> Drafted by Claude (claude.ai chat, 2026-12-10). Decisions mine, 2026-12-14.
 
 ## G1 — Register approval (the human gate)
 - **What needs it:** the only write that matters, appending a decision to `register.jsonl`.
 - **What I see:** `proposal["display"]`, a deterministic text with the decision summary, `work_status`, the ticket, and every claim with its document, date and exact quote. I see the quotes, not a summary of them.
 - **What my decision is bound to:** `fingerprint = sha256(display I was shown + every cited document's SHA-256 + gate_config.json's SHA-256)`. If the text, any cited source or the config changes, my yes stops counting (`fingerprint_mismatch`, `source_changed`, `config_changed`).
 - **Choices:** approve, refuse or defer. Any other word is rejected. The latest decision for a proposal wins.
-- **Who:** only `approver` in `gate_config.json` (▶ YOUR CALL: confirm `gnanasudharsan`).
-- **Expiry:** 24 hours (▶ YOUR CALL). After that → `expired`.
+- **Who:** only `approver` in `gate_config.json` (`gnanasudharsan`).
+- **Expiry:** 24 hours. After that → `expired`.
 - **While pending or deferred:** nothing is written. The proposal waits and expires.
 - **Rollback limit:** an applied entry is never deleted. A correction is a new retraction entry (still to be built). A repeated apply is refused (`DuplicateEntry`).
-- **My own review budget:** ▶ YOUR CALL. In JS5 I approved 8 items in 16 seconds and had to revoke the approval. Set a minimum (for example, I open every cited document for every proposal) and record how long each review took.
+- **My own review minimum:** I open every cited document and read each quote in context before approving, and I record how long each review took. (In JS5 I approved 8 items in 16 seconds and had to revoke the approval.)
 - **Tests:** `tests/test_gate.py`, written before the gate code.
 
 ## G2 — STOP
