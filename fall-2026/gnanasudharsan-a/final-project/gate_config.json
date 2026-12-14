@@ -1,0 +1,5 @@
+{
+  "approver": "gnanasudharsan",
+  "approval_expiry_hours": 24,
+  "budget": {"max_steps": 8, "max_retries": 1}
+}
