@@ -14,3 +14,7 @@
 - **Not checked yet:** I haven't read every test line by line. I'll do that before I accept Claude Code's implementation.
 - **Changed / rejected from the draft:** nothing yet.
 - **Commits:** `f965184` (unedited draft) · second gate commit: (hash after push)
+- **13:28 — Claude Code's implementation plan.** Accepted defaults a–g. Modified h: a model error must still write a stop event. Accepted the `append_entry` gap (it trusts the GateResult it is given) as a documented limitation for the Gap Account.
+- **13:31 — implementation (`29b8ff1`).** Claude Code built `decisiontrace/` module by module. I re-ran the checks myself: 74 passed, no diff in tests/packet/corpus/config, forbidden-call grep empty. Claude Code also added two checks I didn't ask for (a GateResult must match its proposal; duplicate ticket files → None). I accepted both. I forgot to stage this file in that commit.
+- **Review of `29b8ff1` (with Claude chat):** found **R1**. `verify.py` only checks `work_status` when a ticket is cited, so an answer with `work_status: "done"` and `ticket: null` passes. That's the F1 failure getting through by leaving the ticket out. **R2:** `check_apply` compares the stored approval time with `now`; mixing timezone-aware and naive times would crash, so the CLI must use UTC-aware times.
+- **Contract 2:** tests for R1, change h, the action surface, replay and recording, the `claude -p` adapter, and the CLI, committed before any of them is implemented. Against the current code: 86 passed, 36 failed (35 missing modules + R1).

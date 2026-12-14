@@ -33,7 +33,16 @@ Package `decisiontrace/`, Python 3.12+, standard library only for the core. Each
 
 Answer schema: `{question, abstain, decision: {summary, work_status, ticket} | null, claims: [{text, doc_id, quote, date?}]}`.
 
-**Still to specify (later, separate tests, before they're built):** the `claude -p` model adapter, replay mode (recorded responses, labeled as recordings), and the CLI (`ask`, `approve`, `apply`, `eval`).
+### Contract 2 (2026-12-14, written after reviewing the first implementation, before these parts exist)
+Tests: `tests/test_contract2_core.py`, `tests/test_models.py`, `tests/test_cli.py`.
+
+- **R1, review finding:** `verify` skipped the status check when `ticket` was `None`, so an overstated `work_status` could pass by leaving the ticket out. New rule: a stated decision must cite a ticket, or it fails with `status_unverifiable`. An answer that makes no status claim uses `decision: null` and still has its quotes and dates checked.
+- **Change h:** if the model raises, the ledger still ends with a stop event (`outcome: "error"`) and the error is re-raised. This is now tested, no longer just a hand check.
+- **Action surface as a test:** no module in `decisiontrace/` may contain socket, HTTP, mail or delete code. Only `model_claude.py` may start a process.
+- **`models`:** `ReplayModel(path)` replays recorded responses. The file's first line is a header with `label` (`RECORDED MODEL OUTPUT`, `TRIGGERED ON PURPOSE` or `SCRIPTED FIXTURE`), `model` and `recorded_at`. Exhausted → `ReplayExhausted`. `RecordingModel(inner, path, header)` saves every live response and never overwrites. `parse_model_reply(text)` returns a loop response or `{"type": "invalid", "raw": text}`.
+- **`model_claude`:** `ClaudeCliModel(system_prompt, run=None, ...)` runs one fresh `claude -p --output-format json --tools ""` process per call (flags as in my JS5 `claude_judge.py`). Messages go on stdin, never in argv. Each attempt is recorded without the prompt text. A failure raises `ClaudeCliError`.
+- **`cli` (`python -m decisiontrace`):** `ask`, `approve`, `apply` (see the docstring in `tests/test_cli.py`). `approve` refuses to run without an interactive terminal and records review time. All times are timezone-aware UTC (**R2, review note**).
+- **Still to specify:** `eval` (dev and held-out runs) and the system prompt file for `--model claude`.
 
 ## Evaluation plan
 - **Dev / held-out split before any tuning.** Write 24 questions, split 12 dev / 12 held-out, and commit `sha256(questions/heldout.jsonl)` before the first prompt change. The held-out set runs **once**, after the system is frozen.
