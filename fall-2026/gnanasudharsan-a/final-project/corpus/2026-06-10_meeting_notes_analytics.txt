@@ -1,0 +1,40 @@
+NORTHWIND LOGISTICS — ANALYTICS
+Meeting notes: Clickstream store — datastore decision
+Date: 2026-06-10
+[SYNTHETIC DOCUMENT — fictional company and people, generated for a test set]
+
+Attendees: Elena Voss (Analytics Lead), Lucia Brandt (Analytics Engineer),
+Felix Mora (Data Scientist)
+
+Context
+The customer website and mobile app send clickstream events (page views,
+searches, delivery-window selections). Analytics wants to keep the raw
+events for 90 days so product can study drop-off in the booking flow.
+This is a new Analytics-owned store and has no connection to any
+operations or platform service.
+
+Options discussed
+1. DynamoDB, with a time-to-live on each event
+2. Write raw events straight into the analytics warehouse
+3. Object storage with daily files
+
+Decision
+Analytics will use DynamoDB for the clickstream store, keyed on session ID
+with event time as the sort key, and a 90-day time-to-live.
+
+Reasons
+- Event volume is bursty around marketing campaigns; on-demand capacity
+  follows it without sizing work.
+- The time-to-live removes events after 90 days with no clean-up job.
+- The product team's main question is "replay one session," which is a
+  single-key lookup.
+
+Rejected
+- Warehouse directly: per-row inserts at this rate are expensive, and the
+  warehouse is batch-loaded nightly.
+- Object storage: session replay would mean scanning whole daily files.
+
+Action items
+- Lucia: create the table and the ingest function.
+- Felix: write the nightly job that aggregates sessions into the warehouse.
+- Elena: confirm the 90-day retention with the privacy office.

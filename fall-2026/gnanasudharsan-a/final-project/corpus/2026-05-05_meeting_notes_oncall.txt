@@ -1,0 +1,39 @@
+NORTHWIND LOGISTICS — SITE RELIABILITY ENGINEERING
+Meeting notes: On-call model — review
+Date: 2026-05-05
+[SYNTHETIC DOCUMENT — fictional company and people, generated for a test set]
+
+Attendees: Tom Hadley (SRE), Nadia Ferreira (SRE), Owen Pryce (SRE),
+Daniel Achebe (Engineering Manager, Platform)
+
+Context
+On 2026-02-10 we decided to move on-call from the weekly rotation to
+follow-the-sun across Boston and Lisbon (ticket OPS-31). That plan depended
+on hiring one SRE in Lisbon.
+
+What changed
+- The Lisbon hire fell through. The candidate declined the offer in April,
+  and Daniel reports the Lisbon headcount has been withdrawn for this
+  fiscal year.
+- Without a Lisbon engineer there is no one to cover the Boston night, so
+  follow-the-sun cannot run.
+- Overnight page volume fell after the March alert clean-up, so the fatigue
+  that prompted the February decision is lower than it was.
+
+Decision
+We are reversing the February decision. Follow-the-sun on-call is
+cancelled. SRE stays on the weekly rotation out of Boston.
+
+To make the weekly rotation more sustainable, the on-call engineer gets the
+following day off after any night with more than one page.
+
+Follow-up
+- OPS-31 (follow-the-sun) will be closed as Cancelled, with a link to these
+  notes. Its sub-tasks are cancelled too.
+- Nadia's handoff checklist is kept in the wiki in case follow-the-sun is
+  proposed again; it is not in use.
+
+Action items
+- Tom: close OPS-31 as Cancelled and link these notes.
+- Owen: publish the weekly rotation for May through August.
+- Daniel: update the team page so it no longer says follow-the-sun.

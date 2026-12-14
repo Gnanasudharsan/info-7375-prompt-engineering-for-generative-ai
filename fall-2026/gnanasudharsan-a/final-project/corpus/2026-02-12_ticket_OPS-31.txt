@@ -1,0 +1,37 @@
+NORTHWIND LOGISTICS — ISSUE TRACKER
+[SYNTHETIC DOCUMENT — fictional company and people, generated for a test set]
+
+Ticket: OPS-31
+Title: Implement follow-the-sun on-call
+Type: Story
+Status: Cancelled
+Created: 2026-02-12
+Reporter: Tom Hadley
+Assignee: Tom Hadley
+Linked: Decision from on-call model meeting, 2026-02-10;
+        reversed by on-call meeting, 2026-05-05
+
+Description
+Per the 2026-02-10 decision, move SRE on-call from the weekly Boston
+rotation to follow-the-sun across Boston and Lisbon. Depends on the Lisbon
+SRE hire.
+
+Acceptance criteria
+1. Pager schedule has two shifts per day: Boston and Lisbon.
+2. Written handoff checklist used at each changeover.
+3. Escalation policy updated so night pages route to Lisbon.
+4. Lisbon engineer has production access and has shadowed two weeks.
+
+Sub-tasks
+- OPS-32 Two-shift pager schedule (Tom) — Cancelled
+- OPS-33 Handoff checklist (Nadia) — Cancelled
+- OPS-34 Escalation policy update (Owen) — Cancelled
+
+Comments
+2026-02-20 Nadia Ferreira: Handoff checklist drafted, waiting on the
+Lisbon start date before trialling it.
+2026-04-08 Tom Hadley: Blocked. Lisbon start date not confirmed.
+2026-05-06 Tom Hadley: Closing as Cancelled. The team reversed the
+follow-the-sun decision at the 2026-05-05 on-call meeting and returned to
+the weekly rotation because the Lisbon hire fell through. See the
+2026-05-05 meeting notes.

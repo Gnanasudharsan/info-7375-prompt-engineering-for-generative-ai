@@ -23,3 +23,4 @@
 - **First live run, prediction (before running):** I expect outcome ___ because ___.
 - **Correction to the line above:** I did not fill in a prediction before live-001; the blanks were committed empty. Not backfilling.
 - **live-001 diagnosis (prompt v1, sha e369c1ed):** budget_exhausted, 8 tool steps, no answer. R3: search_docs/timeline match the exact phrase, so "Shipment Tracking Service database" returned nothing (steps 1-2 wasted). R4: step 5 was prose + JSON ("Continue reading later docs." then a valid tool call); the parser only takes pure or fenced JSON, so it counted as invalid. R5: the prompt never states the 8-step limit; the model read every document. No fixes until the held-out set is sealed.
+- **13:53 — corpus v2:** Claude Code generated 8 docs from my approved spec (threads B and C, 3 traps). I read all 8: labels present, people and vendors fictional, facts match its table. ticket_status: TRK-140 in_progress, TRK-160 done, OPS-31 cancelled.

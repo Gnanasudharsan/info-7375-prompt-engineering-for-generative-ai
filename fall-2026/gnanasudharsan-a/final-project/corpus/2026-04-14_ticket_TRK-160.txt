@@ -1,0 +1,41 @@
+NORTHWIND LOGISTICS — ISSUE TRACKER
+[SYNTHETIC DOCUMENT — fictional company and people, generated for a test set]
+
+Ticket: TRK-160
+Title: Replace LabelPoint with ShipInk
+Type: Epic
+Status: Done
+Created: 2026-04-14
+Reporter: Tom Hadley
+Assignee: Tom Hadley
+Linked: Decision from label-printer vendor review, 2026-04-07;
+        approval email from Daniel Achebe, 2026-04-09
+
+Description
+Replace LabelPoint printers and software with ShipInk at all depots,
+following the 2026-04-07 vendor review (LabelPoint end-of-support notice;
+ShipInk cheaper per label). Approved by Daniel Achebe on 2026-04-09 on
+condition that both systems run in parallel for one week at the Newark
+depot before any other depot switches.
+
+Plan
+1. Install ShipInk printers and drivers at Newark alongside LabelPoint.
+2. Point the label service at the ShipInk endpoint behind a per-depot flag.
+3. Run Newark in parallel for one week; track carrier scan rejects.
+4. Roll out to the remaining depots, one per day.
+5. Remove LabelPoint software and return the leased printers.
+
+Sub-tasks
+- TRK-161 ShipInk driver + label-service endpoint (Marcus) — Done
+- TRK-162 Newark parallel run, one week (Rosa) — Done
+- TRK-163 Rollout to remaining depots (Tom) — Done
+- TRK-164 Remove LabelPoint software, return printers (Kwame) — Done
+
+Comments
+2026-04-17 Marcus Okafor: ShipInk endpoint merged behind the per-depot
+flag. Existing ZPL templates print unchanged.
+2026-04-27 Rosa Delgado: Newark parallel week finished (2026-04-20 to
+2026-04-26). Zero carrier scan rejects on ShipInk labels. LabelPoint was
+never needed as fallback.
+2026-05-02 Tom Hadley: Rollout finished at all depots. Every depot is
+printing on ShipInk; LabelPoint software is uninstalled. Closing.

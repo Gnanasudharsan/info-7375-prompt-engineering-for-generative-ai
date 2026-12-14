@@ -1,0 +1,33 @@
+[SYNTHETIC DOCUMENT — fictional company and people, generated for a test set]
+
+From: Daniel Achebe <d.achebe@northwind-logistics.example>
+To: Tom Hadley <t.hadley@northwind-logistics.example>
+Cc: Rosa Delgado <r.delgado@northwind-logistics.example>,
+    Kwame Asante <k.asante@northwind-logistics.example>
+Date: Thu, 9 Apr 2026 16:05
+Subject: RE: Label printers — request to switch from LabelPoint to ShipInk
+
+Hi Tom,
+
+Thanks for the notes from Tuesday's vendor review, and to Kwame for the
+cost comparison. Given LabelPoint's end-of-support date, I agree we need
+to move, and the per-label saving makes ShipInk the right choice.
+
+I'm approving the switch from LabelPoint to ShipInk, as described in the
+2026-04-07 meeting notes.
+
+One condition: before any other depot changes over, run both systems in
+parallel for one week at the Newark depot. Every outbound label should
+print on ShipInk, with LabelPoint kept running as the fallback, and Rosa
+should confirm that carriers scanned the ShipInk labels without rejects.
+Only after that week goes cleanly do the remaining depots switch.
+
+Please link this email in TRK-160 so the approval and the condition are
+easy to find later.
+
+Thanks,
+Daniel
+
+Daniel Achebe
+Engineering Manager, Platform
+Northwind Logistics

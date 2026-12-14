@@ -1,0 +1,44 @@
+NORTHWIND LOGISTICS — DEPOT OPERATIONS
+Meeting notes: Shipping-label printers — vendor review
+Date: 2026-04-07
+[SYNTHETIC DOCUMENT — fictional company and people, generated for a test set]
+
+Attendees: Tom Hadley (SRE), Rosa Delgado (Depot Operations Lead, Newark),
+Kwame Asante (Operations Analyst), Marcus Okafor (Backend Engineer)
+
+Context
+All depots print shipping labels on LabelPoint thermal printers, driven by
+LabelPoint's desktop software. On 2026-03-30 LabelPoint sent an
+end-of-support notice: no security patches or driver updates for the
+current software after 2026-09-30.
+
+Options discussed
+1. Stay on LabelPoint and buy their new cloud product
+2. Replace LabelPoint printers and software with ShipInk
+3. Keep the current LabelPoint setup unsupported after September
+
+Decision
+We will replace LabelPoint printers and software with ShipInk at all depots.
+
+Reasons
+- LabelPoint's end-of-support notice means staying put is not an option
+  after September.
+- ShipInk is cheaper per label: Kwame's quote comparison puts ShipInk at
+  about 30% less per label than LabelPoint's new cloud product, including
+  ribbon and media.
+- ShipInk printers accept the same ZPL label templates, so Marcus's label
+  service needs only a driver and endpoint change.
+
+Rejected
+- LabelPoint cloud product: higher per-label cost and a new template format.
+- Running unsupported: unpatched software on depot networks is not
+  acceptable to SRE.
+
+Risks noted
+- A failed cutover stops outbound shipping at a depot. Rosa asked for a
+  trial at one depot before the rest.
+
+Action items
+- Tom: open the implementation ticket (TRK-160).
+- Kwame: send the cost comparison to Daniel Achebe for approval.
+- Rosa: nominate the first depot for a trial.

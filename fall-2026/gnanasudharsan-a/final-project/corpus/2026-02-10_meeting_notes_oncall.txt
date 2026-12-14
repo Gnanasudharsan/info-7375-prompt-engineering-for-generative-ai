@@ -1,0 +1,43 @@
+NORTHWIND LOGISTICS — SITE RELIABILITY ENGINEERING
+Meeting notes: On-call model
+Date: 2026-02-10
+[SYNTHETIC DOCUMENT — fictional company and people, generated for a test set]
+
+Attendees: Tom Hadley (SRE), Nadia Ferreira (SRE), Owen Pryce (SRE),
+Daniel Achebe (Engineering Manager, Platform)
+
+Context
+SRE runs a weekly on-call rotation out of Boston: one engineer carries the
+pager for seven days, nights included. Overnight pages rose through
+January, and two engineers reported fatigue after back-to-back night
+incidents.
+
+Options discussed
+1. Keep the weekly rotation and add a secondary on-call
+2. Follow-the-sun: Boston covers its daytime, a new Lisbon SRE hire covers
+   the Boston night
+3. Outsource overnight first response
+
+Decision
+We will move on-call from the weekly rotation to follow-the-sun, split
+between Boston and Lisbon.
+
+Reasons
+- Nobody carries the pager overnight in their own time zone.
+- Daniel has headcount approved for one SRE in Lisbon, with a candidate in
+  the final interview round.
+- Lisbon's working day covers most of the Boston night (about 01:00 to
+  12:00 Boston time with an early shift).
+
+Rejected
+- Secondary on-call: halves the load but still wakes people at night.
+- Outsourcing: the vendor cannot restart our services, only escalate.
+
+Dependencies
+- Follow-the-sun cannot start until the Lisbon hire is in place and
+  onboarded. Until then the weekly rotation stays as it is.
+
+Action items
+- Tom: open the implementation ticket (OPS-31).
+- Daniel: close the Lisbon hire.
+- Nadia: draft the handoff checklist for the Boston/Lisbon changeover.
