@@ -11,6 +11,9 @@ READ_TOOLS can execute. Only the verifier can produce 'verified'.
 Outcomes: verified, abstained, budget_exhausted, stopped. If the model (or
 anything else in the loop) raises, the ledger gets a final stop event with
 outcome 'error' and the exception is re-raised. Every run ends with a stop event.
+
+The model is told its budget (Contract 4, R5): the first message carries
+"budget", and every tool result message carries "steps_left".
 """
 import json
 from dataclasses import asdict, dataclass
@@ -62,7 +65,8 @@ def run(question, model, root, ledger_path, budget, stop_file=None):
     messages = [
         {
             "role": "user",
-            "content": {"question": question, "instructions": INSTRUCTIONS, "tools": sorted(READ_TOOLS)},
+            "content": {"question": question, "instructions": INSTRUCTIONS, "tools": sorted(READ_TOOLS),
+                        "budget": asdict(budget)},
         }
     ]
     steps = 0
@@ -96,7 +100,8 @@ def run(question, model, root, ledger_path, budget, stop_file=None):
                 ledger.write({"step": steps, "observation": observation, "decision": decision,
                               "action": f"tool:{name}", "result": result})
                 messages.append({"role": "assistant", "content": decision})
-                messages.append({"role": "tool", "name": name, "content": result})
+                messages.append({"role": "tool", "name": name,
+                                 "content": {**result, "steps_left": budget.max_steps - steps}})
                 continue
 
             if kind == "answer":
