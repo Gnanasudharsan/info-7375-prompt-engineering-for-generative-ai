@@ -1,0 +1,142 @@
+[
+  {
+    "command": [
+      "claude",
+      "-p",
+      "--model",
+      "claude-opus-5-5",
+      "--system-prompt",
+      "<system prompt text>",
+      "--output-format",
+      "json",
+      "--tools",
+      "",
+      "--strict-mcp-config",
+      "--safe-mode",
+      "--disable-slash-commands",
+      "--permission-prompts",
+      "none",
+      "--no-session-persistence",
+      "--session-id",
+      "e2569232-150b-4a4e-8831-5d7388447576"
+    ],
+    "cwd": "/var/folders/nj/s4r8b4697qd56j7q1vm51rsh0000gn/T/decisiontrace-claude-zechrxn4",
+    "is_error": false,
+    "num_turns": 1,
+    "raw_stdout": "{\"duration_api_ms\":3656,\"stop_reason\":\"end_turn\",\"session_id\":\"e2569232-150b-4a4e-8831-5d7388447576\",\"total_cost_usd\":0.0068224,\"usage\":{\"input_tokens\":2,\"cache_creation_input_tokens\":729,\"cache_read_input_tokens\":1212,\"output_tokens\":37,\"output_tokens_details\":{\"thinking_tokens\":0},\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"service_tier\":\"standard\",\"cache_creation\":{\"ephemeral_1h_input_tokens\":729,\"ephemeral_5m_input_tokens\":0},\"inference_geo\":\"global\",\"iterations\":[{\"input_tokens\":2,\"output_tokens\":37,\"cache_read_input_tokens\":1212,\"cache_creation_input_tokens\":729,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":729},\"type\":\"message\"}],\"speed\":\"standard\",\"fallback_credit\":null},\"modelUsage\":{\"claude-opus-5-5\":{\"inputTokens\":2,\"outputTokens\":37,\"cacheReadInputTokens\":1212,\"cacheCreationInputTokens\":729,\"webSearchRequests\":0,\"costUSD\":0.0068224,\"contextWindow\":1000000,\"maxOutputTokens\":128000,\"thinkingTokens\":0,\"cacheCreationEphemeral5mInputTokens\":0,\"cacheCreationEphemeral1hInputTokens\":729,\"canonicalModel\":\"claude-opus-5-5\",\"provider\":\"firstParty\",\"costBasis\":\"list\"}},\"permission_denials\":[],\"terminal_reason\":\"completed\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":false,\"num_turns\":1,\"subtype\":\"success\",\"api_error_status\":null,\"result\":\"{\\\"type\\\": \\\"tool_call\\\", \\\"name\\\": \\\"timeline\\\", \\\"args\\\": {\\\"topic\\\": \\\"TRK-140\\\"}}\",\"ttft_ms\":3784,\"type\":\"result\",\"duration_ms\":3793,\"uuid\":\"3983ef6e-1b64-45b3-92e4-a60abdc0e663\",\"ttft_stream_ms\":3586,\"time_to_request_ms\":135,\"first_content_frame_ms\":3586,\"queued_turn_count\":0,\"result_index\":0,\"credential_expires_at\":\"2026-12-28T23:15:28.992Z\"}\n",
+    "raw_text": "{\"type\": \"tool_call\", \"name\": \"timeline\", \"args\": {\"topic\": \"TRK-140\"}}",
+    "reported_models": [
+      "claude-opus-5-5"
+    ],
+    "reported_session_id": "e2569232-150b-4a4e-8831-5d7388447576",
+    "requested_session_id": "e2569232-150b-4a4e-8831-5d7388447576",
+    "returncode": 0,
+    "stderr": "",
+    "subtype": "success"
+  },
+  {
+    "command": [
+      "claude",
+      "-p",
+      "--model",
+      "claude-opus-5-5",
+      "--system-prompt",
+      "<system prompt text>",
+      "--output-format",
+      "json",
+      "--tools",
+      "",
+      "--strict-mcp-config",
+      "--safe-mode",
+      "--disable-slash-commands",
+      "--permission-prompts",
+      "none",
+      "--no-session-persistence",
+      "--session-id",
+      "078b705c-7b0d-4987-97a2-75828a06c6cf"
+    ],
+    "cwd": "/var/folders/nj/s4r8b4697qd56j7q1vm51rsh0000gn/T/decisiontrace-claude-6y78ubhs",
+    "is_error": false,
+    "num_turns": 1,
+    "raw_stdout": "{\"duration_api_ms\":1474,\"stop_reason\":\"end_turn\",\"session_id\":\"078b705c-7b0d-4987-97a2-75828a06c6cf\",\"total_cost_usd\":0.0086224,\"usage\":{\"input_tokens\":2,\"cache_creation_input_tokens\":909,\"cache_read_input_tokens\":1212,\"output_tokens\":55,\"output_tokens_details\":{\"thinking_tokens\":0},\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"service_tier\":\"standard\",\"cache_creation\":{\"ephemeral_1h_input_tokens\":909,\"ephemeral_5m_input_tokens\":0},\"inference_geo\":\"global\",\"iterations\":[{\"input_tokens\":2,\"output_tokens\":55,\"cache_read_input_tokens\":1212,\"cache_creation_input_tokens\":909,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":909},\"type\":\"message\"}],\"speed\":\"standard\",\"fallback_credit\":null},\"modelUsage\":{\"claude-opus-5-5\":{\"inputTokens\":2,\"outputTokens\":55,\"cacheReadInputTokens\":1212,\"cacheCreationInputTokens\":909,\"webSearchRequests\":0,\"costUSD\":0.0086224,\"contextWindow\":1000000,\"maxOutputTokens\":128000,\"thinkingTokens\":0,\"cacheCreationEphemeral5mInputTokens\":0,\"cacheCreationEphemeral1hInputTokens\":909,\"canonicalModel\":\"claude-opus-5-5\",\"provider\":\"firstParty\",\"costBasis\":\"list\"}},\"permission_denials\":[],\"terminal_reason\":\"completed\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":false,\"num_turns\":1,\"subtype\":\"success\",\"api_error_status\":null,\"result\":\"{\\\"type\\\": \\\"tool_call\\\", \\\"name\\\": \\\"read_doc\\\", \\\"args\\\": {\\\"doc_id\\\": \\\"2026-06-22_meeting_notes_tracking_sync\\\"}}\",\"ttft_ms\":1665,\"type\":\"result\",\"duration_ms\":1671,\"uuid\":\"06dacdb0-c343-4e59-8599-dd0dbd064a49\",\"ttft_stream_ms\":1241,\"time_to_request_ms\":196,\"first_content_frame_ms\":1241,\"queued_turn_count\":0,\"result_index\":0,\"credential_expires_at\":\"2026-12-28T23:15:28.992Z\"}\n",
+    "raw_text": "{\"type\": \"tool_call\", \"name\": \"read_doc\", \"args\": {\"doc_id\": \"2026-06-22_meeting_notes_tracking_sync\"}}",
+    "reported_models": [
+      "claude-opus-5-5"
+    ],
+    "reported_session_id": "078b705c-7b0d-4987-97a2-75828a06c6cf",
+    "requested_session_id": "078b705c-7b0d-4987-97a2-75828a06c6cf",
+    "returncode": 0,
+    "stderr": "",
+    "subtype": "success"
+  },
+  {
+    "command": [
+      "claude",
+      "-p",
+      "--model",
+      "claude-opus-5-5",
+      "--system-prompt",
+      "<system prompt text>",
+      "--output-format",
+      "json",
+      "--tools",
+      "",
+      "--strict-mcp-config",
+      "--safe-mode",
+      "--disable-slash-commands",
+      "--permission-prompts",
+      "none",
+      "--no-session-persistence",
+      "--session-id",
+      "468463b9-0760-4f0c-a607-9840c5177637"
+    ],
+    "cwd": "/var/folders/nj/s4r8b4697qd56j7q1vm51rsh0000gn/T/decisiontrace-claude-us5ah3j2",
+    "is_error": false,
+    "num_turns": 1,
+    "raw_stdout": "{\"duration_api_ms\":1424,\"stop_reason\":\"end_turn\",\"session_id\":\"468463b9-0760-4f0c-a607-9840c5177637\",\"total_cost_usd\":0.0136864,\"usage\":{\"input_tokens\":2,\"cache_creation_input_tokens\":1492,\"cache_read_input_tokens\":1212,\"output_tokens\":75,\"output_tokens_details\":{\"thinking_tokens\":33},\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"service_tier\":\"standard\",\"cache_creation\":{\"ephemeral_1h_input_tokens\":1492,\"ephemeral_5m_input_tokens\":0},\"inference_geo\":\"global\",\"iterations\":[{\"input_tokens\":2,\"output_tokens\":75,\"cache_read_input_tokens\":1212,\"cache_creation_input_tokens\":1492,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":1492},\"type\":\"message\"}],\"speed\":\"standard\",\"fallback_credit\":null},\"modelUsage\":{\"claude-opus-5-5\":{\"inputTokens\":2,\"outputTokens\":75,\"cacheReadInputTokens\":1212,\"cacheCreationInputTokens\":1492,\"webSearchRequests\":0,\"costUSD\":0.0136864,\"contextWindow\":1000000,\"maxOutputTokens\":128000,\"thinkingTokens\":33,\"cacheCreationEphemeral5mInputTokens\":0,\"cacheCreationEphemeral1hInputTokens\":1492,\"canonicalModel\":\"claude-opus-5-5\",\"provider\":\"firstParty\",\"costBasis\":\"list\"}},\"permission_denials\":[],\"terminal_reason\":\"completed\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":false,\"num_turns\":1,\"subtype\":\"success\",\"api_error_status\":null,\"result\":\"{\\\"type\\\": \\\"tool_call\\\", \\\"name\\\": \\\"get_ticket_status\\\", \\\"args\\\": {\\\"ticket\\\": \\\"TRK-140\\\"}}\",\"ttft_ms\":1281,\"type\":\"result\",\"duration_ms\":1567,\"uuid\":\"be7837e2-235d-4790-9ff7-a46f6eaff0d3\",\"ttft_stream_ms\":928,\"time_to_request_ms\":139,\"first_content_frame_ms\":928,\"queued_turn_count\":0,\"result_index\":0,\"credential_expires_at\":\"2026-12-28T23:15:28.992Z\"}\n",
+    "raw_text": "{\"type\": \"tool_call\", \"name\": \"get_ticket_status\", \"args\": {\"ticket\": \"TRK-140\"}}",
+    "reported_models": [
+      "claude-opus-5-5"
+    ],
+    "reported_session_id": "468463b9-0760-4f0c-a607-9840c5177637",
+    "requested_session_id": "468463b9-0760-4f0c-a607-9840c5177637",
+    "returncode": 0,
+    "stderr": "",
+    "subtype": "success"
+  },
+  {
+    "command": [
+      "claude",
+      "-p",
+      "--model",
+      "claude-opus-5-5",
+      "--system-prompt",
+      "<system prompt text>",
+      "--output-format",
+      "json",
+      "--tools",
+      "",
+      "--strict-mcp-config",
+      "--safe-mode",
+      "--disable-slash-commands",
+      "--permission-prompts",
+      "none",
+      "--no-session-persistence",
+      "--session-id",
+      "14aff3cf-6f09-4054-9719-80e09d7a612a"
+    ],
+    "cwd": "/var/folders/nj/s4r8b4697qd56j7q1vm51rsh0000gn/T/decisiontrace-claude-ya34l54a",
+    "is_error": false,
+    "num_turns": 1,
+    "raw_stdout": "{\"duration_api_ms\":9052,\"stop_reason\":\"end_turn\",\"session_id\":\"14aff3cf-6f09-4054-9719-80e09d7a612a\",\"total_cost_usd\":0.030186400000000002,\"usage\":{\"input_tokens\":2,\"cache_creation_input_tokens\":1622,\"cache_read_input_tokens\":1212,\"output_tokens\":848,\"output_tokens_details\":{\"thinking_tokens\":133},\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"service_tier\":\"standard\",\"cache_creation\":{\"ephemeral_1h_input_tokens\":1622,\"ephemeral_5m_input_tokens\":0},\"inference_geo\":\"global\",\"iterations\":[{\"input_tokens\":2,\"output_tokens\":848,\"cache_read_input_tokens\":1212,\"cache_creation_input_tokens\":1622,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":1622},\"type\":\"message\"}],\"speed\":\"standard\",\"fallback_credit\":null},\"modelUsage\":{\"claude-opus-5-5\":{\"inputTokens\":2,\"outputTokens\":848,\"cacheReadInputTokens\":1212,\"cacheCreationInputTokens\":1622,\"webSearchRequests\":0,\"costUSD\":0.030186400000000002,\"contextWindow\":1000000,\"maxOutputTokens\":128000,\"thinkingTokens\":133,\"cacheCreationEphemeral5mInputTokens\":0,\"cacheCreationEphemeral1hInputTokens\":1622,\"canonicalModel\":\"claude-opus-5-5\",\"provider\":\"firstParty\",\"costBasis\":\"list\"}},\"permission_denials\":[],\"terminal_reason\":\"completed\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":false,\"num_turns\":1,\"subtype\":\"success\",\"api_error_status\":null,\"result\":\"{\\\"type\\\": \\\"answer\\\", \\\"answer\\\": {\\\"question\\\": \\\"Based on the June 22 weekly sync, what is the current status of TRK-140?\\\", \\\"abstain\\\": false, \\\"decision\\\": {\\\"summary\\\": \\\"The TRK-140 migration from PostgreSQL to DynamoDB is still in progress: dual writes are running, nightly counts have matched for five days, and two more matching days are needed before PostgreSQL can go read-only.\\\", \\\"work_status\\\": \\\"in_progress\\\", \\\"ticket\\\": \\\"TRK-140\\\"}, \\\"claims\\\": [{\\\"text\\\": \\\"As of the June 22 sync, dual writes for the TRK-140 migration were still running.\\\", \\\"doc_id\\\": \\\"2026-06-22_meeting_notes_tracking_sync\\\", \\\"quote\\\": \\\"Dual writes still running.\\\", \\\"date\\\": \\\"2026-06-22\\\"}, {\\\"text\\\": \\\"Nightly counts had matched for five consecutive days, and two more matching days were needed before PostgreSQL could go read-only.\\\", \\\"doc_id\\\": \\\"2026-06-22_meeting_notes_tracking_sync\\\", \\\"quote\\\": \\\"two more needed before PostgreSQL can go read-only.\\\", \\\"date\\\": \\\"2026-06-22\\\"}, {\\\"text\\\": \\\"The backfill (TRK-143) was about 70% complete.\\\", \\\"doc_id\\\": \\\"2026-06-22_meeting_notes_tracking_sync\\\", \\\"quote\\\": \\\"Backfill (TRK-143) is about 70% through historical events.\\\", \\\"date\\\": \\\"2026-06-22\\\"}, {\\\"text\\\": \\\"The warehouse export (TRK-144) was running in staging but was not yet live.\\\", \\\"doc_id\\\": \\\"2026-06-22_meeting_notes_tracking_sync\\\", \\\"quote\\\": \\\"Elena has the first daily load running in\\\", \\\"date\\\": \\\"2026-06-22\\\"}, {\\\"text\\\": \\\"No blockers were reported that week.\\\", \\\"doc_id\\\": \\\"2026-06-22_meeting_notes_tracking_sync\\\", \\\"quote\\\": \\\"None this week.\\\", \\\"date\\\": \\\"2026-06-22\\\"}, {\\\"text\\\": \\\"The migration budget had not been set and was awaiting confirmation from finance.\\\", \\\"doc_id\\\": \\\"2026-06-22_meeting_notes_tracking_sync\\\", \\\"quote\\\": \\\"Migration budget: TBD \u2014 Daniel to confirm with finance.\\\", \\\"date\\\": \\\"2026-06-22\\\"}]}}\",\"ttft_ms\":4477,\"type\":\"result\",\"duration_ms\":9302,\"uuid\":\"3a16a659-3b9c-46fc-accd-fb79a7526997\",\"ttft_stream_ms\":3253,\"time_to_request_ms\":249,\"first_content_frame_ms\":3253,\"queued_turn_count\":0,\"result_index\":0,\"credential_expires_at\":\"2026-12-28T23:15:28.992Z\"}\n",
+    "raw_text": "{\"type\": \"answer\", \"answer\": {\"question\": \"Based on the June 22 weekly sync, what is the current status of TRK-140?\", \"abstain\": false, \"decision\": {\"summary\": \"The TRK-140 migration from PostgreSQL to DynamoDB is still in progress: dual writes are running, nightly counts have matched for five days, and two more matching days are needed before PostgreSQL can go read-only.\", \"work_status\": \"in_progress\", \"ticket\": \"TRK-140\"}, \"claims\": [{\"text\": \"As of the June 22 sync, dual writes for the TRK-140 migration were still running.\", \"doc_id\": \"2026-06-22_meeting_notes_tracking_sync\", \"quote\": \"Dual writes still running.\", \"date\": \"2026-06-22\"}, {\"text\": \"Nightly counts had matched for five consecutive days, and two more matching days were needed before PostgreSQL could go read-only.\", \"doc_id\": \"2026-06-22_meeting_notes_tracking_sync\", \"quote\": \"two more needed before PostgreSQL can go read-only.\", \"date\": \"2026-06-22\"}, {\"text\": \"The backfill (TRK-143) was about 70% complete.\", \"doc_id\": \"2026-06-22_meeting_notes_tracking_sync\", \"quote\": \"Backfill (TRK-143) is about 70% through historical events.\", \"date\": \"2026-06-22\"}, {\"text\": \"The warehouse export (TRK-144) was running in staging but was not yet live.\", \"doc_id\": \"2026-06-22_meeting_notes_tracking_sync\", \"quote\": \"Elena has the first daily load running in\", \"date\": \"2026-06-22\"}, {\"text\": \"No blockers were reported that week.\", \"doc_id\": \"2026-06-22_meeting_notes_tracking_sync\", \"quote\": \"None this week.\", \"date\": \"2026-06-22\"}, {\"text\": \"The migration budget had not been set and was awaiting confirmation from finance.\", \"doc_id\": \"2026-06-22_meeting_notes_tracking_sync\", \"quote\": \"Migration budget: TBD \u2014 Daniel to confirm with finance.\", \"date\": \"2026-06-22\"}]}}",
+    "reported_models": [
+      "claude-opus-5-5"
+    ],
+    "reported_session_id": "14aff3cf-6f09-4054-9719-80e09d7a612a",
+    "requested_session_id": "14aff3cf-6f09-4054-9719-80e09d7a612a",
+    "returncode": 0,
+    "stderr": "",
+    "subtype": "success"
+  }
+]
