@@ -42,7 +42,7 @@ Tests: `tests/test_contract2_core.py`, `tests/test_models.py`, `tests/test_cli.p
 - **`models`:** `ReplayModel(path)` replays recorded responses. The file's first line is a header with `label` (`RECORDED MODEL OUTPUT`, `TRIGGERED ON PURPOSE` or `SCRIPTED FIXTURE`), `model` and `recorded_at`. Exhausted → `ReplayExhausted`. `RecordingModel(inner, path, header)` saves every live response and never overwrites. `parse_model_reply(text)` returns a loop response or `{"type": "invalid", "raw": text}`.
 - **`model_claude`:** `ClaudeCliModel(system_prompt, run=None, ...)` runs one fresh `claude -p --output-format json --tools ""` process per call (flags as in my JS5 `claude_judge.py`). Messages go on stdin, never in argv. Each attempt is recorded without the prompt text. A failure raises `ClaudeCliError`.
 - **`cli` (`python -m decisiontrace`):** `ask`, `approve`, `apply` (see the docstring in `tests/test_cli.py`). `approve` refuses to run without an interactive terminal and records review time. All times are timezone-aware UTC (**R2, review note**).
-- **Still to specify:** `eval` (dev and held-out runs).
+- **`eval`:** specified in Contract 4 below.
 
 ### Contract 3 (2026-12-14, before the live path exists)
 Tests: `tests/test_contract3_live.py`. The system prompt lives in `prompts/system.md`, written by me.
@@ -57,3 +57,10 @@ Tests: `tests/test_contract3_live.py`. The system prompt lives in `prompts/syste
 - **At least 5 deliberate failure cases, in both sets**, written by me: overstated status, wrong date, superseded decision, unanswerable question, planted instruction, true quote that doesn't support the claim, stale approval.
 - **Metrics, as counts:** status accuracy, citation validity (the verifier's checks), correct abstention, gate refusal on stale or edited approvals.
 - **What the sample can't show:** 12 held-out questions over documents I specified can't support claims about real company data, other phrasings, or how often it's right in general.
+
+### Contract 4 (2026-12-16, after the held-out seal `ccf966c`, before implementation)
+Tests: `tests/test_contract4.py`. These are the first tuning changes. Each one is motivated by the baseline run live-001, none by held-out content.
+- **R3 (live-001 steps 1–2):** `search_docs` and `timeline` match words, not the exact phrase. `search_docs` ranks documents by how many distinct query words they contain. `timeline` needs every word.
+- **R4 (live-001 step 5):** a reply with exactly one valid JSON object inside prose is accepted. Two objects in one reply are ambiguous and count as invalid.
+- **R5, code side:** the model is told its budget (`budget` in the first message, `steps_left` after every tool call). The prompt side of R5 is mine to write.
+- **`eval`:** scores a question set. A question passes only if the outcome matches and, when `verified` is expected, the ticket and work status match too. One failing question never stops the rest. Output is never overwritten. **Gate G3 is now enforced in code:** a set whose hash matches the seal runs only with `--heldout`, in full, never partially.
