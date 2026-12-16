@@ -1,0 +1,1 @@
+{"id": "d01", "case": "status", "question": "Where does the label-printer switch stand?", "expect_outcome": "verified", "expect_ticket": "TRK-160", "expect_work_status": "done"}
