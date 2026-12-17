@@ -11,7 +11,7 @@
 - **Reviewer:** `claude -p` in a fresh session with every tool disabled and no repo access, given only a text bundle of 39 files (README, packet, logs, code, eval summaries). Run 2026-12-16 and saved unedited: [review-claude-2026-12-16.md](../evidence/audit/review-claude-2026-12-16.md). Its instructions are in [reviewer_prompt.md](../evidence/audit/reviewer_prompt.md), drafted by Claude chat; the bundle is [bundle.md](../evidence/audit/bundle.md).
 - **Checking the findings:** Claude chat checked each finding against the code and files, and reproduced R1 by running it. Each verdict below is mine.
 
-> Verdicts drafted by Claude chat from those checks. I read each one and changed: (none / list here).
+> Verdicts drafted by Claude chat from those checks. I read each one and changed nothing (2026-12-16).
 
 ## 3. Findings and my verdicts
 
