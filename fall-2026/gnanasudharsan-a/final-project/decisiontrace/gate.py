@@ -7,6 +7,10 @@ the SHA-256 of the config. The approver's decision is bound to
     fingerprint = sha256(display shown + source hashes + config hash)
 
 so a yes stops counting if the text, a source or the config changes.
+
+Contract 5 (audit R1): the display must still render from the answer and the
+proposal_id must still hash the answer, so the yes also covers the answer that
+gets written. A proposal failing either is refused as "proposal_tampered".
 """
 import hashlib
 import json
@@ -86,6 +90,16 @@ def make_proposal(answer, root, config):
     }
 
 
+def proposal_intact(proposal):
+    """True only if proposal_id hashes the answer and the display renders from it."""
+    try:
+        answer = proposal["answer"]
+        return (proposal["proposal_id"] == _sha(_canonical(answer))
+                and proposal["display"] == _render(answer))
+    except (KeyError, TypeError, AttributeError):
+        return False
+
+
 def _fingerprint_of(display, sources, config_hash):
     return _sha(_canonical({"display": display, "sources": sources, "config_sha256": config_hash}))
 
@@ -133,6 +147,8 @@ def check_apply(proposal, approvals_path, root, config, now):
     """Every reason the register write must be refused; allowed only if there are none."""
     fp = fingerprint(proposal)
     reasons = []
+    if not proposal_intact(proposal):
+        reasons.append("proposal_tampered")
     rec = _latest_decision(approvals_path, proposal["proposal_id"])
     if rec is None:
         reasons.append("no_decision")

@@ -6,11 +6,15 @@ proposal. Entries are never deleted; a correction will be a retraction entry.
 KNOWN LIMITATION (Gap Account): append_entry trusts the GateResult it is given.
 It does not re-hash the sources or re-read approvals.jsonl, so a document
 edited between check_apply() and append_entry() is not caught here.
+
+Contract 5 (audit R1): the proposal's own integrity (proposal_id and display
+both derived from the answer) is re-checked here, so a proposal edited after
+check_apply() is refused even when handed an allowing GateResult.
 """
 import json
 from pathlib import Path
 
-from .gate import fingerprint
+from .gate import fingerprint, proposal_intact
 
 
 class GateRefused(Exception):
@@ -33,6 +37,8 @@ def _existing_ids(path):
 
 def append_entry(path, proposal, gate_result):
     path = Path(path)
+    if not proposal_intact(proposal):
+        raise GateRefused("proposal_tampered")
     fp = fingerprint(proposal)
     if not gate_result.allowed:
         raise GateRefused(f"gate refused: {gate_result.reasons}")

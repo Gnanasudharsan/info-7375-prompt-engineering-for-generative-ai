@@ -25,6 +25,11 @@ exits 0 when it ran, 2 on a usage error. A question that fails (missing or
 exhausted replay, claude -p failure, any other exception) becomes an "error"
 row and the rest still run. Gate G3: a questions file whose SHA-256 matches
 the seal runs only with --heldout, and --heldout cannot be combined with --only.
+
+Contract 5 (audit R11): the system owns the question. ask builds the proposal
+with "question" set to the question that was asked; if the model wrote a
+different one it is kept as proposal["model_question"], and approve prints it
+before the display. The run's ledger keeps the model's answer unchanged.
 """
 import hashlib
 import argparse
@@ -239,7 +244,12 @@ def _ask(args, now_fn, say, claude_run=None):
     say(f"ledger: {r['ledger']}")
     if r["outcome"] != "verified":
         return 1
-    proposal = make_proposal(r["result"].answer, args.corpus, config)
+    answer = json.loads(json.dumps(r["result"].answer))
+    model_q = answer["question"]
+    answer["question"] = args.question
+    proposal = make_proposal(answer, args.corpus, config)
+    if model_q != args.question:
+        proposal["model_question"] = model_q
     proposal_path = r["ledger"].parent / "proposal.json"
     with open(proposal_path, "x", encoding="utf-8") as f:
         f.write(json.dumps(proposal, indent=2, sort_keys=True) + "\n")
@@ -438,6 +448,8 @@ def _approve(args, input_fn, now_fn, say):
     approver = config.get("approver")
     display = proposal["display"]
 
+    if "model_question" in proposal:
+        say(f'Note: the model answered under different wording: "{proposal["model_question"]}"')
     say(display)
     shown_at = _checked(now_fn())
     word = input_fn(PROMPT).strip().lower()
