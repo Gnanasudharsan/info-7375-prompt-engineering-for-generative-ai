@@ -1,31 +1,79 @@
 # DecisionTrace — a supervised decision-memory agent
 
-INFO 7375 Final Project · Gnanasudharsan Ashokumar · Fall 2026 · Language: Python
+INFO 7375 Final Project · Gnanasudharsan Ashokumar · Fall 2026 · Language: **Python**
 
-> **Status (2026-12-10): gate only.** The six pre-build documents and the contract tests exist. **No implementation exists yet**, so every test fails with `ModuleNotFoundError`. That's expected, and it's the point of this commit.
+DecisionTrace answers *"why did we decide X, and where does it stand now?"* over a fictional company's meeting notes, tickets and emails (Northwind Logistics; every document is synthetic). An agent loop investigates with read-only tools. A plain-Python verifier checks every quote, date and work status against the sources. Nothing reaches the decision register until a person approves exactly what they were shown.
 
-DecisionTrace answers "why did we decide X, and where does it stand now?" over a fictional company's meeting notes, tickets and emails. Every claim is checked against its source in plain Python, and nothing reaches the decision register until I approve exactly what I was shown.
+**Not for:** real company data, judging people, or making decisions. It records decisions people already made, after a person checks the record. See [brief.md](packet/brief.md).
 
-## Where the agentic parts live (planned; becomes past tense once built)
-| Part | Where |
+## Where the agentic parts live
+| Requirement | Where |
 |---|---|
-| Loop with exits and a budget | `decisiontrace/loop.py` · [plan.md](packet/plan.md) |
-| Tools + permission policy in code | `decisiontrace/tools.py`, `policy.py` · [action-surface-map.md](packet/action-surface-map.md) |
-| State | ledger, proposals, `approvals.jsonl`, `register.jsonl` |
-| Stop condition that isn't the model's | `decisiontrace/verify.py`, `status.py` |
-| Human gate | `decisiontrace/gate.py`, `register.py` · [gates.md](packet/gates.md) |
+| Loop with exits and a budget (8 steps, 1 retry, STOP file) | [loop.py](decisiontrace/loop.py) |
+| Tools + permission policy enforced in code | [tools.py](decisiontrace/tools.py), [policy.py](decisiontrace/policy.py), [action-surface-map.md](packet/action-surface-map.md) |
+| Memory and state | `runs/<id>/ledger.jsonl`, `approvals.jsonl`, `reviews.jsonl`, `register.jsonl` |
+| Stop condition that isn't "the model said it was done" | [verify.py](decisiontrace/verify.py), [status.py](decisiontrace/status.py) |
+| Human gate bound to what the approver saw | [gate.py](decisiontrace/gate.py), [register.py](decisiontrace/register.py), [gates.md](packet/gates.md) |
 
 ## Toolchain
-Python 3.15.2 · pytest 8.4.2 · macOS 27.2.1 · Claude Code 2.1.340
+Python 3.15.2 (3.12+ should work; only 3.15.2 was tested) · pytest 8.4.2 · macOS 27.2.1 · Claude Code 2.1.340, needed for live runs only.
 
-## Commands (gate stage)
+## Run it from a fresh clone (no Claude login needed)
 ```bash
 git clone https://github.com/Gnanasudharsan/info-7375-prompt-engineering-for-generative-ai.git
 cd info-7375-prompt-engineering-for-generative-ai/fall-2026/gnanasudharsan-a/final-project
-python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
-python -m pytest        # today: 74 tests, all failing (no implementation yet)
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python -m pytest
 ```
+Expected: `157 passed`.
+
+**Replay the recorded dev evaluation offline.** This re-runs the verifier on every recorded live reply:
+```bash
+mkdir -p /tmp/replays/dev
+for f in evals/dev-01-prompt-v1/runs/*/model_replies.jsonl; do cp "$f" /tmp/replays/dev/$(basename $(dirname "$f")).jsonl; done
+python -m decisiontrace eval questions/dev.jsonl --model replay-dir:/tmp/replays/dev --out /tmp/dev-replay
+```
+Expected: `passed: 12/12`. If `/tmp/dev-replay` already exists, delete it or pick another `--out`; eval never overwrites.
+
+**Replay the controlled failure.** This is a recorded answer altered on purpose to claim the migration is done:
+```bash
+python -m decisiontrace ask "What is the current status of the migration from PostgreSQL to DynamoDB?" --model replay:evidence/controlled_failure/tampered_d01.jsonl --run-id stranger-cf
+```
+Expected: `outcome: abstained`. The ledger shows `status_mismatch`, and no proposal is written.
+
+**Try the human gate.** `approve` needs a real terminal and waits for you to type:
+```bash
+python -m decisiontrace ask "What is the current status of the migration from PostgreSQL to DynamoDB?" --model replay:evals/dev-01-prompt-v1/runs/d01/model_replies.jsonl --run-id stranger-gate
+python -m decisiontrace apply runs/stranger-gate/proposal.json --register /tmp/stranger-register.jsonl --approvals /tmp/stranger-approvals.jsonl
+python -m decisiontrace approve runs/stranger-gate/proposal.json --approvals /tmp/stranger-approvals.jsonl --reviews /tmp/stranger-reviews.jsonl
+python -m decisiontrace apply runs/stranger-gate/proposal.json --register /tmp/stranger-register.jsonl --approvals /tmp/stranger-approvals.jsonl
+```
+Expected: the first `apply` gives `refused: no_decision`. After you type `approve`, the second `apply` gives `written: …`.
+
+## Live runs (need a Claude Code login)
+```bash
+python -m decisiontrace ask "Where does the label-printer switch stand?" --model claude --run-id my-live-1
+```
+Each step starts one fresh `claude -p` process with every tool disabled. Every reply is recorded to `runs/<id>/model_replies.jsonl`.
+
+## What ran, and what did not
+- **Ran:**
+  - 157 tests.
+  - Live baseline `live-001`: `budget_exhausted`, which led to the Contract 4 fixes.
+  - Live dev eval: **12/12**.
+  - Live held-out eval, run **once** at tag `freeze-v1`: **12/12**, with 3 answers on the last allowed step.
+  - Controlled failure, triggered on purpose and caught.
+  - One real approval to the register.
+  - Duplicate and stale-source refusals.
+  - Details in [evidence.md](packet/evidence.md).
+- **Did not run or measure:**
+  - Model run-to-run variation (one live run per question).
+  - Any real (non-synthetic) data.
+  - Whether each quote supports its claim. Code doesn't check this; the human at the gate does (F6).
 
 ## Packet
-Written so far: [01 brief](packet/brief.md) · [02 data boundary](packet/data-boundary.md) · [03 action-surface map](packet/action-surface-map.md) · [04 plan](packet/plan.md) · [05 gates](packet/gates.md) · [06 pre-mortem](packet/pre-mortem.md)
-Not written yet: 07 evidence · 08 artifact · 09 audit note · 10 transfer reflection
+[brief](packet/brief.md) · [data boundary](packet/data-boundary.md) · [action-surface map](packet/action-surface-map.md) · [plan](packet/plan.md) · [gates](packet/gates.md) · [pre-mortem](packet/pre-mortem.md) · [evidence](packet/evidence.md) · [artifact](packet/artifact.md) · audit note (not written yet) · transfer reflection (not written yet)
+
+Also: [FRICTIONAL.md](FRICTIONAL.md) (honest log) · [SOURCES.md](SOURCES.md) · STRANGER-RUN.md (not written yet)
