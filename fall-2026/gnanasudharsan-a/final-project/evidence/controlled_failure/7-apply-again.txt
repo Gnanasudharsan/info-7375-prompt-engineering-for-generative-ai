@@ -1,0 +1,1 @@
+refused: duplicate entry (this proposal is already in the register)

@@ -1,0 +1,4 @@
+model: RECORDED MODEL OUTPUT (claude-opus-5-5, recorded 2026-12-16T17:37:17.457749+00:00)
+outcome: verified
+ledger: runs/cf-2-recovered/ledger.jsonl
+proposal: runs/cf-2-recovered/proposal.json
