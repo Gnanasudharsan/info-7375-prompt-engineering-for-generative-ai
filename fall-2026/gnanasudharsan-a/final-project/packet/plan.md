@@ -64,3 +64,8 @@ Tests: `tests/test_contract4.py`. These are the first tuning changes. Each one i
 - **R4 (live-001 step 5):** a reply with exactly one valid JSON object inside prose is accepted. Two objects in one reply are ambiguous and count as invalid.
 - **R5, code side:** the model is told its budget (`budget` in the first message, `steps_left` after every tool call). The prompt side of R5 is mine to write.
 - **`eval`:** scores a question set. A question passes only if the outcome matches and, when `verified` is expected, the ticket and work status match too. One failing question never stops the rest. Output is never overwritten. **Gate G3 is now enforced in code:** a set whose hash matches the seal runs only with `--heldout`, in full, never partially.
+
+### Contract 5 (2026-12-16, after the audit review, before the fixes)
+Tests: `tests/test_contract5_audit.py`. These are fixes for two genuine audit findings (see [audit-note.md](audit-note.md)).
+- **R1, reproduced:** after approval, editing the answer in `proposal.json` (for example `work_status` → `done`) reached the register, because the fingerprint covered the display but not the answer that gets written. New rule: a proposal whose display no longer renders from its answer, or whose `proposal_id` no longer hashes its answer, is refused as `proposal_tampered` by both `check_apply` and `append_entry`.
+- **R11:** the model wrote the `question` field. Now `ask` builds the proposal with the question that was asked. A different model wording is kept as `model_question`, and `approve` shows it to the approver.
