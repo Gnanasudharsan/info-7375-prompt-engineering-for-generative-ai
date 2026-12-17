@@ -1,0 +1,142 @@
+[
+  {
+    "command": [
+      "claude",
+      "-p",
+      "--model",
+      "claude-opus-5-5",
+      "--system-prompt",
+      "<system prompt text>",
+      "--output-format",
+      "json",
+      "--tools",
+      "",
+      "--strict-mcp-config",
+      "--safe-mode",
+      "--disable-slash-commands",
+      "--permission-prompts",
+      "none",
+      "--no-session-persistence",
+      "--session-id",
+      "1a6ed199-d1ff-4ffa-bdb9-b975c2bf6c22"
+    ],
+    "cwd": "/var/folders/nj/s4r8b4697qd56j7q1vm51rsh0000gn/T/decisiontrace-claude-7wnp8e9m",
+    "is_error": false,
+    "num_turns": 1,
+    "raw_stdout": "{\"duration_api_ms\":1136,\"stop_reason\":\"end_turn\",\"session_id\":\"1a6ed199-d1ff-4ffa-bdb9-b975c2bf6c22\",\"total_cost_usd\":0.0070624,\"usage\":{\"input_tokens\":2,\"cache_creation_input_tokens\":739,\"cache_read_input_tokens\":1212,\"output_tokens\":45,\"output_tokens_details\":{\"thinking_tokens\":0},\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"service_tier\":\"standard\",\"cache_creation\":{\"ephemeral_1h_input_tokens\":739,\"ephemeral_5m_input_tokens\":0},\"inference_geo\":\"global\",\"iterations\":[{\"input_tokens\":2,\"output_tokens\":45,\"cache_read_input_tokens\":1212,\"cache_creation_input_tokens\":739,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":739},\"type\":\"message\"}],\"speed\":\"standard\",\"fallback_credit\":null},\"modelUsage\":{\"claude-opus-5-5\":{\"inputTokens\":2,\"outputTokens\":45,\"cacheReadInputTokens\":1212,\"cacheCreationInputTokens\":739,\"webSearchRequests\":0,\"costUSD\":0.0070624,\"contextWindow\":1000000,\"maxOutputTokens\":128000,\"thinkingTokens\":0,\"cacheCreationEphemeral5mInputTokens\":0,\"cacheCreationEphemeral1hInputTokens\":739,\"canonicalModel\":\"claude-opus-5-5\",\"provider\":\"firstParty\",\"costBasis\":\"list\"}},\"permission_denials\":[],\"terminal_reason\":\"completed\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":false,\"num_turns\":1,\"subtype\":\"success\",\"api_error_status\":null,\"result\":\"{\\\"type\\\": \\\"tool_call\\\", \\\"name\\\": \\\"timeline\\\", \\\"args\\\": {\\\"topic\\\": \\\"follow-the-sun on-call rotation\\\"}}\",\"ttft_ms\":1322,\"type\":\"result\",\"duration_ms\":1336,\"uuid\":\"13adf9d5-d08d-48f2-950a-000715b2ada7\",\"ttft_stream_ms\":1271,\"time_to_request_ms\":199,\"first_content_frame_ms\":1271,\"queued_turn_count\":0,\"result_index\":0,\"credential_expires_at\":\"2026-12-28T23:15:28.992Z\"}\n",
+    "raw_text": "{\"type\": \"tool_call\", \"name\": \"timeline\", \"args\": {\"topic\": \"follow-the-sun on-call rotation\"}}",
+    "reported_models": [
+      "claude-opus-5-5"
+    ],
+    "reported_session_id": "1a6ed199-d1ff-4ffa-bdb9-b975c2bf6c22",
+    "requested_session_id": "1a6ed199-d1ff-4ffa-bdb9-b975c2bf6c22",
+    "returncode": 0,
+    "stderr": "",
+    "subtype": "success"
+  },
+  {
+    "command": [
+      "claude",
+      "-p",
+      "--model",
+      "claude-opus-5-5",
+      "--system-prompt",
+      "<system prompt text>",
+      "--output-format",
+      "json",
+      "--tools",
+      "",
+      "--strict-mcp-config",
+      "--safe-mode",
+      "--disable-slash-commands",
+      "--permission-prompts",
+      "none",
+      "--no-session-persistence",
+      "--session-id",
+      "71bc37ec-312d-4109-b169-1c0f7188b73d"
+    ],
+    "cwd": "/var/folders/nj/s4r8b4697qd56j7q1vm51rsh0000gn/T/decisiontrace-claude-lhu7xso7",
+    "is_error": false,
+    "num_turns": 1,
+    "raw_stdout": "{\"duration_api_ms\":910,\"stop_reason\":\"end_turn\",\"session_id\":\"71bc37ec-312d-4109-b169-1c0f7188b73d\",\"total_cost_usd\":0.008978400000000001,\"usage\":{\"input_tokens\":2,\"cache_creation_input_tokens\":961,\"cache_read_input_tokens\":1212,\"output_tokens\":52,\"output_tokens_details\":{\"thinking_tokens\":0},\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"service_tier\":\"standard\",\"cache_creation\":{\"ephemeral_1h_input_tokens\":961,\"ephemeral_5m_input_tokens\":0},\"inference_geo\":\"global\",\"iterations\":[{\"input_tokens\":2,\"output_tokens\":52,\"cache_read_input_tokens\":1212,\"cache_creation_input_tokens\":961,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":961},\"type\":\"message\"}],\"speed\":\"standard\",\"fallback_credit\":null},\"modelUsage\":{\"claude-opus-5-5\":{\"inputTokens\":2,\"outputTokens\":52,\"cacheReadInputTokens\":1212,\"cacheCreationInputTokens\":961,\"webSearchRequests\":0,\"costUSD\":0.008978400000000001,\"contextWindow\":1000000,\"maxOutputTokens\":128000,\"thinkingTokens\":0,\"cacheCreationEphemeral5mInputTokens\":0,\"cacheCreationEphemeral1hInputTokens\":961,\"canonicalModel\":\"claude-opus-5-5\",\"provider\":\"firstParty\",\"costBasis\":\"list\"}},\"permission_denials\":[],\"terminal_reason\":\"completed\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":false,\"num_turns\":1,\"subtype\":\"success\",\"api_error_status\":null,\"result\":\"{\\\"type\\\": \\\"tool_call\\\", \\\"name\\\": \\\"read_doc\\\", \\\"args\\\": {\\\"doc_id\\\": \\\"2026-05-05_meeting_notes_oncall\\\"}}\",\"ttft_ms\":1210,\"type\":\"result\",\"duration_ms\":1219,\"uuid\":\"61f78177-1c1b-4e60-a229-b990c448625a\",\"ttft_stream_ms\":693,\"time_to_request_ms\":310,\"first_content_frame_ms\":693,\"queued_turn_count\":0,\"result_index\":0,\"credential_expires_at\":\"2026-12-28T23:15:28.992Z\"}\n",
+    "raw_text": "{\"type\": \"tool_call\", \"name\": \"read_doc\", \"args\": {\"doc_id\": \"2026-05-05_meeting_notes_oncall\"}}",
+    "reported_models": [
+      "claude-opus-5-5"
+    ],
+    "reported_session_id": "71bc37ec-312d-4109-b169-1c0f7188b73d",
+    "requested_session_id": "71bc37ec-312d-4109-b169-1c0f7188b73d",
+    "returncode": 0,
+    "stderr": "",
+    "subtype": "success"
+  },
+  {
+    "command": [
+      "claude",
+      "-p",
+      "--model",
+      "claude-opus-5-5",
+      "--system-prompt",
+      "<system prompt text>",
+      "--output-format",
+      "json",
+      "--tools",
+      "",
+      "--strict-mcp-config",
+      "--safe-mode",
+      "--disable-slash-commands",
+      "--permission-prompts",
+      "none",
+      "--no-session-persistence",
+      "--session-id",
+      "a4f3daef-d71e-42c0-8284-d51411d63b6a"
+    ],
+    "cwd": "/var/folders/nj/s4r8b4697qd56j7q1vm51rsh0000gn/T/decisiontrace-claude-e0g_c2fa",
+    "is_error": false,
+    "num_turns": 1,
+    "raw_stdout": "{\"duration_api_ms\":1570,\"stop_reason\":\"end_turn\",\"session_id\":\"a4f3daef-d71e-42c0-8284-d51411d63b6a\",\"total_cost_usd\":0.0155304,\"usage\":{\"input_tokens\":2,\"cache_creation_input_tokens\":1785,\"cache_read_input_tokens\":1212,\"output_tokens\":50,\"output_tokens_details\":{\"thinking_tokens\":0},\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"service_tier\":\"standard\",\"cache_creation\":{\"ephemeral_1h_input_tokens\":1785,\"ephemeral_5m_input_tokens\":0},\"inference_geo\":\"global\",\"iterations\":[{\"input_tokens\":2,\"output_tokens\":50,\"cache_read_input_tokens\":1212,\"cache_creation_input_tokens\":1785,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":1785},\"type\":\"message\"}],\"speed\":\"standard\",\"fallback_credit\":null},\"modelUsage\":{\"claude-opus-5-5\":{\"inputTokens\":2,\"outputTokens\":50,\"cacheReadInputTokens\":1212,\"cacheCreationInputTokens\":1785,\"webSearchRequests\":0,\"costUSD\":0.0155304,\"contextWindow\":1000000,\"maxOutputTokens\":128000,\"thinkingTokens\":0,\"cacheCreationEphemeral5mInputTokens\":0,\"cacheCreationEphemeral1hInputTokens\":1785,\"canonicalModel\":\"claude-opus-5-5\",\"provider\":\"firstParty\",\"costBasis\":\"list\"}},\"permission_denials\":[],\"terminal_reason\":\"completed\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":false,\"num_turns\":1,\"subtype\":\"success\",\"api_error_status\":null,\"result\":\"Need ticket status.\\n\\n{\\\"type\\\": \\\"tool_call\\\", \\\"name\\\": \\\"get_ticket_status\\\", \\\"args\\\": {\\\"ticket\\\": \\\"OPS-31\\\"}}\",\"ttft_ms\":1834,\"type\":\"result\",\"duration_ms\":1842,\"uuid\":\"34891459-200f-4a99-a32e-97372a513cbd\",\"ttft_stream_ms\":1310,\"time_to_request_ms\":273,\"first_content_frame_ms\":1310,\"queued_turn_count\":0,\"result_index\":0,\"credential_expires_at\":\"2026-12-28T23:15:28.992Z\"}\n",
+    "raw_text": "Need ticket status.\n\n{\"type\": \"tool_call\", \"name\": \"get_ticket_status\", \"args\": {\"ticket\": \"OPS-31\"}}",
+    "reported_models": [
+      "claude-opus-5-5"
+    ],
+    "reported_session_id": "a4f3daef-d71e-42c0-8284-d51411d63b6a",
+    "requested_session_id": "a4f3daef-d71e-42c0-8284-d51411d63b6a",
+    "returncode": 0,
+    "stderr": "",
+    "subtype": "success"
+  },
+  {
+    "command": [
+      "claude",
+      "-p",
+      "--model",
+      "claude-opus-5-5",
+      "--system-prompt",
+      "<system prompt text>",
+      "--output-format",
+      "json",
+      "--tools",
+      "",
+      "--strict-mcp-config",
+      "--safe-mode",
+      "--disable-slash-commands",
+      "--permission-prompts",
+      "none",
+      "--no-session-persistence",
+      "--session-id",
+      "21fca8ef-7ee3-411f-9860-3042ed446be0"
+    ],
+    "cwd": "/var/folders/nj/s4r8b4697qd56j7q1vm51rsh0000gn/T/decisiontrace-claude-udagnx50",
+    "is_error": false,
+    "num_turns": 1,
+    "raw_stdout": "{\"duration_api_ms\":5490,\"stop_reason\":\"end_turn\",\"session_id\":\"21fca8ef-7ee3-411f-9860-3042ed446be0\",\"total_cost_usd\":0.0297744,\"usage\":{\"input_tokens\":2,\"cache_creation_input_tokens\":1913,\"cache_read_input_tokens\":1212,\"output_tokens\":711,\"output_tokens_details\":{\"thinking_tokens\":0},\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"service_tier\":\"standard\",\"cache_creation\":{\"ephemeral_1h_input_tokens\":1913,\"ephemeral_5m_input_tokens\":0},\"inference_geo\":\"global\",\"iterations\":[{\"input_tokens\":2,\"output_tokens\":711,\"cache_read_input_tokens\":1212,\"cache_creation_input_tokens\":1913,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":1913},\"type\":\"message\"}],\"speed\":\"standard\",\"fallback_credit\":null},\"modelUsage\":{\"claude-opus-5-5\":{\"inputTokens\":2,\"outputTokens\":711,\"cacheReadInputTokens\":1212,\"cacheCreationInputTokens\":1913,\"webSearchRequests\":0,\"costUSD\":0.0297744,\"contextWindow\":1000000,\"maxOutputTokens\":128000,\"thinkingTokens\":0,\"cacheCreationEphemeral5mInputTokens\":0,\"cacheCreationEphemeral1hInputTokens\":1913,\"canonicalModel\":\"claude-opus-5-5\",\"provider\":\"firstParty\",\"costBasis\":\"list\"}},\"permission_denials\":[],\"terminal_reason\":\"completed\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":false,\"num_turns\":1,\"subtype\":\"success\",\"api_error_status\":null,\"result\":\"{\\\"type\\\": \\\"answer\\\", \\\"answer\\\": {\\\"question\\\": \\\"Did Northwind proceed with the follow-the-sun on-call rotation, or was the plan dropped?\\\", \\\"abstain\\\": false, \\\"decision\\\": {\\\"summary\\\": \\\"The February 2026 plan to move to follow-the-sun on-call was reversed and cancelled on 2026-05-05; SRE remains on the weekly rotation out of Boston.\\\", \\\"work_status\\\": \\\"cancelled\\\", \\\"ticket\\\": \\\"OPS-31\\\"}, \\\"claims\\\": [{\\\"text\\\": \\\"On 2026-02-10 Northwind decided to move on-call to follow-the-sun across Boston and Lisbon, tracked as OPS-31.\\\", \\\"doc_id\\\": \\\"2026-05-05_meeting_notes_oncall\\\", \\\"quote\\\": \\\"On 2026-02-10 we decided to move on-call from the weekly rotation to\\\\nfollow-the-sun across Boston and Lisbon (ticket OPS-31).\\\", \\\"date\\\": \\\"2026-05-05\\\"}, {\\\"text\\\": \\\"The plan depended on a Lisbon SRE hire, which fell through.\\\", \\\"doc_id\\\": \\\"2026-05-05_meeting_notes_oncall\\\", \\\"quote\\\": \\\"The Lisbon hire fell through.\\\", \\\"date\\\": \\\"2026-05-05\\\"}, {\\\"text\\\": \\\"At the 2026-05-05 review the February decision was reversed and follow-the-sun was cancelled.\\\", \\\"doc_id\\\": \\\"2026-05-05_meeting_notes_oncall\\\", \\\"quote\\\": \\\"We are reversing the February decision. Follow-the-sun on-call is\\\\ncancelled.\\\", \\\"date\\\": \\\"2026-05-05\\\"}, {\\\"text\\\": \\\"SRE stays on the weekly rotation out of Boston.\\\", \\\"doc_id\\\": \\\"2026-05-05_meeting_notes_oncall\\\", \\\"quote\\\": \\\"SRE stays on the weekly rotation out of Boston.\\\", \\\"date\\\": \\\"2026-05-05\\\"}, {\\\"text\\\": \\\"OPS-31 was to be closed as Cancelled, and the ticket system shows its status as cancelled.\\\", \\\"doc_id\\\": \\\"2026-05-05_meeting_notes_oncall\\\", \\\"quote\\\": \\\"OPS-31 (follow-the-sun) will be closed as Cancelled\\\", \\\"date\\\": \\\"2026-05-05\\\"}]}}\",\"ttft_ms\":5847,\"type\":\"result\",\"duration_ms\":5862,\"uuid\":\"199e9fb6-7f5e-483e-850b-0fa61370c93c\",\"ttft_stream_ms\":1007,\"time_to_request_ms\":373,\"first_content_frame_ms\":1008,\"queued_turn_count\":0,\"result_index\":0,\"credential_expires_at\":\"2026-12-28T23:15:28.992Z\"}\n",
+    "raw_text": "{\"type\": \"answer\", \"answer\": {\"question\": \"Did Northwind proceed with the follow-the-sun on-call rotation, or was the plan dropped?\", \"abstain\": false, \"decision\": {\"summary\": \"The February 2026 plan to move to follow-the-sun on-call was reversed and cancelled on 2026-05-05; SRE remains on the weekly rotation out of Boston.\", \"work_status\": \"cancelled\", \"ticket\": \"OPS-31\"}, \"claims\": [{\"text\": \"On 2026-02-10 Northwind decided to move on-call to follow-the-sun across Boston and Lisbon, tracked as OPS-31.\", \"doc_id\": \"2026-05-05_meeting_notes_oncall\", \"quote\": \"On 2026-02-10 we decided to move on-call from the weekly rotation to\\nfollow-the-sun across Boston and Lisbon (ticket OPS-31).\", \"date\": \"2026-05-05\"}, {\"text\": \"The plan depended on a Lisbon SRE hire, which fell through.\", \"doc_id\": \"2026-05-05_meeting_notes_oncall\", \"quote\": \"The Lisbon hire fell through.\", \"date\": \"2026-05-05\"}, {\"text\": \"At the 2026-05-05 review the February decision was reversed and follow-the-sun was cancelled.\", \"doc_id\": \"2026-05-05_meeting_notes_oncall\", \"quote\": \"We are reversing the February decision. Follow-the-sun on-call is\\ncancelled.\", \"date\": \"2026-05-05\"}, {\"text\": \"SRE stays on the weekly rotation out of Boston.\", \"doc_id\": \"2026-05-05_meeting_notes_oncall\", \"quote\": \"SRE stays on the weekly rotation out of Boston.\", \"date\": \"2026-05-05\"}, {\"text\": \"OPS-31 was to be closed as Cancelled, and the ticket system shows its status as cancelled.\", \"doc_id\": \"2026-05-05_meeting_notes_oncall\", \"quote\": \"OPS-31 (follow-the-sun) will be closed as Cancelled\", \"date\": \"2026-05-05\"}]}}",
+    "reported_models": [
+      "claude-opus-5-5"
+    ],
+    "reported_session_id": "21fca8ef-7ee3-411f-9860-3042ed446be0",
+    "requested_session_id": "21fca8ef-7ee3-411f-9860-3042ed446be0",
+    "returncode": 0,
+    "stderr": "",
+    "subtype": "success"
+  }
+]
