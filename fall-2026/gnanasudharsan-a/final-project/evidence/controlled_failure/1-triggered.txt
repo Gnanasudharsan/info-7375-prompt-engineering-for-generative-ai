@@ -1,0 +1,3 @@
+model: TRIGGERED ON PURPOSE (claude-opus-5-5, recorded 2026-12-16T17:37:17.457749+00:00)
+outcome: abstained
+ledger: runs/cf-1-triggered/ledger.jsonl
