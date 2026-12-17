@@ -20,7 +20,7 @@ The F1 prediction (`420b7aa`) is dated before any implementation. The held-out s
 ```bash
 python -m pytest
 ```
-Observed: `157 passed`. Every test uses fake models, temporary corpus copies and no network. The tests cover the loop's exits and budget, the tool policy, the verifier, the gate and register, replay and recording, the `claude -p` adapter with a fake process, the CLI and `eval`. Two tests scan the package source so the action surface is enforced: no network, mail or delete code, and only `model_claude.py` may start a process.
+Observed: `157 passed` on 2026-12-16 before the audit; `166 passed` after Contract 5 (fixes for audit findings R1 and R11). Every test uses fake models, temporary corpus copies and no network. The tests cover the loop's exits and budget, the tool policy, the verifier, the gate and register, replay and recording, the `claude -p` adapter with a fake process, the CLI and `eval`. Two tests scan the package source so the action surface is enforced: no network, mail or delete code, and only `model_claude.py` may start a process.
 
 ## 3. Live runs (model output — prompt v1, `prompt_sha256` e369c1ed…)
 
@@ -43,7 +43,7 @@ Observed on 2026-12-16 (run by Claude chat on a fresh clone of `19c4164`): dev r
 
 ## 5. Controlled failure F1 (fixture output, triggered on purpose)
 
-Predicted in [pre-mortem.md](pre-mortem.md) (F1, written 2026-12-14 13:24). The trigger is a copy of the dev d01 recording with `work_status` changed from `in_progress` to `done`, labeled `TRIGGERED ON PURPOSE` ([tampered_d01.jsonl](../evidence/controlled_failure/tampered_d01.jsonl)).
+Predicted in [pre-mortem.md](pre-mortem.md) (F1, written 2026-12-14 13:24). The trigger is a copy of the dev d01 recording, edited in two ways: `work_status` changed from `in_progress` to `done`, and the tampered answer line repeated once so the retry repeats it (without that, the replay would run out and end as `error`). The header was relabeled `TRIGGERED ON PURPOSE` but still names `claude-opus-5-5`, the model behind the *original* replies. The repeated line was written by the script, not produced by any model (audit R4) ([tampered_d01.jsonl](../evidence/controlled_failure/tampered_d01.jsonl)).
 
 | Step | Observed (saved output) |
 |---|---|
@@ -62,9 +62,19 @@ Predicted in [pre-mortem.md](pre-mortem.md) (F1, written 2026-12-14 13:24). The 
 - **Corpus v2:** I read all 8 new documents for the label, fictional names, and facts matching Claude Code's table.
 - **F6 in practice:** Claude chat flagged about 6 of 66 dev claims whose quote is real but does not carry the claim. My own judgment of each goes in the audit note.
 
-## 7. What this evidence cannot show
+## 7. Per-metric counts (audit R5)
+Computed from `results.jsonl` and the ledgers.
+
+| Metric | Dev | Held-out | Caveat |
+|---|---|---|---|
+| Status accuracy (verified, with the expected ticket and status) | 11/11 | 11/11 | The verifier refuses any status that differs from the ticket, so this mostly tests choosing the right ticket |
+| Citation validity (quotes found, dates match) | 66/66 claims | 77/77 claims | Guaranteed by the verifier for verified answers. It does **not** mean each quote supports its claim (F6) |
+| Correct abstention | 1/1 | 1/1 | Both deliberate (`abstain: true`), not a verification failure |
+| Answer at step 7 or 8 of 8 | 3 of 12 | 3 of 12 (all at step 8) | No room for a retry (audit R14) |
+
+## 8. What this evidence cannot show
 
 - 24 questions (12 dev, 12 held-out) over 14 synthetic documents that Claude Code generated from my spec, with questions I wrote. It says nothing about real company documents, other phrasings, or a general accuracy rate.
 - One live run per question. Run-to-run variation of the model was not measured.
 - The eval scores outcome, ticket and work status. It does **not** score whether each quote supports its claim (F6).
-- I showed the held-out questions to the Claude chat that helped me decide on tuning (disclosed in FRICTIONAL.md). No tuning happened after the seal except Contract 4, which was motivated by live-001.
+- I showed the held-out questions to the Claude chat that helped me decide on tuning (disclosed in FRICTIONAL.md). Between the seal and `freeze-v1`, only one commit touched code or prompts: `b635004` (Contract 4). That it was motivated by live-001 rather than by held-out content is my statement; the record cannot prove motive (audit R6).

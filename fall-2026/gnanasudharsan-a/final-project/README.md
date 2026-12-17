@@ -27,7 +27,7 @@ source .venv/bin/activate
 pip install -r requirements.txt
 python -m pytest
 ```
-Expected: `157 passed`.
+Expected: `166 passed`.
 
 **Replay the recorded dev evaluation offline.** This re-runs the verifier on every recorded live reply:
 ```bash
@@ -60,10 +60,11 @@ Each step starts one fresh `claude -p` process with every tool disabled. Every r
 
 ## What ran, and what did not
 - **Ran:**
-  - 157 tests.
+  - 166 tests (157 before the audit, plus the Contract 5 fixes).
   - Live baseline `live-001`: `budget_exhausted`, which led to the Contract 4 fixes.
   - Live dev eval: **12/12**.
-  - Live held-out eval, run **once** at tag `freeze-v1`: **12/12**, with 3 answers on the last allowed step.
+  - Live held-out eval, run **once** at tag `freeze-v1`: **12/12**, with 3 answers on the last allowed step. Caveat: I showed the held-out questions to the Claude chat helping me (evidence.md §8).
+  - A read-only `claude -p` review: 20 findings. R1, a real gap in the gate, was reproduced and fixed, tests first ([audit-note.md](packet/audit-note.md)).
   - Controlled failure, triggered on purpose and caught.
   - One real approval to the register.
   - Duplicate and stale-source refusals.
@@ -74,6 +75,6 @@ Each step starts one fresh `claude -p` process with every tool disabled. Every r
   - Whether each quote supports its claim. Code doesn't check this; the human at the gate does (F6).
 
 ## Packet
-[brief](packet/brief.md) · [data boundary](packet/data-boundary.md) · [action-surface map](packet/action-surface-map.md) · [plan](packet/plan.md) · [gates](packet/gates.md) · [pre-mortem](packet/pre-mortem.md) · [evidence](packet/evidence.md) · [artifact](packet/artifact.md) · audit note (not written yet) · transfer reflection (not written yet)
+[brief](packet/brief.md) · [data boundary](packet/data-boundary.md) · [action-surface map](packet/action-surface-map.md) · [plan](packet/plan.md) · [gates](packet/gates.md) · [pre-mortem](packet/pre-mortem.md) · [evidence](packet/evidence.md) · [artifact](packet/artifact.md) · [audit note](packet/audit-note.md) · transfer reflection (not written yet)
 
 Also: [FRICTIONAL.md](FRICTIONAL.md) (honest log) · [SOURCES.md](SOURCES.md) · STRANGER-RUN.md (not written yet)

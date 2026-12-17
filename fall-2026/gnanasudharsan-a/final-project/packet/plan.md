@@ -12,7 +12,7 @@
 | S2 | policy checks the tool call | ledger `result.allowed` / `reason` | denied → recorded, not executed; the model sees the denial |
 | S3 | tool runs (read-only) | ledger `result` | `CorpusError` → recorded as the observation |
 | S4 | answer → `verify_answer` | ledger `result.failures` | fail → one retry naming the failing checks (`max_retries` = 1) → `abstained` |
-| S5 | `verified` → `make_proposal` | `proposals/<id>.json` | — |
+| S5 | `verified` → `make_proposal` | `runs/<id>/proposal.json` | — |
 | S6 | I run `approve` and see `display` | `approvals.jsonl` line with the fingerprint of what I saw | refuse / defer → nothing is written |
 | S7 | `apply` → `check_apply` → `append_entry` | `register.jsonl` line, or the gate's reasons | any reason → `GateRefused`; duplicate → `DuplicateEntry` |
 
@@ -55,6 +55,7 @@ Tests: `tests/test_contract3_live.py`. The system prompt lives in `prompts/syste
 ## Evaluation plan
 - **Dev / held-out split before any tuning.** Write 24 questions, split 12 dev / 12 held-out, and commit `sha256(questions/heldout.jsonl)` before the first prompt change. The held-out set runs **once**, after the system is frozen.
 - **At least 5 deliberate failure cases, in both sets**, written by me: overstated status, wrong date, superseded decision, unanswerable question, planted instruction, true quote that doesn't support the claim, stale approval.
+  *As built (audit R13): the question sets test overstated status, wrong date, superseded, unanswerable, planted instruction and distractor. Stale approval was tested by demo ([8-stale-source.txt](../evidence/controlled_failure/8-stale-source.txt)). A true quote that doesn't support its claim (F6) is not tested by any question; only the human gate checks it.*
 - **Metrics, as counts:** status accuracy, citation validity (the verifier's checks), correct abstention, gate refusal on stale or edited approvals.
 - **What the sample can't show:** 12 held-out questions over documents I specified can't support claims about real company data, other phrasings, or how often it's right in general.
 
@@ -63,7 +64,7 @@ Tests: `tests/test_contract4.py`. These are the first tuning changes. Each one i
 - **R3 (live-001 steps 1–2):** `search_docs` and `timeline` match words, not the exact phrase. `search_docs` ranks documents by how many distinct query words they contain. `timeline` needs every word.
 - **R4 (live-001 step 5):** a reply with exactly one valid JSON object inside prose is accepted. Two objects in one reply are ambiguous and count as invalid.
 - **R5, code side:** the model is told its budget (`budget` in the first message, `steps_left` after every tool call). The prompt side of R5 is mine to write.
-- **`eval`:** scores a question set. A question passes only if the outcome matches and, when `verified` is expected, the ticket and work status match too. One failing question never stops the rest. Output is never overwritten. **Gate G3 is now enforced in code:** a set whose hash matches the seal runs only with `--heldout`, in full, never partially.
+- **`eval`:** scores a question set. A question passes only if the outcome matches and, when `verified` is expected, the ticket and work status match too. One failing question never stops the rest. Output is never overwritten. **Gate G3 is partly enforced in code (audit R7):** a set whose hash matches the seal runs only with `--heldout`, in full, never partially.
 
 ### Contract 5 (2026-12-16, after the audit review, before the fixes)
 Tests: `tests/test_contract5_audit.py`. These are fixes for two genuine audit findings (see [audit-note.md](audit-note.md)).

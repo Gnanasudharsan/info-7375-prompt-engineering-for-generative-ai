@@ -20,7 +20,7 @@
 The exact commands are in the [README](../README.md): fresh clone, tests, an offline replay of the recorded evals (no Claude login needed), and live runs (need a Claude Code login).
 
 ## State
-- **State it keeps:** `runs/<id>/ledger.jsonl` (every step), `proposal.json`, `approvals.jsonl`, `reviews.jsonl`, `register.jsonl` (append-only).
+- **State it keeps:** `runs/<id>/ledger.jsonl` (every step), `proposal.json`, `approvals.jsonl`, `reviews.jsonl`, `register.jsonl` (the code only appends; the file is not protected from other local processes).
 - **What it can write:** its own run files, and the register, only after an allowing gate.
 - **What it can send:** question plus document excerpts to Anthropic through `claude -p`.
 - **What it never does:** send, post, delete, or touch the network otherwise.

@@ -14,7 +14,7 @@ Given a question, an agent loop investigates a fixed corpus with read-only tools
 ## Owner, affected people, authority
 - **Builder, owner and only approver:** me (Gnanasudharsan Ashokumar).
 - **The "team" is fictional:** Northwind Logistics. Every person in the corpus is invented. **No real stakeholder exists, so no consent was obtained or needed.** I'm not claiming any.
-- **Who would be affected in a real deployment:** the people named in the documents (a register entry says who approved what), and anyone who later relies on the register. That is why the register is append-only and gets corrected with a retraction entry, never by deletion.
+- **Who would be affected in a real deployment:** the people named in the documents (a register entry says who approved what), and anyone who later relies on the register. That is why the register is meant to be append-only: the code only appends and refuses duplicates, but the file itself can be edited by any local process, and correction by a retraction entry is planned, not built (audit R15).
 
 ## Success, as an observable state
 For one run:

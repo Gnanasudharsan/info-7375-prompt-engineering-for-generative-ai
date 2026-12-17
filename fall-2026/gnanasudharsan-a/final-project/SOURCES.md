@@ -9,7 +9,7 @@
 ## What I wrote
 - My gate decisions (2026-12-14): accepted the proposed approver, expiry, review minimum and 12/12 question split; Update 1 status.
 - The F1 prediction in `packet/pre-mortem.md`, in my own words.
-- To come: the questions and failure cases, every approval, every audit judgment.
+- The 24 questions (Dec 16), every approval, and the audit verdicts in packet/audit-note.md.
 
 ## Reused from my own earlier work
 - Ideas from JS5 (`../js5-gate-register-run/`): the fingerprint-bound approval, the STOP file, the controlled-failure write-up, the claim graph and link checker (to be ported). The JS5 AUDIT findings A1, A2 and A6 shaped [action-surface-map.md](packet/action-surface-map.md).
