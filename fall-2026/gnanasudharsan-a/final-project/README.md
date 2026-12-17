@@ -75,6 +75,6 @@ Each step starts one fresh `claude -p` process with every tool disabled. Every r
   - Whether each quote supports its claim. Code doesn't check this; the human at the gate does (F6).
 
 ## Packet
-[brief](packet/brief.md) · [data boundary](packet/data-boundary.md) · [action-surface map](packet/action-surface-map.md) · [plan](packet/plan.md) · [gates](packet/gates.md) · [pre-mortem](packet/pre-mortem.md) · [evidence](packet/evidence.md) · [artifact](packet/artifact.md) · [audit note](packet/audit-note.md) · transfer reflection (not written yet)
+[brief](packet/brief.md) · [data boundary](packet/data-boundary.md) · [action-surface map](packet/action-surface-map.md) · [plan](packet/plan.md) · [gates](packet/gates.md) · [pre-mortem](packet/pre-mortem.md) · [evidence](packet/evidence.md) · [artifact](packet/artifact.md) · [audit note](packet/audit-note.md) · [transfer reflection](packet/transfer-reflection.md)
 
-Also: [FRICTIONAL.md](FRICTIONAL.md) (honest log) · [SOURCES.md](SOURCES.md) · STRANGER-RUN.md (not written yet)
+Also: [FRICTIONAL.md](FRICTIONAL.md) (honest log) · [SOURCES.md](SOURCES.md) · [STRANGER-RUN.md](STRANGER-RUN.md) (a clean-clone self-test; no independent stranger yet)
