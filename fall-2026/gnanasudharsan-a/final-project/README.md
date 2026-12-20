@@ -6,6 +6,10 @@ DecisionTrace answers *"why did we decide X, and where does it stand now?"* over
 
 **Not for:** real company data, judging people, or making decisions. It records decisions people already made, after a person checks the record. See [brief.md](packet/brief.md).
 
+## Changed since October
+
+My October pitch was a question-answering tool with retrieve → answer → verify → retry. DecisionTrace is now an agent with a tool permission policy, a step budget, persistent state, a STOP switch, and a human gate guarding the one write the system can make. I did not submit Update 1; the project grows directly from the October pitch. Details: [brief.md, "What changed since October"](packet/brief.md#what-changed-since-october).
+
 ## Demo
 
 - Video (5 min or less, my own narration): https://youtu.be/R1--aPV2IUY (Unlisted)

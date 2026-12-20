@@ -13,7 +13,7 @@
 | 2026-12-16 | Claude Code | implemented Contracts 4 and 5 (`b635004`, `00b4b8f`) | re-ran the checks; read the Contract 5 diff |
 | 2026-12-16 | Claude (chat) | drafted evidence.md, artifact.md, the README rewrite, the reviewer instructions, the audit note (verdicts and Gap Account), STRANGER-RUN.md and this reflection; checked the audit findings against the code and reproduced R1 | I read them; the verdicts, decision and sign-off are mine |
 | 2026-12-14 to 16 | `claude -p` (claude-opus-5-5) | answered the questions in live-001, dev-01 and heldout-01; reviewed the bundle (`evidence/audit/`) | outputs saved unedited, with their dates |
-| 2026-12-20 | Claude (chat) | drafted the demo narration script; edited the demo video (cut, zoom, held frames, two title cards, loudness leveling); drafted the README Demo section, the brief.md link fix, the link-check script and today's FRICTIONAL entries | I recorded the footage and my own narration, checked the script against FRICTIONAL, watched the full video and checked both cards, and read every line before committing |
+| 2026-12-20 | Claude (chat) | drafted the demo narration script; edited the demo video (cut, zoom, held frames, two title cards, loudness leveling); drafted the README Demo and "Changed since October" sections, the brief.md link fix, the link-check script and today's FRICTIONAL entries | I recorded the footage and my own narration, checked the script against FRICTIONAL, watched the full video and checked both cards, and read every line before committing |
 
 ## What I wrote
 - My gate decisions (2026-12-14): accepted the proposed approver, expiry, review minimum and 12/12 question split; Update 1 status.
