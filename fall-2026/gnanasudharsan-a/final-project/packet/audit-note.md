@@ -26,7 +26,7 @@
 | R7 | G3 is only partly enforced in code | Genuine | Reworded in gates.md and plan.md: "run once" rests on git history |
 | R8 | `apply --corpus` is chosen by the caller; docs misstate the config hash | Genuine | Docs corrected; the corpus choice is in the Gap Account |
 | R9 | Claude wrote the tests and Claude Code implemented them; no record of my line-by-line test review | Genuine | The record shows no line-by-line review of the contract tests before I accepted the first implementation, and R1 is the kind of gap such a review should have caught. |
-| R10 | Reproduction claims rest on an AI chat's report | Genuine | To be settled by the stranger run or my own fresh-clone transcript |
+| R10 | Reproduction claims rest on an AI chat's report | Genuine | Partly settled: my clean-clone self-test (2026-12-16) and Rithika Sankar Rajeswari's run on her own Mac (2026-12-20) both reproduced every expected result, with transcripts in `evidence/`. Hers used a script built from the README's commands, not the README itself. |
 | R11 | The model writes the `question` field | **Genuine. Fixed.** | Contract 5: the proposal uses the asked question; a different model wording is kept as `model_question` and shown at approval. All 28 recorded answers had echoed the question exactly. |
 | R12 | Behaviour claims about d06, d07, d09 and d10 aren't scored | Genuine | Relabeled in FRICTIONAL.md as unscored observations read by Claude chat |
 | R13 | Narrow question set; F6 and stale approval not in the questions | Genuine | Held-out: 8 of 12 on TRK-140. plan.md now says which cases were tested by question, by demo, or not at all |

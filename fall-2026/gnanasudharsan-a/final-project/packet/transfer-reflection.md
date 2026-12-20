@@ -63,7 +63,7 @@
 ### Sign-off
 **Checked, and how:**
 - 166 tests pass: I ran them on a clean clone ([self-test transcript](../evidence/selftest/transcript-2026-12-16.txt), commit `986dafe`).
-- The README works from a clean clone: same transcript ([STRANGER-RUN.md](../STRANGER-RUN.md)).
+- The README's commands work from a clean clone, and on a second Mac with a different Python: my transcript, and Rithika Sankar Rajeswari's run on 2026-12-20 ([STRANGER-RUN.md](../STRANGER-RUN.md)).
 - Held-out ran once, at `freeze-v1`, against a matching seal: `evals/heldout-01/summary.json`, `questions/HELDOUT.sha256`, `git log`.
 - The controlled failure was caught by an independent check: `evidence/controlled_failure/` files 1–3.
 - The approved register entry: I opened the 3 cited documents and judged all 8 claims ([audit-note.md](audit-note.md) §4).
@@ -73,7 +73,7 @@
 - A line-by-line review of the contract tests: no record shows one (R9).
 - That I ran pytest myself before the dev eval: no transcript (R20).
 - Run-to-run variance: one live run per question.
-- An independent stranger on a clean machine.
+- A stranger following the README on their own. Rithika ran a script built from the README's commands on her Mac ([STRANGER-RUN.md](../STRANGER-RUN.md)), which shows the commands run on another machine, not that the README explains itself.
 - A live run on another machine or another Claude login.
 - Whether each quote supports its claim for the 143 eval claims. I judged only the 8 in the register entry.
 

@@ -1,7 +1,27 @@
 # Stranger run
 
-## Status: no independent stranger yet. This is a self-test from a clean clone.
-As of 2026-12-16 I had not found someone who did not help build DecisionTrace to run it. The assignment allows a documented self-test in that case. **This is not an independent stranger run**, and the limits below say why. If a stranger runs it before submission, their run will be added as its own section.
+## Stranger run, 2026-12-20: Rithika Sankar Rajeswari
+- **Who:** Rithika Sankar Rajeswari, a friend who did not help build DecisionTrace. She agreed to be named.
+- **Her machine:** her own Mac (`Darwin 27.2.0`) with **Python 3.15.3**. I built and tested on Python 3.15.2.
+- **What she received:** a zip of commit `f79f23b` (exported from GitHub with `git archive`), with `run-stranger.sh` added, and a short message with four Terminal commands: check Python, `cd` into the folder, run the script under `script`, and open the output.
+- **What `run-stranger.sh` does:** runs the README's commands in order (create the venv and install, tests, offline dev replay, controlled-failure replay, then the gate: apply → approve → apply), printing the expected result before each step. It also deletes leftovers from earlier runs, so it can be run twice.
+- **What she did:** ran it on 2026-12-20 at 12:17 ET and typed `approve` at step 7. She sent back the recording ([stranger-output-2026-12-20.txt](evidence/stranger/stranger-output-2026-12-20.txt)); I checked it contains no personal paths or addresses.
+
+| Step | Expected | Observed on her Mac |
+|---|---|---|
+| tests | `166 passed` | `166 passed in 0.37s` |
+| offline dev replay | `passed: 12/12` | `passed: 12/12` |
+| controlled-failure replay | `outcome: abstained` | `outcome: abstained` |
+| gate: apply before approve | `refused: no_decision` | `refused: no_decision` |
+| approve, then apply | `written: …` | `written: 94b2a3bd…` |
+
+- **Where she got stuck:** nowhere. She reported that nothing failed.
+- **Did I help:** no. I only asked her to run the file. I did not watch her run it live.
+- **What I changed afterwards:** nothing.
+- **What it showed beyond my self-test:** the project runs on a second Mac with a different Python version, from a zip rather than my working folder. Her approval was recorded as **`gnanasudharsan`**, not her name, which is audit finding R2 seen live: the gate labels the decision with the configured approver and does not authenticate who typed it.
+- **What it does not show:** she ran a script I wrote, not the README itself, so this tests that the commands **run** on another machine, not that the README **explains** enough on its own. Her approval took 9.6 seconds; it was a gate demonstration on a throwaway register in `/tmp`, not a review. No Linux or Windows machine, and no live `--model claude` run.
+
+## Earlier: self-test from a clean clone (no stranger yet at that point)
 
 ## Self-test, 2026-12-16 (by me, Gnanasudharsan)
 - **Commit tested:** `986dafe`, cloned fresh from GitHub into an empty folder, `/tmp/selftest`.

@@ -77,4 +77,4 @@ Each step starts one fresh `claude -p` process with every tool disabled. Every r
 ## Packet
 [brief](packet/brief.md) · [data boundary](packet/data-boundary.md) · [action-surface map](packet/action-surface-map.md) · [plan](packet/plan.md) · [gates](packet/gates.md) · [pre-mortem](packet/pre-mortem.md) · [evidence](packet/evidence.md) · [artifact](packet/artifact.md) · [audit note](packet/audit-note.md) · [transfer reflection](packet/transfer-reflection.md)
 
-Also: [FRICTIONAL.md](FRICTIONAL.md) (honest log) · [SOURCES.md](SOURCES.md) · [STRANGER-RUN.md](STRANGER-RUN.md) (a clean-clone self-test; no independent stranger yet)
+Also: [FRICTIONAL.md](FRICTIONAL.md) (honest log) · [SOURCES.md](SOURCES.md) · [STRANGER-RUN.md](STRANGER-RUN.md) (a stranger run on a second Mac on 2026-12-20, plus my earlier clean-clone self-test)

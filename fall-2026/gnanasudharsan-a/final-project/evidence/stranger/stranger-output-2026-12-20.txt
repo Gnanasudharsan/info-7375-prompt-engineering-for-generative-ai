@@ -1,0 +1,106 @@
+Script started on Sun Dec 20 12:17:25 2026
+Command: bash run-stranger.sh
+Date: Sun Dec 20 12:17:25 EST 2026
+System: Darwin 27.2.0
+Python: Python 3.15.3
+
+==================================================================
+>>> 1. Create a virtual environment and install
+>>> EXPECTED: pytest installs without errors
+==================================================================
+
+[1m[[0m[34;49mnotice[0m[1;39;49m][0m[39;49m A new release of pip is available: [0m[31;49m26.3[0m[39;49m -> [0m[32;49m26.3.1[0m
+[1m[[0m[34;49mnotice[0m[1;39;49m][0m[39;49m To update, run: [0m[32;49mpip install --upgrade pip[0m
+install OK
+
+==================================================================
+>>> 2. Run the tests
+>>> EXPECTED: 166 passed
+==================================================================
+166 passed in 0.37s
+
+==================================================================
+>>> 3. Replay the recorded dev evaluation (no Claude login needed)
+>>> EXPECTED: passed: 12/12
+==================================================================
+passed: 12/12
+results: /tmp/dev-replay/results.jsonl
+
+==================================================================
+>>> 4. Replay the controlled failure (an answer altered on purpose to say the work is done)
+>>> EXPECTED: outcome: abstained
+==================================================================
+model: TRIGGERED ON PURPOSE (claude-opus-5-5, recorded 2026-12-16T17:37:17.457749+00:00)
+outcome: abstained
+ledger: runs/stranger-cf/ledger.jsonl
+
+==================================================================
+>>> 5. Human gate: build a proposal
+>>> EXPECTED: outcome: verified
+==================================================================
+model: RECORDED MODEL OUTPUT (claude-opus-5-5, recorded 2026-12-16T17:37:17.457749+00:00)
+outcome: verified
+ledger: runs/stranger-gate/ledger.jsonl
+proposal: runs/stranger-gate/proposal.json
+
+==================================================================
+>>> 6. Try to write it BEFORE anyone approves
+>>> EXPECTED: refused: no_decision
+==================================================================
+refused: no_decision
+
+==================================================================
+>>> 7. YOUR TURN: read the screen, then type approve, refuse or defer
+>>> EXPECTED: recorded: ...
+==================================================================
+Question: What is the current status of the migration from PostgreSQL to DynamoDB?
+Decision: The Shipment Tracking Service is moving from PostgreSQL to DynamoDB, which reverses the March 2026 PostgreSQL decision; the migration ticket TRK-140 is still in progress.
+Work status: in_progress
+Ticket: TRK-140
+Claims:
+  [1] At the 2026-05-18 datastore review, the team reversed the earlier choice of PostgreSQL and decided to move the tracking service to DynamoDB.
+      Document: 2026-05-18_meeting_notes
+      Date: 2026-05-18
+      Quote: "We are reversing the March decision."
+  [2] On 2026-05-20, the Engineering Manager approved the switch from PostgreSQL to DynamoDB.
+      Document: 2026-05-20_email
+      Date: 2026-05-20
+      Quote: "I'm approving the switch of the Shipment Tracking Service from PostgreSQL to"
+  [3] The approval required dual writes until counts matched for at least seven consecutive days before PostgreSQL goes read-only.
+      Document: 2026-05-20_email
+      Date: 2026-05-20
+      Quote: "Please run dual writes until the"
+  [4] The migration is tracked as TRK-140.
+      Document: 2026-06-22_meeting_notes_tracking_sync
+      Date: 2026-06-22
+      Quote: "Weekly sync: TRK-140 migration (PostgreSQL to DynamoDB)"
+  [5] As of the 2026-06-22 sync, dual writes were still running. Nightly counts had matched for five consecutive days, and two more were needed before PostgreSQL could go read-only.
+      Document: 2026-06-22_meeting_notes_tracking_sync
+      Date: 2026-06-22
+      Quote: "Nightly counts have matched for five"
+  [6] As of 2026-06-22, the historical backfill (TRK-143) was about 70% complete.
+      Document: 2026-06-22_meeting_notes_tracking_sync
+      Date: 2026-06-22
+      Quote: "Backfill (TRK-143) is about 70% through historical events."
+  [7] As of 2026-06-22, the warehouse export (TRK-144) was running in staging but was not yet live in production.
+      Document: 2026-06-22_meeting_notes_tracking_sync
+      Date: 2026-06-22
+      Quote: "staging; not yet live."
+  [8] As of 2026-06-22, the migration budget had not been confirmed.
+      Document: 2026-06-22_meeting_notes_tracking_sync
+      Date: 2026-06-22
+      Quote: "Migration budget: TBD"
+
+approve / refuse / defer: approve
+recorded: approve by gnanasudharsan at 2026-12-20T17:17:39.294229+00:00 (review 9.56201s)
+
+==================================================================
+>>> 8. Try to write it again
+>>> EXPECTED: written: ... if you approved; refused: ... if you refused or deferred
+==================================================================
+written: 94b2a3bd3a8d5b483ba45ce1986cda54ae1b206ed113cc4c4d01561334881c8c to /tmp/stranger-register.jsonl
+
+DONE. Thank you! Your output is saved in stranger-output.txt in your home folder.
+
+Command exit status: 0
+Script done on Sun Dec 20 12:17:39 2026
