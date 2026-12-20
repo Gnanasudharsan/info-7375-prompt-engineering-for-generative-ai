@@ -6,7 +6,7 @@
 ## The need
 A team's decisions get scattered across meeting notes, tickets and emails. The hard question is not "what did we decide?" It is **"why did we decide it, and where does it stand now?"** Decisions get reversed, migrations stay half finished, and a fluent summary can describe unfinished work as done.
 
-Evidence that the need is real (my October test, [`../../final-project-film/evidence/alternatives-test/`](../../final-project-film/evidence/alternatives-test/README.md)): on six synthetic documents, NotebookLM's summary described an In Progress migration with no sign it was unfinished, and ChatGPT tied the status to an unrelated document's date. Neither flagged either problem.
+Evidence that the need is real (my October test, [`../../final-project-film/evidence/alternatives-test/`](https://github.com/Gnanasudharsan/info-7375-prompt-engineering-for-generative-ai/blob/main/fall-2026/gnanasudharsan-a/final-project-film/evidence/alternatives-test/README.md)): on six synthetic documents, NotebookLM's summary described an In Progress migration with no sign it was unfinished, and ChatGPT tied the status to an unrelated document's date. Neither flagged either problem.
 
 ## What DecisionTrace does
 Given a question, an agent loop investigates a fixed corpus with read-only tools, drafts an answer in which every claim carries a quote, and hands the answer to a verifier written in plain Python. Only a verified answer becomes a **proposal**. A proposal is written to the team's **decision register** only after I approve exactly what I was shown (see [gates.md](gates.md)).

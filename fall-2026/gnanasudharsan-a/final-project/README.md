@@ -6,6 +6,14 @@ DecisionTrace answers *"why did we decide X, and where does it stand now?"* over
 
 **Not for:** real company data, judging people, or making decisions. It records decisions people already made, after a person checks the record. See [brief.md](packet/brief.md).
 
+## Demo
+
+- Video (5 min or less, my own narration): https://youtu.be/R1--aPV2IUY (Unlisted)
+- Filename: `DecisionTrace-demo.mp4` (not in git; MP4s are kept out of GitHub)
+- SHA-256: `551f29810f6317a2531c5dedac55c32ad2852b6052050b07202927e5c24446b0`
+- Recorded 2026-12-20. Every run shown is a replay of recorded model replies, run offline; the controlled-failure scene uses a deliberately tampered replay. Demo approvals were written to /tmp files, not the real register.
+- Editing (zoom, held frames, title cards, audio leveling) was done with help from Claude chat; see SOURCES.md.
+
 ## Where the agentic parts live
 | Requirement | Where |
 |---|---|
